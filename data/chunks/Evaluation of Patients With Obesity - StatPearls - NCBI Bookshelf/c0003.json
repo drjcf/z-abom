@@ -1,0 +1,187 @@
+{
+  "doc_id": "Evaluation of Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Clinical Significance and Complications\nObesity is associated with several adverse medical consequences. The most noteworthy diseases are Type 2 diabetes mellitus, cardiovascular diseases such as coronary artery disease, unexplained congestive heart failure, and hypertension, metabolic syndrome, stroke, gallbladder disease, non-alcoholic steatohepatitis, dyslipidemia, certain types of cancers like colon, prostate, endometrial, and breast cancer, infertility, osteoarthritis, low back pain, psychological problems, and increased total morbidity and mortality.\n\nThe current screening recommendation is to use CANRISK (Canadian Diabetes Risk Score) or FINDRISK (Finnish Diabetic Risk Score) scores to evaluate for the risk of prediabetes and diabetes mellitus type 2 in people of age 45-74 years of age. The CANRISK scores utilize a questionnaire that consists of 12 questions, each with points for patient characteristics. The points are then added and compared with threshold scores for three risk categories, i.e., low (<21), moderate (21 to 32), and high (>32) risk. The BMI risk assessment is also recommended every 3 to 5 years in individuals at high risk of developing diabetes mellitus in 10 years.",
+  "section": "Clinical Implications",
+  "topics": [
+    "obesity complications",
+    "screening recommendations",
+    "risk assessment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "BMI classification"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "knowledge": [
+            "major obesity complications",
+            "cardiovascular complications",
+            "metabolic complications",
+            "mechanical complications",
+            "psychological complications"
+          ],
+          "skills": [
+            "identifying obesity-related complications",
+            "assessing severity of complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Recall",
+            "Apply"
+          ]
+        },
+        "clinical_context": "comprehensive obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "diabetes risk assessment",
+            "screening tools (CANRISK, FINDRISK)",
+            "risk stratification"
+          ],
+          "skills": [
+            "using risk assessment tools",
+            "interpreting risk scores"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation-based scenarios"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "diabetes screening in obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "screening intervals",
+            "risk-based testing strategies"
+          ],
+          "skills": [
+            "ordering appropriate screening tests"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "routine obesity screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "middle-aged (45-74 years)"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8 (managing identified complications)",
+      "A.12 -> B.9 (managing complicating conditions)",
+      "A.6 -> A.10 (screening leads to complication assessment)"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "knowledge of obesity-related comorbidities",
+      "familiarity with screening tools and risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Recall",
+          "Apply"
+        ],
+        "focus": {
+          "knowledge": [
+            "major obesity complications",
+            "cardiovascular complications",
+            "metabolic complications",
+            "mechanical complications",
+            "psychological complications"
+          ],
+          "skills": [
+            "identifying obesity-related complications",
+            "assessing severity of complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "calculation-based scenarios"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "diabetes risk assessment",
+            "screening tools (CANRISK, FINDRISK)",
+            "risk stratification"
+          ],
+          "skills": [
+            "using risk assessment tools",
+            "interpreting risk scores"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Apply"
+        ],
+        "focus": {
+          "knowledge": [
+            "screening intervals",
+            "risk-based testing strategies"
+          ],
+          "skills": [
+            "ordering appropriate screening tests"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

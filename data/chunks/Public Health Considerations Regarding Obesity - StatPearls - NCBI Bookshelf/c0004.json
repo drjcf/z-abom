@@ -1,0 +1,244 @@
+{
+  "doc_id": "Public Health Considerations Regarding Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Clinical Significance\nThe WHO describes obesity as excessive fat accumulation. A body mass index BMI \u226525 kg/m\u00b2 is considered overweight, and a BMI \u226530 kg/m\u00b2 is labeled obesity. The relative risk of death increases with increased BMI. This association is nonlinear, with a higher relative risk of death for individuals with a BMI greater than 30 kg/m\u00b2.\n\nThe stigma of obesity deters individuals from utilizing healthcare resources that could prevent morbidity and identify complications early. For example, people with obesity have lower rates of age-appropriate preventive cancer screening. Women with obesity delay accessing routine gynecological cancer screening due to perceived social barriers. This reduction in preventive healthcare adds to the burden of morbidity and all-cause mortality. A lack of comprehensive health maintenance care imposes an additional burden on the healthcare system to manage the comorbidities of obesity, which might have been prevented.\n\nOther crucial issues likely affect the obesity burden, including perinatal factors, eg, maternal antenatal BMI, neonatal birth weight, child nutrition in the first 3 years of life, infant feeding choices (breastfeeding versus formula feeding), and the growth pattern in the first year.",
+  "section": "Clinical Significance",
+  "topics": [
+    "obesity definition",
+    "healthcare utilization",
+    "perinatal factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessment of BMI cutoffs",
+            "evaluation of mortality risk"
+          ],
+          "knowledge": [
+            "WHO obesity definitions",
+            "BMI classification",
+            "mortality risk correlation",
+            "screening barriers"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care, preventive medicine"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "lifecycle assessment",
+            "perinatal factor evaluation"
+          ],
+          "knowledge": [
+            "maternal factors",
+            "early life nutrition",
+            "infant feeding patterns",
+            "growth patterns"
+          ],
+          "skills": [
+            "lifecycle assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "developmental scenario"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pediatric care, maternal health"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "assess preventive care barriers"
+          ],
+          "knowledge": [
+            "healthcare utilization patterns",
+            "screening barriers",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "complication assessment",
+            "barrier identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "preventive care, screening"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify barriers to care",
+            "address stigma"
+          ],
+          "knowledge": [
+            "healthcare access barriers",
+            "obesity stigma"
+          ],
+          "skills": [
+            "advocacy assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "healthcare systems, public health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "maternal",
+      "pediatric",
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.13 -> B.11",
+      "A.12 -> C.2"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of preventive care principles",
+      "lifecycle development concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessment of BMI cutoffs",
+            "evaluation of mortality risk"
+          ],
+          "knowledge": [
+            "WHO obesity definitions",
+            "BMI classification",
+            "mortality risk correlation",
+            "screening barriers"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "assess preventive care barriers"
+          ],
+          "knowledge": [
+            "healthcare utilization patterns",
+            "screening barriers",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "complication assessment",
+            "barrier identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "developmental scenario"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "lifecycle assessment",
+            "perinatal factor evaluation"
+          ],
+          "knowledge": [
+            "maternal factors",
+            "early life nutrition",
+            "infant feeding patterns",
+            "growth patterns"
+          ],
+          "skills": [
+            "lifecycle assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify barriers to care",
+            "address stigma"
+          ],
+          "knowledge": [
+            "healthcare access barriers",
+            "obesity stigma"
+          ],
+          "skills": [
+            "advocacy assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 190
+  }
+}

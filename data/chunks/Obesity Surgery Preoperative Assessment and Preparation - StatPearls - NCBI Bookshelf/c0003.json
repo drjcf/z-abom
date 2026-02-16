@@ -1,0 +1,188 @@
+{
+  "doc_id": "Obesity Surgery Preoperative Assessment and Preparation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Contraindications\nThere are several contraindications for bariatric surgery procedures which include:\n- Major depression or uncontrolled mental health problem\n- Current substance misuse, including alcoholism\n- Patients determined to be non-compliant with nutritional requirements and supplementation after bariatric surgery\n- Underlying eating disorders\n- Severe coagulopathies\n- Patient-related contraindications to undergo surgery (cardiovascular risk, anesthetic risk)\n\nA relative contraindication to sleeve gastrectomy procedure is gastroesophageal reflux disease which can become significantly worse after a sleeve gastrectomy.\n\nEquipment\nThe majority of bariatric surgery in the US is performed in a minimally invasive approach. Laparoscopic bariatric surgery is associated with decreased morbidity, lower pain level as perceived by the patient, and reduced length of stay. However, whether to perform a laparoscopic or open approach depends on the preference and experience of the surgeon.",
+  "section": "Contraindications and Equipment",
+  "topics": [
+    "surgical contraindications",
+    "surgical approach"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "contraindication assessment",
+            "surgical approach selection"
+          ],
+          "knowledge": [
+            "absolute contraindications",
+            "relative contraindications",
+            "surgical techniques",
+            "minimally invasive vs open approaches"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "bariatric surgery referral and evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychiatric evaluation",
+            "eating disorder assessment"
+          ],
+          "knowledge": [
+            "mental health contraindications",
+            "substance abuse",
+            "eating disorders",
+            "GERD complications"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "surgical team coordination"
+          ],
+          "knowledge": [
+            "surgical approach considerations",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "surgical care coordination"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> A.12",
+      "B.7 -> C.1",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of surgical principles",
+      "knowledge of psychiatric conditions",
+      "familiarity with eating disorders",
+      "understanding of surgical risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "contraindication assessment",
+            "surgical approach selection"
+          ],
+          "knowledge": [
+            "absolute contraindications",
+            "relative contraindications",
+            "surgical techniques",
+            "minimally invasive vs open approaches"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "psychiatric evaluation",
+            "eating disorder assessment"
+          ],
+          "knowledge": [
+            "mental health contraindications",
+            "substance abuse",
+            "eating disorders",
+            "GERD complications"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "surgical team coordination"
+          ],
+          "knowledge": [
+            "surgical approach considerations",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

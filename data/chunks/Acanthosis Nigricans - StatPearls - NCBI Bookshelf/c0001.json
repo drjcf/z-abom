@@ -1,0 +1,228 @@
+{
+  "doc_id": "Acanthosis Nigricans - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Etiology:\nThere are multiple factors involved in the development of acanthosis nigricans:\n\n- Increased circulating insulin activates keratinocyte insulin-like growth factor (ILGF) receptors, particularly IGF-1. At high concentrations, insulin may displace IGF-1 from IGF binding protein. Increased circulating IGF may lead to keratinocyte and dermal fibroblast proliferation.\n\n- Hereditary variants are associated with fibroblast growth factor defects.\n\n- Increased transforming growth factor (TGF) appears to be the mechanism for malignancy-associated acanthosis nigricans. TGF acts on epidermal tissue via the epidermal growth factor receptor.\n\nTypes and Associations:\n- Familial acanthosis nigricans: Autosomal dominant trait, presenting at birth or during childhood due to FGFR3 mutations\n- Obesity-associated acanthosis nigricans: Common in adulthood, associated with insulin resistance\n- Medication-associated: Linked to nicotinic acid, glucocorticoids, oral contraceptives, growth hormone therapy, protease inhibitors, niacin, insulin\n- Endocrine dysfunction: Associated with type A (HAIR-AN) and type B syndromes, PCOS\n- Acral acanthotic anomaly: Limited to elbows, knees, knuckles, feet\n- Malignant syndrome: Associated with various cancers\n- Auto-immune: Connected to SLE, Sjogren's syndrome, scleroderma, Hashimoto's thyroiditis\n- Unilateral: Rare inherited form",
+  "section": "Etiology",
+  "topics": [
+    "pathogenesis",
+    "disease variants",
+    "associations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic disease definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying secondary causes",
+            "endocrine factors"
+          ],
+          "knowledge": [
+            "insulin resistance mechanisms",
+            "genetic factors",
+            "malignancy associations"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "endocrinology, primary care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "autoimmune conditions",
+            "malignancy"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty referral, endocrinology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "skin examination"
+          ],
+          "knowledge": [
+            "acanthosis nigricans presentation",
+            "distribution patterns"
+          ],
+          "skills": [
+            "physical examination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "image-based MCQ",
+            "physical exam vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "general examination"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "endocrine workup"
+          ],
+          "knowledge": [
+            "insulin resistance markers",
+            "growth factors"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "lab interpretation MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.3 -> A.11",
+      "A.6 -> A.11"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "physical examination skills",
+      "laboratory interpretation"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "identifying secondary causes",
+            "endocrine factors"
+          ],
+          "knowledge": [
+            "insulin resistance mechanisms",
+            "genetic factors",
+            "malignancy associations"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "autoimmune conditions",
+            "malignancy"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "image-based MCQ",
+          "physical exam vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "skin examination"
+          ],
+          "knowledge": [
+            "acanthosis nigricans presentation",
+            "distribution patterns"
+          ],
+          "skills": [
+            "physical examination"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "lab interpretation MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "endocrine workup"
+          ],
+          "knowledge": [
+            "insulin resistance markers",
+            "growth factors"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 290
+  }
+}

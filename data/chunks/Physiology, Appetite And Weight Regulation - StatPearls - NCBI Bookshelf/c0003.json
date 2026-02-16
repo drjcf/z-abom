@@ -1,0 +1,218 @@
+{
+  "doc_id": "Physiology, Appetite And Weight Regulation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Peripheral Regulation of Energy Balance\nAdipocytes have endocrine, immunologic, and energy balance regulatory functions, primarily through leptin secretion. White adipose tissue provides insulation, mechanical support, and energy storage through triglycerides. During starvation or increased energy expenditure, triglycerides break down into free fatty acids and glycerol.\n\nBrown adipose tissue mediates adaptive thermogenesis through UCP-1 protein, improving insulin sensitivity and metabolism. It's found in the supraclavicular region and upper trunk in adults, and more extensively in infants. Sympathetic nervous system promotes brown tissue thermogenesis.\n\nBrowning of white adipose tissue can occur through adrenergic stimulation, thyroid hormone, stress, and exercise, creating beige adipose tissue with energy-expending capabilities.\n\nLeptin\nLeptin is produced by adipocytes, gastric mucosa, and enterocytes, serving as a marker of energy stores. Leptin signals satiety through receptors (OB-R) in the central nervous system, particularly the arcuate nucleus. Starvation decreases leptin, increasing appetite and reducing sympathetic and thyroid function.\n\nLeptin-related conditions include:\n- Obesity with leptin resistance (elevated levels despite high fat mass)\n- Congenital leptin deficiency with hyperphagia, obesity, and hypogonadotropic hypogonadism\n- Leptin therapy can reverse symptoms in congenital deficiency cases",
+  "section": "Peripheral Regulation",
+  "topics": [
+    "adipose tissue",
+    "leptin",
+    "energy regulation"
+  ],
+  "boundary_type": "physiological_system",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding pathophysiology",
+            "identifying hormonal causes"
+          ],
+          "knowledge": [
+            "adipose tissue physiology",
+            "leptin physiology",
+            "congenital leptin deficiency"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "hormonal evaluation"
+          ],
+          "knowledge": [
+            "leptin resistance",
+            "congenital deficiency complications"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "treatment selection"
+          ],
+          "knowledge": [
+            "leptin therapy indications"
+          ],
+          "skills": [
+            "medication selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacological management"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "leptin level interpretation"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "laboratory evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.5",
+      "A.6 -> A.11"
+    ],
+    "prerequisites": [
+      "endocrine physiology",
+      "basic laboratory interpretation",
+      "pharmacology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "understanding pathophysiology",
+            "identifying hormonal causes"
+          ],
+          "knowledge": [
+            "adipose tissue physiology",
+            "leptin physiology",
+            "congenital leptin deficiency"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormonal evaluation"
+          ],
+          "knowledge": [
+            "leptin resistance",
+            "congenital deficiency complications"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "treatment selection"
+          ],
+          "knowledge": [
+            "leptin therapy indications"
+          ],
+          "skills": [
+            "medication selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "leptin level interpretation"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 270
+  }
+}

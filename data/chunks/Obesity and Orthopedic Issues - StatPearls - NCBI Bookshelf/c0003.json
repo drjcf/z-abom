@@ -1,0 +1,193 @@
+{
+  "doc_id": "Obesity and Orthopedic Issues - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Other Complications of Obesity\nStudies have indicated that obesity leads to worsening outcome measures in the peri-operative period. Lack of anatomical landmarks may make the surgical intervention more difficult and prone to unfavorable outcomes. Obesity also increases the risk of post-operative infection, non-union, chronic pain, and failure of implants. The reduced vascularization to adipose tissue and the higher incidence of protein malnutrition can adversely affect wound healing. Further to this, comorbidities associated with obesity, such as type II diabetes mellitus, hypertension, dyslipidemia, cardiovascular disease, stroke, sleep apnea, hyperuricemia, gout, and others, can adversely affect the perioperative period, anesthetic risk, and surgical outcome.\n\nAdvanced imaging such as MRI and CT scans have weight limits that obese patients may occasionally exceed. Delay or lack of imaging in orthopedic patients may adversely affect management outcomes.\n\nClinical Significance and Healthcare Team Outcomes\nObesity is a complex process that mainly impacts orthopedic issues through biomechanical and metabolic processes. The prevalence of obesity makes the issue very common for the orthopedic surgeon. Obesity in orthopedics requires a multidisciplinary approach including nutritionists, endocrinologists, internal medicine doctors, personal trainers, specialized nurses, psychologists, and bariatric surgeons. Through interprofessional communication, these team members can maximize improved outcomes and enhance team performance. A systematic review has shown that the consultation of a dietician has been shown to improve dietary change, cholesterol, blood pressure, and triglycerides.",
+  "section": "Clinical Management",
+  "topics": [
+    "surgical complications",
+    "perioperative risks",
+    "healthcare team approach"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "general obesity complications"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "perioperative complications",
+            "orthopedic complications",
+            "imaging limitations",
+            "comorbidity impacts"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "surgical, orthopedic, perioperative care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "diabetes",
+            "hypertension",
+            "cardiovascular disease",
+            "sleep apnea",
+            "gout"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "medical comorbidity management"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "team coordination",
+            "interdisciplinary care"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "interprofessional communication",
+            "team-based outcomes"
+          ],
+          "skills": [
+            "team collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comprehensive obesity care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.9",
+      "C.1 -> B.1"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "understanding of obesity pathophysiology",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "perioperative complications",
+            "orthopedic complications",
+            "imaging limitations",
+            "comorbidity impacts"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "diabetes",
+            "hypertension",
+            "cardiovascular disease",
+            "sleep apnea",
+            "gout"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination",
+            "interdisciplinary care"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "interprofessional communication",
+            "team-based outcomes"
+          ],
+          "skills": [
+            "team collaboration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

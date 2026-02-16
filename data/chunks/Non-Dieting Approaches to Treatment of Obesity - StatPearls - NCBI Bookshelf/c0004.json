@@ -1,0 +1,202 @@
+{
+  "doc_id": "Non-Dieting Approaches to Treatment of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Historical and Withdrawn Medications\nThyroid hormone, dinitrophenol, amphetamines, aminorex, phenylpropanolamine, and ephedra alkaloids were used in the past for weight loss but subsequently withdrawn by the FDA for this specific indication due to side effects of sympathetic overactivity. Fenfluramine and dexfenfluramine were banned due to their association with heart disease. Rimonabant, a cannabinoid receptor 1 antagonist/inverse agonist, was also banned as it was associated with depression and suicide. Sibutramine was associated with a high risk of cardiovascular disease and stroke. Lorcaserin was the latest drug to be withdrawn from the market by the FDA in February 2020 after the CAMELLIA-TIMI 61 trial showed increased risk of cancers.\n\nShort-term FDA Approved Medications (\u226412 weeks)\nThese drugs are amphetamine analogs that increase central adrenergic and dopaminergic activity to induce weight loss. They have multiple potential side effects of sympathetic overactivity, including agitation, irritability, hallucinations, nausea, and vomiting. Examples include phentermine, diethylpropion, phendimetrazine, and benzphetamine.",
+  "section": "Medications",
+  "topics": [
+    "withdrawn medications",
+    "short-term medications"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "treatment guidelines"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "knowledge": [
+            "historical weight loss medications",
+            "FDA-withdrawn medications",
+            "short-term approved medications",
+            "mechanism of action",
+            "safety considerations",
+            "contraindications",
+            "adverse effects"
+          ],
+          "skills": [
+            "medication selection",
+            "risk assessment",
+            "safety monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Recall",
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient obesity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "medication-related complications",
+            "cardiovascular risks",
+            "psychiatric complications"
+          ],
+          "skills": [
+            "adverse event recognition",
+            "risk management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenarios"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "medication safety monitoring"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "clinical trial evidence",
+            "FDA regulatory decisions",
+            "medication safety data"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "clinical decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "evidence interpretation"
+          ],
+          "cognitive_level": [
+            "Analyze",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8",
+      "B.5 -> B.9",
+      "B.5 -> C.5"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "clinical risk assessment skills",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Recall",
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "historical weight loss medications",
+            "FDA-withdrawn medications",
+            "short-term approved medications",
+            "mechanism of action",
+            "safety considerations",
+            "contraindications",
+            "adverse effects"
+          ],
+          "skills": [
+            "medication selection",
+            "risk assessment",
+            "safety monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "clinical scenarios"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "medication-related complications",
+            "cardiovascular risks",
+            "psychiatric complications"
+          ],
+          "skills": [
+            "adverse event recognition",
+            "risk management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "evidence interpretation"
+        ],
+        "cognitive_level": [
+          "Analyze",
+          "Evaluate"
+        ],
+        "focus": {
+          "knowledge": [
+            "clinical trial evidence",
+            "FDA regulatory decisions",
+            "medication safety data"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "clinical decision-making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

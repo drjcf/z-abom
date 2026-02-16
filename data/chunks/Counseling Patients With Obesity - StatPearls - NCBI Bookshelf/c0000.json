@@ -1,0 +1,218 @@
+{
+  "doc_id": "Counseling Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "About 70% of American adults are overweight or have obesity. Obesity is a chronic, relapsing, progressive disease associated with severe complications and comorbidities. Excess weight places people at higher risk of chronic diseases, including type 2 diabetes, heart disease, kidney disease, stroke, and certain cancers. However, research shows that even a modest weight loss of 5% to 10% of total body weight can result in health benefits. This activity describes strategies for counseling patients with overweight and obesity and highlights the part of the interprofessional team in evaluating and treating patients with this chronic disease.\n\nObjectives:\nExplain the importance of counseling patients with overweight and obesity.\nIdentify the patient population who would benefit most from counseling on overweight and obesity.\nSummarize the barriers to counseling patients on overweight and obesity.\nDescribe the strategies to counsel patients with excess weight and/or weight-related health comorbidities.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "obesity overview",
+    "counseling objectives"
+  ],
+  "boundary_type": "activity_introduction",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessing complications",
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity patterns",
+            "risk assessment"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "primary care, specialty clinics"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "counseling initiation",
+            "patient engagement"
+          ],
+          "knowledge": [
+            "shared decision making",
+            "weight loss benefits"
+          ],
+          "skills": [
+            "communication",
+            "patient education"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "counseling strategies"
+          ],
+          "knowledge": [
+            "behavioral intervention principles"
+          ],
+          "skills": [
+            "counseling techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient settings"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all healthcare settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.1",
+      "B.1 -> B.4",
+      "B.4 -> C.1"
+    ],
+    "prerequisites": [
+      "basic clinical knowledge",
+      "communication skills",
+      "understanding of obesity as a chronic disease"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "assessing complications",
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity patterns",
+            "risk assessment"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "counseling initiation",
+            "patient engagement"
+          ],
+          "knowledge": [
+            "shared decision making",
+            "weight loss benefits"
+          ],
+          "skills": [
+            "communication",
+            "patient education"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "counseling strategies"
+          ],
+          "knowledge": [
+            "behavioral intervention principles"
+          ],
+          "skills": [
+            "counseling techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

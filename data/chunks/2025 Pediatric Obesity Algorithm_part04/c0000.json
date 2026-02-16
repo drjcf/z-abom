@@ -1,0 +1,232 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part04",
+  "chunk_index": 0,
+  "content": "Key Differences in Diagnosis and Management of OSA in Children and Adults\n\nChildren:\nSymptom presentation: Predominantly neurocognitive or neurobehavioral (e.g., inattention, impulsivity)\nMay present at any BMI percentile, although OSA is worse with Obesity.\nPhysical Exam findings: Enlarged tonsils \u2013 there is no correlation between the size of tonsils and degree of upper airway obstruction\nTesting: Only PSG is approved for use in children\nSleep Study findings: Children's respiratory events (e.g., apnea, hypopneas) in a sleep study are the length of two breaths, which may vary with age or development\nAHI: Only obstructive apneas and hypopneas are counted towards the index of OSA (i.e., oAHI); certain central events can be physiologic\nManagement: First-line is surgical (adenotonsillectomy), Positive Airway Pressure with treatment-persistent OSA, or if surgery is not an option. Shared decision-making with the family. Other surgical options may include Rapid Maxillary Expansion, or Mandibular Distraction\n\nAdults:\nSymptom presentation: Sleepiness and fatigue\nThought it can also affect any BMI, there is a predominance of higher adiposity individuals\nTesting: In-lab (PSG) or Home Sleep Apnea Test (HSAT)\nAHI: AHI is used by most insurances and labs; RDI can also be used and takes into consideration RERAs\nManagement: PAP, Alternatives include the oral appliance, hypoglossal nerve stimulator",
+  "section": "OSA Differences",
+  "topics": [
+    "sleep apnea",
+    "pediatric vs adult OSA",
+    "diagnosis",
+    "management"
+  ],
+  "boundary_type": "complete_concept",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of OSA",
+            "differentiation between pediatric and adult presentations"
+          ],
+          "knowledge": [
+            "OSA diagnostic criteria",
+            "age-specific symptoms",
+            "physical exam findings",
+            "testing methodologies"
+          ],
+          "skills": [
+            "diagnostic interpretation",
+            "clinical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "sleep medicine, primary care"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific management approaches"
+          ],
+          "knowledge": [
+            "pediatric vs adult OSA management",
+            "treatment options by age group"
+          ],
+          "skills": [
+            "clinical decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.75,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "management of OSA as obesity complication"
+          ],
+          "knowledge": [
+            "relationship between OSA and obesity",
+            "treatment approaches"
+          ],
+          "skills": [
+            "clinical management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity complications management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "shared decision-making in treatment selection"
+          ],
+          "knowledge": [
+            "treatment options",
+            "patient/family preferences"
+          ],
+          "skills": [
+            "communication",
+            "collaborative decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "treatment planning"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.8",
+      "A.13 -> B.1",
+      "B.1 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of sleep physiology",
+      "knowledge of obesity pathophysiology",
+      "familiarity with diagnostic testing",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "diagnosis of OSA",
+            "differentiation between pediatric and adult presentations"
+          ],
+          "knowledge": [
+            "OSA diagnostic criteria",
+            "age-specific symptoms",
+            "physical exam findings",
+            "testing methodologies"
+          ],
+          "skills": [
+            "diagnostic interpretation",
+            "clinical assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-specific management approaches"
+          ],
+          "knowledge": [
+            "pediatric vs adult OSA management",
+            "treatment options by age group"
+          ],
+          "skills": [
+            "clinical decision making"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "scenario-based questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "shared decision-making in treatment selection"
+          ],
+          "knowledge": [
+            "treatment options",
+            "patient/family preferences"
+          ],
+          "skills": [
+            "communication",
+            "collaborative decision making"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "management of OSA as obesity complication"
+          ],
+          "knowledge": [
+            "relationship between OSA and obesity",
+            "treatment approaches"
+          ],
+          "skills": [
+            "clinical management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "doc_id": "Evaluation of Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Obesity is associated with several adverse medical consequences including Type 2 diabetes mellitus, cardiovascular diseases (coronary artery disease, unexplained congestive heart failure, hypertension), metabolic syndrome, stroke, gallbladder disease, non-alcoholic steatohepatitis, dyslipidemia, certain types of cancers (colon, prostate, endometrial, breast), infertility, osteoarthritis, low back pain, psychological problems, and increased total morbidity and mortality. The current screening recommendation is to use CANRISK or FINDRISK scores to evaluate for the risk of prediabetes and diabetes mellitus type 2 in people aged 45-74 years, though it may be used in high-risk younger individuals. CANRISK scores utilize a questionnaire with 12 questions, each with points for patient characteristics. The points are then added and compared with threshold scores for three risk categories: low (<21), moderate (21 to 32), and high (>32) risk.",
+  "section": "Clinical Significance",
+  "topics": [
+    "complications",
+    "screening recommendations",
+    "risk assessment"
+  ],
+  "boundary_type": "clinical_concept",
+  "context_needed": [
+    "obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "evaluating complications",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "cardiovascular complications",
+            "metabolic complications",
+            "mechanical complications",
+            "psychological complications"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comprehensive obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of comorbidities",
+            "risk screening"
+          ],
+          "knowledge": [
+            "diabetes screening tools",
+            "CANRISK scoring",
+            "FINDRISK assessment",
+            "risk stratification"
+          ],
+          "skills": [
+            "risk assessment",
+            "screening tool application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation-based vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diabetes risk assessment in obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "screening test selection"
+          ],
+          "knowledge": [
+            "diabetes screening guidelines",
+            "risk assessment tools"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "laboratory screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "middle-aged (45-74 years)",
+      "high-risk younger individuals"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> A.6",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic medical knowledge of obesity complications",
+      "understanding of screening tools",
+      "risk assessment principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evaluating complications",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "cardiovascular complications",
+            "metabolic complications",
+            "mechanical complications",
+            "psychological complications"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "calculation-based vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of comorbidities",
+            "risk screening"
+          ],
+          "knowledge": [
+            "diabetes screening tools",
+            "CANRISK scoring",
+            "FINDRISK assessment",
+            "risk stratification"
+          ],
+          "skills": [
+            "risk assessment",
+            "screening tool application"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "screening test selection"
+          ],
+          "knowledge": [
+            "diabetes screening guidelines",
+            "risk assessment tools"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 130
+  }
+}

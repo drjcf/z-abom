@@ -1,0 +1,262 @@
+{
+  "doc_id": "Pharmacologic Therapy for Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is a pervasive chronic disease that continues to rise in prevalence globally, affecting not just adults but also adolescents and children. It has reached epidemic proportions and is now recognized as a significant health crisis. Epidemiological studies have defined obesity using the body mass index (BMI), calculated by dividing a person's weight in kilograms by the square of their height in meters. This method enables the stratification of obesity-related health risks within populations. A BMI exceeding 30 kg/m\u00b2 is considered diagnostic for obesity and is further subclassified into class 1 (30 to 34.9 kg/m\u00b2), class 2 (35 to 39.9 kg/m\u00b2), and class 3, known as morbid obesity (\u226540 kg/m\u00b2).\n\nThe primary approach to addressing obesity involves promoting weight loss through behavioral therapy, encompassing dietary changes, and adopting a healthy lifestyle with regular physical activity. Weight loss significantly reduces cardiovascular risk factors, aids disease prevention, and enhances self-esteem and overall functionality. While significant weight loss produces benefits in overall mortality, moderate weight loss (5%-10%), achievable through lifestyle modifications and medications, has been shown to significantly improve various conditions, including type 2 diabetes, hypertension, dyslipidemia, cardiovascular disease, nonalcoholic fatty liver disease, osteoarthritis, cancer, and sleep apnea.",
+  "section": "Introduction",
+  "topics": [
+    "obesity definition",
+    "BMI classification",
+    "weight loss benefits"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "obesity classification"
+          ],
+          "knowledge": [
+            "BMI cutoffs",
+            "obesity class definitions"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "severity classification",
+            "complication identification"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "risk stratification"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary and specialty care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "cardiovascular risk factors",
+            "metabolic complications"
+          ],
+          "skills": [
+            "diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty care"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "dietary intervention"
+          ],
+          "knowledge": [
+            "lifestyle modification principles"
+          ],
+          "skills": [
+            "counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical activity counseling"
+          ],
+          "knowledge": [
+            "exercise benefits"
+          ],
+          "skills": [
+            "activity prescription"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, lifestyle medicine"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent",
+      "children"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> A.12",
+      "B.2 -> B.3"
+    ],
+    "prerequisites": [
+      "basic anthropometric measurement skills",
+      "understanding of BMI calculation",
+      "knowledge of obesity-related complications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "obesity classification"
+          ],
+          "knowledge": [
+            "BMI cutoffs",
+            "obesity class definitions"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "severity classification",
+            "complication identification"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "risk stratification"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "cardiovascular risk factors",
+            "metabolic complications"
+          ],
+          "skills": [
+            "diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary intervention"
+          ],
+          "knowledge": [
+            "lifestyle modification principles"
+          ],
+          "skills": [
+            "counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical activity counseling"
+          ],
+          "knowledge": [
+            "exercise benefits"
+          ],
+          "skills": [
+            "activity prescription"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

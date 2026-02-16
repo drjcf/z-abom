@@ -1,0 +1,201 @@
+{
+  "doc_id": "Insulin Resistance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nInsulin resistance is identified as the impaired biologic response of target tissues to insulin stimulation. All tissues with insulin receptors can become insulin resistant, but the tissues that primarily drive insulin resistance are the liver, skeletal muscle, and adipose tissue. Insulin resistance impairs glucose disposal, resulting in a compensatory increase in beta-cell insulin production and hyperinsulinemia. Recent studies have debated whether hyperinsulinemia precedes insulin resistance, as hyperinsulinemia itself is a driver of insulin resistance. This concept may be clinically valuable, suggesting that hyperinsulinemia associated with excess caloric intake may drive the metabolic dysfunction associated with insulin resistance. The metabolic consequences of insulin resistance include hyperglycemia, hypertension, dyslipidemia, hyperuricemia, elevated inflammatory markers, endothelial dysfunction, and a prothrombotic state. Progression of insulin resistance can lead to metabolic syndrome, nonalcoholic fatty liver disease (NAFLD), and type 2 diabetes.\n\nInsulin resistance is primarily an acquired condition related to excess body fat, though genetic causes are also identified. The clinical definition of insulin resistance remains elusive, as there is no generally accepted test for insulin resistance. Clinically, insulin resistance is recognized via the metabolic consequences associated with insulin resistance as described in metabolic syndrome and insulin resistance syndrome.\n\nThe gold standard for measurement of insulin resistance is the hyperinsulinemic-euglycemic glucose clamp technique. This research technique has limited clinical applicability; however, several clinically useful surrogate measures of insulin resistance include HOMA-IR, HOMA2, QUICKI, serum triglyceride, and triglyceride/HDL ratio.",
+  "section": "Introduction",
+  "topics": [
+    "detailed pathophysiology",
+    "diagnosis methods",
+    "clinical presentation"
+  ],
+  "boundary_type": "section_content",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "laboratory assessment",
+            "interpretation"
+          ],
+          "knowledge": [
+            "insulin resistance markers",
+            "HOMA-IR",
+            "HOMA2",
+            "QUICKI",
+            "triglyceride/HDL ratio",
+            "hyperinsulinemic-euglycemic clamp"
+          ],
+          "skills": [
+            "lab test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "metabolic assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnosis",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "insulin resistance pathophysiology",
+            "metabolic syndrome",
+            "NAFLD",
+            "type 2 diabetes",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "metabolic complications"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "metabolic consequences",
+            "hyperglycemia",
+            "hypertension",
+            "dyslipidemia"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity complications"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> A.10",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "laboratory medicine fundamentals",
+      "pathophysiology understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "laboratory assessment",
+            "interpretation"
+          ],
+          "knowledge": [
+            "insulin resistance markers",
+            "HOMA-IR",
+            "HOMA2",
+            "QUICKI",
+            "triglyceride/HDL ratio",
+            "hyperinsulinemic-euglycemic clamp"
+          ],
+          "skills": [
+            "lab test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "diagnosis",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "insulin resistance pathophysiology",
+            "metabolic syndrome",
+            "NAFLD",
+            "type 2 diabetes",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "case-based",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "metabolic consequences",
+            "hyperglycemia",
+            "hypertension",
+            "dyslipidemia"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

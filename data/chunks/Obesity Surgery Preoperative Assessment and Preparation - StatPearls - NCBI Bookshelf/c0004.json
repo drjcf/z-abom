@@ -1,0 +1,230 @@
+{
+  "doc_id": "Obesity Surgery Preoperative Assessment and Preparation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Preparation\nThe preoperative evaluation should be holistic, integral, and include an assessment by an interprofessional team encompassing endocrinologists, dieticians, psychologists, anesthesiologists, nurses, cardiologists, and the surgeon. Several steps during the pre-op evaluation should take place to ensure a positive outcome after the bariatric surgery procedure.\n\nPsychological Evaluation\nPatients should be psychologically fit to undergo bariatric surgery. A psychological clearance is one of the first steps in the preoperative workup of the patient. Patients should undergo evaluation for a history of mental disorder, depression, eating disorders, prior weight loss attempts, compliance with therapy, and substance misuse. Patients identified to have alcohol dependence need a referral for rehabilitation and detoxification before the procedure. The patient should achieve at least one-year abstinence prior to surgery, solidly documented. Smoking cessation should be encouraged and documented before proceeding with the operation; cessation of smoking has demonstrated improved outcomes and reduce postoperative complications. The support system available for the patient should also be evaluated. Studies have shown that patients with strong family and community support are more likely to have better outcomes.",
+  "section": "Preparation",
+  "topics": [
+    "preoperative evaluation",
+    "psychological assessment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "preoperative evaluation",
+            "team coordination"
+          ],
+          "knowledge": [
+            "bariatric surgery requirements",
+            "preoperative assessment components"
+          ],
+          "skills": [
+            "multidisciplinary coordination",
+            "surgical preparation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery preparation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "interprofessional team coordination"
+          ],
+          "knowledge": [
+            "team member roles",
+            "multidisciplinary approach"
+          ],
+          "skills": [
+            "team communication",
+            "coordinated care planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric program management"
+      },
+      {
+        "task_id": "A.9",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychological evaluation",
+            "substance use assessment"
+          ],
+          "knowledge": [
+            "mental health screening",
+            "addiction evaluation"
+          ],
+          "skills": [
+            "psychological assessment interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "preoperative psychological screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "substance use history",
+            "support system assessment"
+          ],
+          "knowledge": [
+            "behavioral risk factors",
+            "social support importance"
+          ],
+          "skills": [
+            "history taking",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "preoperative assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> C.1",
+      "A.9 -> B.7",
+      "A.2 -> A.9"
+    ],
+    "prerequisites": [
+      "understanding of multidisciplinary healthcare",
+      "basic psychological assessment principles",
+      "surgical risk assessment knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "preoperative evaluation",
+            "team coordination"
+          ],
+          "knowledge": [
+            "bariatric surgery requirements",
+            "preoperative assessment components"
+          ],
+          "skills": [
+            "multidisciplinary coordination",
+            "surgical preparation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional team coordination"
+          ],
+          "knowledge": [
+            "team member roles",
+            "multidisciplinary approach"
+          ],
+          "skills": [
+            "team communication",
+            "coordinated care planning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.9",
+        "question_types": [
+          "MCQ",
+          "clinical vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "psychological evaluation",
+            "substance use assessment"
+          ],
+          "knowledge": [
+            "mental health screening",
+            "addiction evaluation"
+          ],
+          "skills": [
+            "psychological assessment interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "substance use history",
+            "support system assessment"
+          ],
+          "knowledge": [
+            "behavioral risk factors",
+            "social support importance"
+          ],
+          "skills": [
+            "history taking",
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "This activity covers key dietary approaches for conditions such as hypertension, type 2 diabetes, and obesity, including the Mediterranean diet, DASH diet, low-fat and low-carbohydrate diets, and intermittent fasting. This topic addresses behavioral and systemic barriers, such as limited physician training, time constraints, and socioeconomic disparities. This activity highlights the role of motivational interviewing, digital tools, and culturally sensitive strategies in effective nutrition counseling. Emphasis is placed on providing individualized and culturally tailored dietary guidance that overcomes psychological and physiological barriers to adherence. Additionally, this activity demonstrates how interprofessional healthcare teams can apply nutrition science to develop patient-centered care plans.\n\nObjectives:\n- Identify key dietary interventions for chronic disease prevention and management\n- Implement effective dietary counseling strategies\n- Apply motivational interviewing techniques\n- Collaborate with interprofessional healthcare teams",
+  "section": "Activity Overview and Objectives",
+  "topics": [
+    "dietary approaches",
+    "counseling strategies",
+    "learning objectives"
+  ],
+  "boundary_type": "section_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "dietary assessment",
+            "dietary planning",
+            "counseling"
+          ],
+          "knowledge": [
+            "Mediterranean diet",
+            "DASH diet",
+            "low-fat diets",
+            "low-carb diets",
+            "intermittent fasting",
+            "dietary approaches for chronic conditions"
+          ],
+          "skills": [
+            "nutrition counseling",
+            "dietary planning",
+            "culturally sensitive communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient obesity management"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "motivational interviewing",
+            "behavioral barrier assessment"
+          ],
+          "knowledge": [
+            "behavioral barriers",
+            "psychological barriers",
+            "adherence strategies"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "role-play scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention settings"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.75,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "team collaboration",
+            "interprofessional care planning"
+          ],
+          "knowledge": [
+            "interprofessional team roles",
+            "collaborative care models"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "team-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary obesity care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "patients with chronic conditions"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.4 (dietary counseling supports behavioral interventions)",
+      "B.2 -> C.1 (nutrition planning requires team approach)",
+      "B.4 -> C.1 (behavioral interventions in team context)"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "communication skills",
+      "understanding of behavior change principles",
+      "cultural competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case vignette",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "dietary assessment",
+            "dietary planning",
+            "counseling"
+          ],
+          "knowledge": [
+            "Mediterranean diet",
+            "DASH diet",
+            "low-fat diets",
+            "low-carb diets",
+            "intermittent fasting",
+            "dietary approaches for chronic conditions"
+          ],
+          "skills": [
+            "nutrition counseling",
+            "dietary planning",
+            "culturally sensitive communication"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "role-play scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "motivational interviewing",
+            "behavioral barrier assessment"
+          ],
+          "knowledge": [
+            "behavioral barriers",
+            "psychological barriers",
+            "adherence strategies"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "behavioral counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "team-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team collaboration",
+            "interprofessional care planning"
+          ],
+          "knowledge": [
+            "interprofessional team roles",
+            "collaborative care models"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part07",
+  "chunk_index": 1,
+  "content": "Obesity and Cancer References:\n296-299. [References on cancer prevalence and obesity relationships]\n300. Spyrou N, et al.: Classic and Novel Adipocytokines at the Intersection of Obesity and Cancer\n301-306. [References covering molecular mechanisms, obesity surgery, breast cancer risk, and dietary factors]\n307-314. [References on meat intake, oxidative stress, antioxidants, and ultra-processed foods in cancer]",
+  "section": "Cancer References",
+  "topics": [
+    "obesity and cancer",
+    "cancer risk",
+    "diet and cancer"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cancer risk assessment"
+          ],
+          "knowledge": [
+            "obesity-cancer relationships",
+            "adipocytokine mechanisms",
+            "cancer risk factors"
+          ],
+          "skills": [
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "oncology risk assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "molecular mechanisms",
+            "oxidative stress",
+            "cancer pathophysiology"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "cancer screening and prevention"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary recommendations"
+          ],
+          "knowledge": [
+            "meat intake effects",
+            "ultra-processed foods",
+            "antioxidants"
+          ],
+          "skills": [
+            "nutrition counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "patient education scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "cancer prevention nutrition counseling"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.2",
+      "A.12 -> A.10",
+      "B.2 -> B.8"
+    ],
+    "prerequisites": [
+      "basic oncology knowledge",
+      "nutrition science fundamentals",
+      "pathophysiology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "cancer risk assessment"
+          ],
+          "knowledge": [
+            "obesity-cancer relationships",
+            "adipocytokine mechanisms",
+            "cancer risk factors"
+          ],
+          "skills": [
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "molecular mechanisms",
+            "oxidative stress",
+            "cancer pathophysiology"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "patient education scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary recommendations"
+          ],
+          "knowledge": [
+            "meat intake effects",
+            "ultra-processed foods",
+            "antioxidants"
+          ],
+          "skills": [
+            "nutrition counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

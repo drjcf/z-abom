@@ -1,0 +1,191 @@
+{
+  "doc_id": "COPD and Sleep Apnea Overlap - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Epidemiology\nDespite being among the most widespread pulmonary diseases globally, there's variability in the prevalence of concurrent COPD and OSA. Studies suggest approximately 1 in 10 individuals diagnosed with either COPD or OSA will, by chance alone, have the other disorder as well. A systematic review demonstrates a 1.0% to 3.6% rate of coexistence in the general and hospital populations.\n\nAs of 2019, COPD stands as the third leading cause of death globally, accounting for 3.23 million deaths. In 2017, 55% of the estimated 544.9 million individuals living with chronic respiratory disease could attribute their diagnosis to COPD. The global prevalence of COPD is estimated at 10%. Cigarette smoking contributes to 70% of cases in high-income countries and 30% in low- and middle-income countries.\n\nThe prevalence of isolated OSA in the US is approximately 30%, affecting 1 billion people worldwide. According to the Wisconsin Sleep Cohort, OSA prevalence in men and women aged 30 to 60 is 24% and 9%, respectively. Rising rates of obesity contribute to the increased prevalence of OSA.\n\nLimitations in determining the true prevalence of overlap syndrome include:\n- Differing diagnostic criteria for COPD and OSA across studies\n- Lack of standardized definition and specific diagnostic code\n- Updated scoring criteria variations\n- Inability to define additional breathing-related physiologic disturbances\n- Study selection bias\n- Varying cut-offs for apnea-hypopnea index\n- Effects of long-term oxygen therapy on results\n- Cost of overnight polysomnography",
+  "section": "Epidemiology",
+  "topics": [
+    "prevalence",
+    "mortality",
+    "diagnostic challenges"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess comorbidities",
+            "evaluate disease burden"
+          ],
+          "knowledge": [
+            "epidemiology of OSA in obesity",
+            "prevalence statistics",
+            "relationship between obesity and respiratory conditions"
+          ],
+          "skills": [
+            "risk assessment",
+            "epidemiological interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology-based vignettes"
+          ],
+          "cognitive_level": "Knowledge, Analyze"
+        },
+        "clinical_context": "population health, clinical risk assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "COPD-OSA overlap syndrome",
+            "prevalence of respiratory complications",
+            "diagnostic challenges"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "epidemiological analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "specialty care, pulmonary medicine"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "interpret epidemiological data"
+          ],
+          "knowledge": [
+            "study limitations",
+            "diagnostic criteria variations",
+            "research methodology"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "research interpretation"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "research application, clinical decision-making"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.9",
+      "C.5 -> A.10"
+    ],
+    "prerequisites": [
+      "understanding of epidemiology principles",
+      "basic knowledge of respiratory physiology",
+      "research methodology comprehension"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "epidemiology-based vignettes"
+        ],
+        "cognitive_level": "Knowledge, Analyze",
+        "focus": {
+          "steps": [
+            "assess comorbidities",
+            "evaluate disease burden"
+          ],
+          "knowledge": [
+            "epidemiology of OSA in obesity",
+            "prevalence statistics",
+            "relationship between obesity and respiratory conditions"
+          ],
+          "skills": [
+            "risk assessment",
+            "epidemiological interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "COPD-OSA overlap syndrome",
+            "prevalence of respiratory complications",
+            "diagnostic challenges"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "epidemiological analysis"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "research interpretation"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "interpret epidemiological data"
+          ],
+          "knowledge": [
+            "study limitations",
+            "diagnostic criteria variations",
+            "research methodology"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 290
+  }
+}

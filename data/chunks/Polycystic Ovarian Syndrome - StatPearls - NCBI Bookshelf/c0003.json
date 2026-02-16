@@ -1,0 +1,192 @@
+{
+  "doc_id": "Polycystic Ovarian Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Pathophysiology\nThe pathophysiology of PCOS is complex and multifactorial, with aberrancies in ovarian steroidogenesis, insulin resistance, antimullerian hormone (AMH), and Luteinizing hormone (LH) excess from dysfunction of the hypothalamic-pituitary-ovarian (HPO) axis. These pathways interact in numerous ways and at various points along the pathogenic chain. The bidirectional link between hyperinsulinemia and androgen excess is an essential pathogenetic feature. Insulin resistance leading to hyperinsulinemia is seen in 70% of females with PCOS. Impaired catecholamine sensitivity to lipolysis has been demonstrated as an early indicator of insulin resistance. Insulin is known to sensitize the ovary to LH by interfering with the process of homologous desensitization to LH in the normal ovulation cycle.\n\nTheca cells in PCOS exhibit overexpression of most steroidogenic enzymes and proteins involved in androgen synthesis. Granulosa cells prematurely luteinize primarily as a result of androgen and insulin excess. Additionally, hyperinsulinemia affects IGF-1 binding protein and SHBG in the liver, as well as the adrenal steroid response to hyperandrogenemia. Insulin resistance in PCOS is independent of adiposity. Circulating C-reactive protein is elevated in individuals with PCOS, irrespective of obesity, compared to controls, indicating low-grade chronic inflammation.",
+  "section": "Pathophysiology",
+  "topics": [
+    "hormonal dysfunction",
+    "insulin resistance",
+    "cellular mechanisms",
+    "inflammation"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "endocrine dysfunction"
+          ],
+          "knowledge": [
+            "PCOS pathophysiology",
+            "insulin resistance",
+            "hormonal interactions",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "interpreting pathophysiologic mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine/obesity clinic"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "understand disease mechanisms"
+          ],
+          "knowledge": [
+            "insulin resistance",
+            "hormonal dysfunction",
+            "inflammatory markers",
+            "relationship to obesity"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "specialty care setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "C-reactive protein",
+            "hormonal markers",
+            "insulin levels"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult females",
+      "reproductive age women"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "endocrine physiology knowledge",
+      "laboratory medicine basics",
+      "reproductive endocrinology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "endocrine dysfunction"
+          ],
+          "knowledge": [
+            "PCOS pathophysiology",
+            "insulin resistance",
+            "hormonal interactions",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "interpreting pathophysiologic mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "understand disease mechanisms"
+          ],
+          "knowledge": [
+            "insulin resistance",
+            "hormonal dysfunction",
+            "inflammatory markers",
+            "relationship to obesity"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "C-reactive protein",
+            "hormonal markers",
+            "insulin levels"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 225
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part04",
+  "chunk_index": 4,
+  "content": "Change Talk versus Sustain Talk:\n\nChange talk is language that moves a patient in a new direction. Sustain talk supports maintaining the status quo. Focus on patient's:\n\nDesires:\n- Change talk: \"I really want to lose weight\"\n- Sustain talk: \"I hate diet food\"\n\nAbilities:\n- Change talk: \"I know I can lose weight if I put my mind to it\"\n- Sustain talk: \"Every time I lose weight, I gain it back\"\n\nNeeds:\n- Change talk: \"I really have to get to a better weight\"\n- Sustain talk: \"I don't think my weight is affecting my health that much\"\n\nReasons:\n- Change talk: \"My diabetes would be better if I lost weight\"\n- Sustain talk: \"Food is such a stress reliever for me\"\n\nChange Metrics:\n1. Importance of Change (1-10 scale)\n2. Readiness to Change (1-10 scale)\n3. Confidence in Ability to Change (1-10 scale)\n\nKey technique: Ask \"why not a lower number\" to prompt change talk instead of \"why not a higher number\" which prompts sustain talk.",
+  "section": "Change Talk",
+  "topics": [
+    "behavior change language",
+    "assessment scales"
+  ],
+  "boundary_type": "conceptual_break",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying change readiness",
+            "using motivational interviewing techniques",
+            "assessing patient motivation"
+          ],
+          "knowledge": [
+            "change talk vs sustain talk",
+            "DARN framework (Desire, Ability, Reasons, Need)",
+            "change metrics scales"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "behavior change assessment",
+            "patient communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "response interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "behavioral counseling sessions"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessing patient readiness",
+            "facilitating patient engagement"
+          ],
+          "knowledge": [
+            "patient motivation assessment",
+            "shared decision-making principles"
+          ],
+          "skills": [
+            "patient communication",
+            "engagement techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "scenario-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial consultation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "monitoring progress",
+            "assessing ongoing motivation"
+          ],
+          "knowledge": [
+            "change metrics",
+            "progress assessment tools"
+          ],
+          "skills": [
+            "progress monitoring",
+            "motivational maintenance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "follow-up visits"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "B.4 -> B.2 (dietary counseling application)",
+      "B.4 -> B.3 (physical activity counseling)",
+      "B.1 -> B.4 (foundation for behavioral intervention)",
+      "B.4 -> B.10 (ongoing assessment)"
+    ],
+    "prerequisites": [
+      "basic counseling skills",
+      "motivational interviewing training",
+      "behavioral psychology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "response interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying change readiness",
+            "using motivational interviewing techniques",
+            "assessing patient motivation"
+          ],
+          "knowledge": [
+            "change talk vs sustain talk",
+            "DARN framework (Desire, Ability, Reasons, Need)",
+            "change metrics scales"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "behavior change assessment",
+            "patient communication"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "scenario-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "assessing patient readiness",
+            "facilitating patient engagement"
+          ],
+          "knowledge": [
+            "patient motivation assessment",
+            "shared decision-making principles"
+          ],
+          "skills": [
+            "patient communication",
+            "engagement techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring progress",
+            "assessing ongoing motivation"
+          ],
+          "knowledge": [
+            "change metrics",
+            "progress assessment tools"
+          ],
+          "skills": [
+            "progress monitoring",
+            "motivational maintenance"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 450
+  }
+}

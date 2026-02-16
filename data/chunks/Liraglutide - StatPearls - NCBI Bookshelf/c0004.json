@@ -1,0 +1,152 @@
+{
+  "doc_id": "Liraglutide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Administration\nAvailable Dosage Forms and Strengths\nLiraglutide is available in a prefilled pen containing 3 mL of a clear and colorless 6 mg/mL solution. This solution may be injected subcutaneously into the abdomen, thigh, or upper arm. Solutions containing 1.2 mg, 1.8 mg, and 3 mg are also available, though the injection dose may vary based on indication and age.\n\nAdult Dosage\nFor glycemic control: The recommended adult dose for glycemic control is 1.2 mg daily. Patients should start with an initial dose of 0.6 mg daily for the first week and increase to 1.2 mg daily at the beginning of week 2. Increasing the dose to 1.8 mg daily may be necessary if glucose levels remain uncontrolled. An outline of dosing for glycemic control is as follows:\nWeek 1: 0.6 mg daily\nWeek 2: 1.2 mg daily (if necessary)\nWeek 3: 1.8 mg daily (if necessary)\n\nFor weight loss: The recommended adult dose is 3 mg daily. Patients should start with an initial dose of 0.6 mg daily for the first week and increase the dose by 0.6 mg every week until the target dose of 3 mg is achieved. An outline of the dosing schedule for weight loss is as follows:\nWeek 1: 0.6 mg daily\nWeek 2: 1.2 mg daily\nWeek 3: 1.8 mg daily\nWeek 4: 2.4 mg daily\nWeek 5+: 3 mg daily\n\nIf a dose is missed, another should not be administered immediately. Patients should wait for the next scheduled injection and continue with regular dosing. If more than 3 days of injections have been missed, patients should reinitiate treatment at 0.6 mg daily and follow the original titration information used when therapy was initiated.",
+  "section": "Administration and Dosing",
+  "topics": [
+    "dosage forms",
+    "dosing schedules",
+    "missed doses"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication dosing",
+            "titration schedules",
+            "administration routes",
+            "missed dose management"
+          ],
+          "knowledge": [
+            "liraglutide formulations",
+            "dosing protocols for weight loss",
+            "dosing protocols for glycemic control",
+            "injection techniques"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose titration management",
+            "patient instruction"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes",
+            "dosing calculations"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "outpatient obesity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication monitoring",
+            "dose adjustment protocols"
+          ],
+          "knowledge": [
+            "follow-up scheduling",
+            "dose modification criteria"
+          ],
+          "skills": [
+            "medication monitoring",
+            "treatment adjustment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal patient care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.10",
+      "B.5 -> B.8",
+      "B.5 -> B.9"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "medication prescribing competency",
+      "understanding of GLP-1 receptor agonists",
+      "injection technique knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes",
+          "dosing calculations"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "medication dosing",
+            "titration schedules",
+            "administration routes",
+            "missed dose management"
+          ],
+          "knowledge": [
+            "liraglutide formulations",
+            "dosing protocols for weight loss",
+            "dosing protocols for glycemic control",
+            "injection techniques"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose titration management",
+            "patient instruction"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "medication monitoring",
+            "dose adjustment protocols"
+          ],
+          "knowledge": [
+            "follow-up scheduling",
+            "dose modification criteria"
+          ],
+          "skills": [
+            "medication monitoring",
+            "treatment adjustment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

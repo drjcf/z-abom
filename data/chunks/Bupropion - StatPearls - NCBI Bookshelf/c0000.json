@@ -1,0 +1,207 @@
+{
+  "doc_id": "Bupropion - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Bupropion is an antidepressant medication that has received FDA approval for the treatment of depression and seasonal affective disorder and as an aid for smoking cessation. Since its approval in 1985, bupropion has been utilized off-label for various conditions, including antidepressant-induced sexual dysfunction, depression associated with bipolar disorder, obesity, and ADHD in pediatric patients.\n\nFDA-Approved Indications:\n- Adult depression\n- Seasonal affective disorder\n- Smoking cessation\n\nOff-Label Uses:\n- Antidepressant-induced sexual dysfunction\n- Attention-deficit/hyperactivity disorder (ADHD)\n- Depression associated with bipolar disorder\n- Obesity\n- ADHD in pediatric patients\n\nThe American Gastroenterological Association (AGA) advises incorporating naltrexone-bupropion extended-release (ER) alongside lifestyle changes for adults with obesity. The American Thoracic Society (ATS) guidelines suggest that bupropion can be used for tobacco dependence, with varenicline preferred. The American Society of Addiction Medicine guidelines suggest considering bupropion for cocaine use disorder and amphetamine-type stimulant use disorder.",
+  "section": "Introduction and Indications",
+  "topics": [
+    "indications",
+    "FDA approval",
+    "off-label uses",
+    "guidelines"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "off-label prescribing considerations",
+            "guideline-based recommendations"
+          ],
+          "knowledge": [
+            "bupropion mechanism",
+            "FDA approved indications",
+            "off-label uses",
+            "clinical guidelines",
+            "combination therapy options"
+          ],
+          "skills": [
+            "pharmacotherapy selection",
+            "guideline interpretation",
+            "risk-benefit assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes",
+            "guideline interpretation"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity pharmacotherapy management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "guideline implementation",
+            "evidence-based recommendation interpretation"
+          ],
+          "knowledge": [
+            "AGA guidelines",
+            "ATS guidelines",
+            "ASAM guidelines"
+          ],
+          "skills": [
+            "clinical guideline application",
+            "evidence assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "guideline-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "clinical guideline implementation"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "managing obesity with psychiatric comorbidities",
+            "addressing multiple conditions"
+          ],
+          "knowledge": [
+            "depression management",
+            "ADHD considerations",
+            "bipolar disorder implications"
+          ],
+          "skills": [
+            "complex case management",
+            "medication selection with comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complex case vignettes",
+            "management decision MCQs"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "obesity with psychiatric comorbidities"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> C.5",
+      "B.9 -> C.5"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "psychiatric condition management",
+      "clinical guideline interpretation",
+      "medication prescribing competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes",
+          "guideline interpretation"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "off-label prescribing considerations",
+            "guideline-based recommendations"
+          ],
+          "knowledge": [
+            "bupropion mechanism",
+            "FDA approved indications",
+            "off-label uses",
+            "clinical guidelines",
+            "combination therapy options"
+          ],
+          "skills": [
+            "pharmacotherapy selection",
+            "guideline interpretation",
+            "risk-benefit assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "guideline-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "guideline implementation",
+            "evidence-based recommendation interpretation"
+          ],
+          "knowledge": [
+            "AGA guidelines",
+            "ATS guidelines",
+            "ASAM guidelines"
+          ],
+          "skills": [
+            "clinical guideline application",
+            "evidence assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "complex case vignettes",
+          "management decision MCQs"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "managing obesity with psychiatric comorbidities",
+            "addressing multiple conditions"
+          ],
+          "knowledge": [
+            "depression management",
+            "ADHD considerations",
+            "bipolar disorder implications"
+          ],
+          "skills": [
+            "complex case management",
+            "medication selection with comorbidities"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 450
+  }
+}

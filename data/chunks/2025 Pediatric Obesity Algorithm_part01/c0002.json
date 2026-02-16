@@ -1,0 +1,186 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part01",
+  "chunk_index": 2,
+  "content": "Disclaimer and Permissions:\nThe Pediatric Obesity Algorithm is not a substitute for medical judgment and should not be considered medical advice. Content based on medical literature and clinical experience. Recommendations may not be appropriate in all situations. Decisions must consider local resources and individual patient circumstances.\n\nOMA owns copyright. Content may be used with proper citation:\nCuda S, O'Hara V, et al. Pediatric Obesity Algorithm, presented by the Obesity Medicine Association. [Citation details]",
+  "section": "Legal",
+  "topics": [
+    "disclaimer",
+    "permissions",
+    "citation"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "medical judgment considerations",
+            "disclaimers and limitations",
+            "proper citation requirements"
+          ],
+          "skills": [
+            "clinical decision making",
+            "ethical practice considerations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "medical literature basis",
+            "clinical experience integration"
+          ],
+          "skills": [
+            "applying evidence to practice",
+            "considering local resources"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.11",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "pediatric obesity management",
+            "individual patient circumstances"
+          ],
+          "skills": [
+            "adapting recommendations",
+            "considering patient-specific factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "C.4 -> C.5",
+      "C.5 -> B.11",
+      "C.4 -> B.11"
+    ],
+    "prerequisites": [
+      "understanding of medical ethics",
+      "knowledge of evidence-based medicine principles",
+      "familiarity with pediatric obesity management"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "medical judgment considerations",
+            "disclaimers and limitations",
+            "proper citation requirements"
+          ],
+          "skills": [
+            "clinical decision making",
+            "ethical practice considerations"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "medical literature basis",
+            "clinical experience integration"
+          ],
+          "skills": [
+            "applying evidence to practice",
+            "considering local resources"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "pediatric obesity management",
+            "individual patient circumstances"
+          ],
+          "skills": [
+            "adapting recommendations",
+            "considering patient-specific factors"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 120
+  }
+}

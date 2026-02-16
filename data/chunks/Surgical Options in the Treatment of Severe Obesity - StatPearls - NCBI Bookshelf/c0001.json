@@ -1,0 +1,177 @@
+{
+  "doc_id": "Surgical Options in the Treatment of Severe Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is a chronic illness that affects children, adolescents, and adults globally. According to the World Health Organization, approximately 35% of adults and 17% of children are obese in the United States. Worldwide, there are 650 million obese adults and 42 million obese children under the age of 5. The definition of obesity is a body mass index greater than or equal to 30 kg/m2 with further delineation into classes. Obesity has a psychosocial impact and an increase in medical and economic complications. With increased adipose tissue deposition, there is an increase in comorbid conditions and medical complications. These comorbidities include Type 2 diabetes mellitus, cardiovascular disease, cerebrovascular accidents, malignancies like colon, breast, and uterine cancers, osteoarthritis, obstructive sleep apnea, major depressive disorder, and liver disease. A positive correlation is seen with increased complications and increased fat deposition. Weight loss decreases medical complications such as hypertension and Type 2 Diabetes Mellitus. From a socioeconomic standpoint, treating obesity and its associated complications results in the United States alone expending more than $200 billion per year, which equals more than 20% of US health expenditure overall. Costs also are associated with missed work and a decreased life expectancy.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "obesity definition",
+    "obesity complications",
+    "economic impact"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity definition and classification",
+            "major complications",
+            "relationship between adiposity and complications"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "primary care and specialty settings"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "major comorbidities",
+            "relationship between obesity and comorbid conditions"
+          ],
+          "skills": [
+            "identifying comorbidities",
+            "understanding disease associations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "BMI definition and classification",
+            "anthropometric measurements"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "screening and assessment"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiological data",
+            "economic impact",
+            "public health significance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of BMI calculation",
+      "knowledge of common chronic diseases"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "obesity definition and classification",
+            "major complications",
+            "relationship between adiposity and complications"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "matching"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "major comorbidities",
+            "relationship between obesity and comorbid conditions"
+          ],
+          "skills": [
+            "identifying comorbidities",
+            "understanding disease associations"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "BMI definition and classification",
+            "anthropometric measurements"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

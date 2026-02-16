@@ -1,0 +1,196 @@
+{
+  "doc_id": "Obesity and Set-Point Theory - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Issues of Concern\nFactors That Alter the Set Point\n\nGenetics\nInterpersonal variation in obesity despite exposure to similar obesogenic environments may suggest a prominent genetic role in determining set point. Obesity has a strong heritability factor. Monogenic forms of obesity involving mutations of leptin, leptin receptor, and melanocortin 4 receptor (MC4R) are identified and can alter the set point leading to obesity. However, these forms of obesity are not very common, and polygenic involvement is more common.\n\nBased on genome-wide association studies, multiple genes are involved with obesity, and each gene contributes to minor effects promoting obesity. In any given environment, individuals who inherit large gene subsets have a higher tendency to become overweight. The role of genetics in the pathophysiology of obesity is demonstrated by studies that report identical responses in body weight to overfeeding or underfeeding among monozygotic twins.\n\nEpigenetics\nEnvironmental and nutritional factors can alter histones, leading to persistent changes that last a lifetime and can pass through paternal and maternal generations. In utero exposure can cause epigenetic variations, such as gestational diabetes exposure resulting in methylated DNA changes that lead to multiple adiposity-related outcomes. This phenomenon was discovered through epigenome-wide association analysis, highlighting the crucial role of maternal health in obesity.",
+  "section": "Issues of Concern",
+  "topics": [
+    "genetics",
+    "epigenetics",
+    "obesity heritability"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "set-point theory basics"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "epigenetic factors"
+          ],
+          "knowledge": [
+            "monogenic obesity forms",
+            "polygenic obesity",
+            "genetic heritability",
+            "epigenetic mechanisms",
+            "maternal factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "genetic risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "genetic counseling, prenatal care, family history assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "genetic mutations",
+            "maternal diabetes effects",
+            "intergenerational transmission"
+          ],
+          "skills": [
+            "identifying genetic contributors",
+            "assessing family history"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty consultation, genetic testing"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "in utero exposures",
+            "transgenerational effects",
+            "developmental programming"
+          ],
+          "skills": [
+            "lifecycle risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "developmental case scenarios"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "prenatal care, pediatric obesity prevention"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "prenatal",
+      "pediatric",
+      "adult",
+      "transgenerational"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> A.13",
+      "A.12 -> B.1",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of epigenetics",
+      "familiarity with developmental biology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "epigenetic factors"
+          ],
+          "knowledge": [
+            "monogenic obesity forms",
+            "polygenic obesity",
+            "genetic heritability",
+            "epigenetic mechanisms",
+            "maternal factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "genetic risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "genetic mutations",
+            "maternal diabetes effects",
+            "intergenerational transmission"
+          ],
+          "skills": [
+            "identifying genetic contributors",
+            "assessing family history"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "developmental case scenarios"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "in utero exposures",
+            "transgenerational effects",
+            "developmental programming"
+          ],
+          "skills": [
+            "lifecycle risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 225
+  }
+}

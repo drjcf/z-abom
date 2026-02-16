@@ -1,0 +1,190 @@
+{
+  "doc_id": "Surgical Options in the Treatment of Severe Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Metabolic or bariatric surgery has increased worldwide. In 2018, approximately 394,431 bariatric procedures were performed, according to the International Federation of Surgery of Obesity and Metabolic Diseases. When discussing bariatric procedures, it is prudent to discuss obesity classifications. Class 1 is defined as a BMI of 30 to <35. Class 2 is defined as a BMI of 35 to <40. Class 3, categorized as 'severe obesity,' is defined as a BMI greater than or equal to 40. The National Institute of Health Consensus Development Panel in 1991 outlined the indications for surgical management of class 3, severe obesity, which the American Bariatric Society later revised in 2004.\n\nCandidates for bariatric surgery include adults with a BMI greater than or equal to 40 kg/m2 without comorbid conditions or adults with a BMI between 35 to 39.9 kg/m2 with at least 1 serious comorbidity. These comorbidities include diabetes mellitus, obstructive sleep apnea, hyperlipidemia, obstructive hypoventilation syndrome, hypertension, Pickwickian syndrome, non-alcoholic fatty liver disease, non-alcoholic steatohepatitis, pseudotumor cerebri, gastroesophageal reflux disorder, asthma, venous stasis disease, as well as debilitating arthritis.",
+  "section": "Bariatric Surgery Candidacy",
+  "topics": [
+    "obesity classification",
+    "surgical indications",
+    "qualifying conditions"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "obesity classification",
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "obesity classes",
+            "BMI thresholds",
+            "severity criteria"
+          ],
+          "skills": [
+            "BMI classification",
+            "severity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Remember, Apply"
+        },
+        "clinical_context": "obesity assessment and classification"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "indication criteria"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "comorbidity evaluation"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 1.0,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "surgical candidacy assessment",
+            "referral criteria"
+          ],
+          "knowledge": [
+            "bariatric surgery indications",
+            "BMI thresholds",
+            "comorbidity requirements"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical referral"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignette"
+          ],
+          "cognitive_level": "Apply, Analyze, Evaluate"
+        },
+        "clinical_context": "bariatric surgery referral and management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.7",
+      "A.10 -> B.7"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity classification",
+      "basic medical evaluation skills",
+      "understanding of surgical risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Remember, Apply",
+        "focus": {
+          "steps": [
+            "obesity classification",
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "obesity classes",
+            "BMI thresholds",
+            "severity criteria"
+          ],
+          "skills": [
+            "BMI classification",
+            "severity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "indication criteria"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "clinical vignette"
+        ],
+        "cognitive_level": "Apply, Analyze, Evaluate",
+        "focus": {
+          "steps": [
+            "surgical candidacy assessment",
+            "referral criteria"
+          ],
+          "knowledge": [
+            "bariatric surgery indications",
+            "BMI thresholds",
+            "comorbidity requirements"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical referral"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

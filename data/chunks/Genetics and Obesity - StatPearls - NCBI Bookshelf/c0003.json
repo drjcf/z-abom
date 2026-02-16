@@ -1,0 +1,186 @@
+{
+  "doc_id": "Genetics and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Function\nGenetic and epigenetic variations contribute to obesity by influencing the function of metabolic pathways in the body and regulating neural pathways and appetite centers. These variations influence insulin resistance, dyslipidemia, inflammation, hypertension, and ectopic fat deposition-especially in the liver, which are the markers of obesity. Genetic mutations can be inherited in an autosomal dominant or autosomal recessive manner and are influenced by genetic mechanisms of deletion, genetic imprinting, and translocation.\n\nCrucial periods for epigenetic changes have been identified, especially during fetal growth. Key factors influencing these epigenetic changes include:\n\n1. Maternal nutrition - both over and undernutrition affecting fetal development and leading to intergenerational effects\n2. Maternal exposure to toxins like organochlorides, polycyclic aromatic hydrocarbons, arsenic\n3. Maternal stress and its association with diet-induced obesity\n4. Maternal diabetes, younger maternal age, low pre-pregnancy weight\n5. Nutritional disturbances in postnatal environments\n6. Altered gut microbial flora\n7. Paternal nutrition and metabolic status\n8. Lifestyle factors including diet, sleep, and physical activity\n\nThese factors have been studied in various animal models including sheep, pigs, mice, rats, macaques, and drosophila. Human studies utilize tissues including peripheral blood-leukocytes, cord blood, liver, pancreas, skeletal muscle, and adipose tissue.",
+  "section": "Function and Mechanisms",
+  "topics": [
+    "genetic mechanisms",
+    "epigenetic factors",
+    "research methods"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic understanding of genetics"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "epigenetic assessment"
+          ],
+          "knowledge": [
+            "genetic contributions to obesity",
+            "epigenetic mechanisms",
+            "inheritance patterns",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "genetic counseling, primary care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "maternal factors",
+            "environmental influences",
+            "metabolic complications"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "prenatal care, pediatric obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "life course considerations"
+          ],
+          "knowledge": [
+            "developmental periods",
+            "intergenerational effects"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "preventive medicine"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "prenatal",
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.13",
+      "A.11 -> B.1"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of epigenetics",
+      "developmental biology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "epigenetic assessment"
+          ],
+          "knowledge": [
+            "genetic contributions to obesity",
+            "epigenetic mechanisms",
+            "inheritance patterns",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "maternal factors",
+            "environmental influences",
+            "metabolic complications"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "life course considerations"
+          ],
+          "knowledge": [
+            "developmental periods",
+            "intergenerational effects"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

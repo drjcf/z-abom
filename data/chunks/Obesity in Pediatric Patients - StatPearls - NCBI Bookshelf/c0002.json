@@ -1,0 +1,201 @@
+{
+  "doc_id": "Obesity in Pediatric Patients - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology\nObesity is a multifactorial condition, resulting from a complex interplay among genetic, biological, environmental, socioeconomic, and cultural drivers. Genetics and biology are predetermined, while other contributors may be modified. Modifiable factors include family behaviors related to eating, sleeping, and exercise, access to healthy food in schools and communities, availability of safe places for physical activity, and adverse childhood experiences.\n\nWeight gain occurs when energy intake chronically exceeds energy expenditure, with both measured in calories, eventually leading to obesity. Genetic determinants play a lesser role. Shifting food preferences in recent decades have been influenced by marketing and the increased availability of high-calorie, processed foods, such as fast food and sugar-sweetened beverages. The widespread consumption of hyperpalatable, energy-dense foods, combined with larger portion sizes and frequent snacking, has been strongly associated with the rising prevalence of obesity in industrialized nations.\n\nDecreased physical activity and increased screen time\u2014via smartphones, computers, televisions, and video games\u2014contribute to the problem. Studies show obesity rates rose during the COVID-19 pandemic when school closures led to more screen and sedentary time, replacing active play and physical activities. Feeding patterns are culturally influenced, with children often modeling their behavior after their parents and families from a young age. Research indicates that higher parental education and regular family meals have a positive influence on children's healthy food choices.",
+  "section": "Etiology",
+  "topics": [
+    "obesity causes",
+    "lifestyle factors",
+    "environmental influences"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental contributors",
+            "energy balance principles",
+            "sociocultural factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "identifying contributing factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "c",
+            "d"
+          ],
+          "knowledge": [
+            "lifestyle patterns",
+            "environmental influences",
+            "family behaviors",
+            "screen time impact"
+          ],
+          "skills": [
+            "history taking",
+            "lifestyle assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, specialty clinics"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "behavioral patterns",
+            "family influence",
+            "screen time habits",
+            "cultural factors"
+          ],
+          "skills": [
+            "behavioral assessment",
+            "identifying modifiable factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case scenario",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral counseling settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.4",
+      "A.2 -> A.11",
+      "A.2 -> B.4"
+    ],
+    "prerequisites": [
+      "basic understanding of energy balance",
+      "knowledge of behavioral medicine principles",
+      "understanding of social determinants of health"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental contributors",
+            "energy balance principles",
+            "sociocultural factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "identifying contributing factors"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "c",
+            "d"
+          ],
+          "knowledge": [
+            "lifestyle patterns",
+            "environmental influences",
+            "family behaviors",
+            "screen time impact"
+          ],
+          "skills": [
+            "history taking",
+            "lifestyle assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "case scenario",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "behavioral patterns",
+            "family influence",
+            "screen time habits",
+            "cultural factors"
+          ],
+          "skills": [
+            "behavioral assessment",
+            "identifying modifiable factors"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 275
+  }
+}

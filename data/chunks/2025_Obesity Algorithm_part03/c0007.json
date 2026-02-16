@@ -1,0 +1,188 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 7,
+  "content": "Body Composition Takeaway Messages:\n1. Lean body mass is total body mass less stored fat in adipose tissue\n2. DXA scans can measure body fat, android fat, lean mass, and bone density\n3. Water comprises ~60% of body weight in lean individuals, as low as 40% in obesity\n4. Skinfold calipers are inexpensive but user dependent and potentially inaccurate\n5. Bone ash weight contributes ~3-10 pounds to total body weight\n6. Bioelectrical impedance is hydration-dependent\n7. Percent body fat mass ranges from <5% to >70%\n8. Waist circumference best assesses android fat\n9. Air displacement assessment depends on clothing and hydration\n10. Body composition measurement methods vary in accuracy, reproducibility, expense and accessibility\n\nBody Compartments:\nFat-free Mass: Total mass minus all body fat, including essential fat\nLean Body Mass: Total mass minus storage fat but including essential organ fat",
+  "section": "Body Composition",
+  "topics": [
+    "body composition principles",
+    "measurement methods",
+    "compartment definitions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "measurement methods",
+            "interpretation",
+            "limitations"
+          ],
+          "knowledge": [
+            "body composition components",
+            "measurement techniques",
+            "normal ranges",
+            "limitations of each method",
+            "compartment definitions"
+          ],
+          "skills": [
+            "selecting appropriate measurement method",
+            "interpreting results",
+            "understanding limitations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based",
+            "interpretation scenarios"
+          ],
+          "cognitive_level": [
+            "Recall",
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient assessment, research settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "anthropometric measurements",
+            "relationship to body composition"
+          ],
+          "skills": [
+            "measuring waist circumference"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "technique assessment"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "primary care, specialty clinics"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "DXA interpretation"
+          ],
+          "knowledge": [
+            "imaging techniques for body composition"
+          ],
+          "skills": [
+            "interpreting DXA results"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "image interpretation",
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "specialty assessment"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "applicable across age groups"
+    ],
+    "cross_task_relationships": [
+      "A.5 -> A.4 (anthropometric correlation)",
+      "A.5 -> A.7 (imaging studies)",
+      "A.5 -> A.10 (severity assessment)"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology",
+      "understanding of measurement principles",
+      "statistical concepts for method comparison"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "case-based",
+          "interpretation scenarios"
+        ],
+        "cognitive_level": [
+          "Recall",
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "measurement methods",
+            "interpretation",
+            "limitations"
+          ],
+          "knowledge": [
+            "body composition components",
+            "measurement techniques",
+            "normal ranges",
+            "limitations of each method",
+            "compartment definitions"
+          ],
+          "skills": [
+            "selecting appropriate measurement method",
+            "interpreting results",
+            "understanding limitations"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "technique assessment"
+        ],
+        "cognitive_level": [
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "anthropometric measurements",
+            "relationship to body composition"
+          ],
+          "skills": [
+            "measuring waist circumference"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

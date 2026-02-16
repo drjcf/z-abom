@@ -1,0 +1,193 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology and Epidemiology\nThe precise etiology of glucose intolerance remains unclear. There appears to be an interaction between genetic and epigenetic factors with a sedentary lifestyle and poor dietary habits. Defects in both insulin resistance and insulin secretion are important in declaring the clinical syndrome.\n\nFrom 2009 through 2012, the prevalence of pre-diabetes in the United States was 37% in adults older than 20 years and 51% in those older than 65 years. According to ADA, in 2015, 84.1 million Americans age 18 and older had prediabetes. People with IGT are generally asymptomatic and have only increased glucose level; therefore, a large proportion of these patients remains undiagnosed.\n\nIn 2010, the worldwide prevalence of glucose intolerance was about 8%. In the United States, about 57 million people had IFG while 30 million had IGT. In a study of progression from normal glucose tolerance (NGT) to IGT, 14% of participants with NGT had progressed to IFG and 48% to IGT by 10 years. Zhang et al. did a systematic review on the A1C level and future risk of diabetes and found that as A1C increased from 6.0% to 6.5%, 5-year incidence of diabetes showed an increase of 25% to 50%.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "disease causes",
+    "prevalence statistics",
+    "disease progression"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "etiology assessment",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "lifestyle contributions",
+            "insulin resistance mechanisms",
+            "pathophysiology of glucose intolerance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "primary care, endocrinology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "assess progression risk"
+          ],
+          "knowledge": [
+            "prediabetes prevalence",
+            "progression patterns",
+            "A1C risk stratification"
+          ],
+          "skills": [
+            "risk stratification",
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology-based questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "preventive medicine, primary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "A1C interpretation",
+            "glucose tolerance testing",
+            "IFG/IGT criteria"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "lab interpretation scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "laboratory medicine fundamentals",
+      "epidemiology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "etiology assessment",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "lifestyle contributions",
+            "insulin resistance mechanisms",
+            "pathophysiology of glucose intolerance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "epidemiology-based questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "assess progression risk"
+          ],
+          "knowledge": [
+            "prediabetes prevalence",
+            "progression patterns",
+            "A1C risk stratification"
+          ],
+          "skills": [
+            "risk stratification",
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "lab interpretation scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "A1C interpretation",
+            "glucose tolerance testing",
+            "IFG/IGT criteria"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

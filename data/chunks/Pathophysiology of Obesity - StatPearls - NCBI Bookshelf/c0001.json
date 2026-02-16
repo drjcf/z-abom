@@ -1,0 +1,217 @@
+{
+  "doc_id": "Pathophysiology of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is one of the most common preventable diseases. It is a major public health concern. Obesity has a multifactorial etiology that includes genetic, environmental, socioeconomic, and behavioral or psychological influences. Obesity results from a chronic positive energy balance regulated by a complex interaction between endocrine tissues and the central nervous system.\n\nObesity measurement can be used to estimate morbidity and mortality. Body mass index (BMI) has been used to screen overweight and obese individuals. However, waist circumference is the best anthropometric indicator of visceral fat and a better predictor of metabolic disorders such as diabetes, hypertension, and dyslipidemia. People with a normal BMI with a large waist are at higher risk. Furthermore, hip circumference is inversely related to metabolic syndrome. Large hip circumference is related to lower risks of diabetes and coronary heart disease. This is probably due to having a large muscle mass in the hip region.\n\nCompared to the Body Mass Index (BMI), the Visceral Adiposity Index (VAI) is a more specific and sensitive examination tool. The VAI is, therefore, a reliable indicator of increased patient risk for cardiometabolic diseases. There is currently a lack of scientific knowledge regarding the biochemical and physiologic mechanisms associated with this.",
+  "section": "Introduction",
+  "topics": [
+    "obesity definition",
+    "measurement methods",
+    "risk assessment"
+  ],
+  "boundary_type": "section_content",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental factors",
+            "socioeconomic factors",
+            "behavioral/psychological factors",
+            "energy balance mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "general obesity medicine practice"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "BMI measurement",
+            "waist circumference significance",
+            "hip circumference interpretation",
+            "visceral adiposity index",
+            "anthropometric indicators"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "screening and risk assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "relationship to metabolic disorders",
+            "cardiovascular risk assessment",
+            "diabetes risk assessment",
+            "cardiometabolic disease indicators"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "risk assessment and prevention"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "visceral fat assessment",
+            "body composition indicators",
+            "muscle mass interpretation"
+          ],
+          "skills": [
+            "body composition analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "assessment and monitoring"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.4 -> A.5",
+      "A.11 -> A.10"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "understanding of metabolic processes",
+      "anthropometric measurement techniques"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental factors",
+            "socioeconomic factors",
+            "behavioral/psychological factors",
+            "energy balance mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "BMI measurement",
+            "waist circumference significance",
+            "hip circumference interpretation",
+            "visceral adiposity index",
+            "anthropometric indicators"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "knowledge": [
+            "relationship to metabolic disorders",
+            "cardiovascular risk assessment",
+            "diabetes risk assessment",
+            "cardiometabolic disease indicators"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "visceral fat assessment",
+            "body composition indicators",
+            "muscle mass interpretation"
+          ],
+          "skills": [
+            "body composition analysis"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

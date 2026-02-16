@@ -1,0 +1,157 @@
+{
+  "doc_id": "Prader-Willi Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology and Epidemiology:\nPWS results from the absence of gene expression of the paternally inherited genes on the 15q11.2-q13 chromosome. Approximately 70% of cases result from errors in genomic imprinting due to a paternal deletion, while maternal uniparental disomy is responsible for about 25% of cases. Fewer cases stem from defects in the imprinting center. PWS was the first genetic disorder identified to be caused by genomic imprinting, where the expression of a gene depends on the parental sex that donated the affected gene.\n\nPWS has a prevalence of 1 in every 20,000 to 30,000 births. Worldwide, around 400,000 individuals are affected, with 20,000 residing in the United States. This condition stands as the most prevalent genetic cause of life-threatening obesity. Both females and males are equally affected, with no discernible differences noted among racial and ethnic groups.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "genetic causes",
+    "prevalence",
+    "demographics"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic disease definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "genetic causes of obesity",
+            "Prader-Willi syndrome pathophysiology",
+            "prevalence of genetic obesity disorders"
+          ],
+          "skills": [
+            "identifying genetic causes of obesity",
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "genetic evaluation settings"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "genetic comorbidities",
+            "syndromic obesity"
+          ],
+          "skills": [
+            "recognizing genetic syndromes",
+            "identifying contributing conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "specialty clinics"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiology across life stages",
+            "genetic conditions management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "long-term management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.13",
+      "A.11 -> B.8"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of syndromic conditions",
+      "differential diagnosis skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "genetic causes of obesity",
+            "Prader-Willi syndrome pathophysiology",
+            "prevalence of genetic obesity disorders"
+          ],
+          "skills": [
+            "identifying genetic causes of obesity",
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "genetic comorbidities",
+            "syndromic obesity"
+          ],
+          "skills": [
+            "recognizing genetic syndromes",
+            "identifying contributing conditions"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "epidemiology across life stages",
+            "genetic conditions management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

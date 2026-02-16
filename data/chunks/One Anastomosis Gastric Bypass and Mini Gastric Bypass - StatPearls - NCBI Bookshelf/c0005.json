@@ -1,0 +1,144 @@
+{
+  "doc_id": "One Anastomosis Gastric Bypass and Mini Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Vascular Supply\nThe arterial blood supply to the stomach includes:\n\nCeliac trunk: This originates from the abdominal aorta with 3 major branches: the left gastric, common hepatic, and splenic arteries.\n\nCommon hepatic artery: gives off the gastroduodenal artery, which runs behind the first portion of the duodenum.\n\nLeft gastric artery: This artery arises from the celiac trunk to run along the superior portion of the stomach's lesser curvature and anastomose with the right gastric artery\n\nRight gastric artery: This artery originates from the proper hepatic artery to run along the inferior portion of the stomach's lesser curvature and anastomose with the left gastric artery.\n\nLeft gastroepiploic artery: This artery arises from the splenic artery to run along the superior portion of the stomach's greater curvature, and anastomose with the right gastroepiploic artery. This is the principal blood supply to the stomach after sleeve gastrectomy. The left gastroepiploic artery gives off many posterior branches, which should remain uninterrupted during the dissection of the stomach's posterior surface.\n\nRight gastroepiploic artery: This artery arises from the gastroduodenal artery to run along the inferior portion of the stomach's greater curvature and anastomose with the left gastroepiploic artery.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "vascular anatomy",
+    "blood supply",
+    "surgical considerations"
+  ],
+  "boundary_type": "subsection_header",
+  "context_needed": [
+    "previous stomach anatomy"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "surgical anatomy",
+            "vascular considerations"
+          ],
+          "knowledge": [
+            "gastric vascular supply",
+            "surgical landmarks",
+            "sleeve gastrectomy anatomy"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying vascular risks"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "anatomical diagrams",
+            "surgical case vignettes"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery preparation and management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "vascular anatomy",
+            "potential bleeding risks",
+            "post-surgical blood supply"
+          ],
+          "skills": [
+            "recognizing vascular complications",
+            "managing post-surgical issues"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> B.6"
+    ],
+    "prerequisites": [
+      "basic surgical anatomy knowledge",
+      "understanding of bariatric surgical procedures",
+      "knowledge of gastrointestinal anatomy"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "anatomical diagrams",
+          "surgical case vignettes"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "surgical anatomy",
+            "vascular considerations"
+          ],
+          "knowledge": [
+            "gastric vascular supply",
+            "surgical landmarks",
+            "sleeve gastrectomy anatomy"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying vascular risks"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "vascular anatomy",
+            "potential bleeding risks",
+            "post-surgical blood supply"
+          ],
+          "skills": [
+            "recognizing vascular complications",
+            "managing post-surgical issues"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

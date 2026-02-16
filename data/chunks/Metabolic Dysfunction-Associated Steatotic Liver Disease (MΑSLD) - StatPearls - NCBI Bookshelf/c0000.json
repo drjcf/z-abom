@@ -1,0 +1,234 @@
+{
+  "doc_id": "Metabolic Dysfunction-Associated Steatotic Liver Disease (M\u0391SLD) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Metabolic dysfunction-associated steatotic liver disease (MASLD), formerly known as nonalcoholic fatty liver disease (NAFLD), refers to a spectrum of liver conditions characterized by hepatic steatosis (fatty liver) in individuals with at least 1 cardiometabolic risk factor, eg, obesity, type 2 diabetes, dyslipidemia, or hypertension. MASLD excludes cases with significant alcohol consumption or other causes of liver fat accumulation. MASLD is highly prevalent in Western countries and is often asymptomatic. Fatigue is the most common symptom, but advanced stages can lead to cirrhosis, hepatocellular carcinoma (HCC), and liver failure. Patients are also at increased risk of cardiovascular disease, which is the leading cause of death in this population.\n\nThis course explores the complexities surrounding MASLD, including the current diagnostic and management challenges. Diagnosis is primarily based on imaging and risk stratification, though liver biopsy remains the gold standard for staging when noninvasive methods are inconclusive.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "MASLD definition",
+    "basic characteristics",
+    "course objectives"
+  ],
+  "boundary_type": "conceptual_introduction",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "assessment of obesity complications"
+          ],
+          "knowledge": [
+            "liver disease progression",
+            "cardiovascular complications",
+            "relationship between obesity and MASLD"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty care, hepatology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of comorbidities"
+          ],
+          "knowledge": [
+            "MASLD diagnostic criteria",
+            "cardiometabolic risk factors",
+            "liver disease complications"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty consultation"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.75,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "MASLD progression",
+            "cirrhosis management",
+            "HCC surveillance"
+          ],
+          "skills": [
+            "complication monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "imaging interpretation"
+          ],
+          "knowledge": [
+            "liver imaging techniques",
+            "diagnostic criteria",
+            "biopsy indications"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.7 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of liver pathophysiology",
+      "knowledge of obesity-related complications",
+      "imaging interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessment of obesity complications"
+          ],
+          "knowledge": [
+            "liver disease progression",
+            "cardiovascular complications",
+            "relationship between obesity and MASLD"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of comorbidities"
+          ],
+          "knowledge": [
+            "MASLD diagnostic criteria",
+            "cardiometabolic risk factors",
+            "liver disease complications"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "image interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "imaging interpretation"
+          ],
+          "knowledge": [
+            "liver imaging techniques",
+            "diagnostic criteria",
+            "biopsy indications"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "MASLD progression",
+            "cirrhosis management",
+            "HCC surveillance"
+          ],
+          "skills": [
+            "complication monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

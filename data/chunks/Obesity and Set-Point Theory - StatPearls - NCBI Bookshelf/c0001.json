@@ -1,0 +1,180 @@
+{
+  "doc_id": "Obesity and Set-Point Theory - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is a chronic condition affected by complex factors and is now considered a global epidemic. Worldwide obesity prevalence has nearly tripled in 30 years (1975-2016). In the United States between 1999-2000 and 2017-2018, the obesity prevalence increased from 30.5 to 42.4%, and severe obesity prevalence increased from 4.7 to 9.2%. By 2030, 78% of American adults may be overweight or obese. Obesity is associated with an increased risk of several comorbidities such as cancer, sleep apnea, stroke, osteoarthritis, nonalcoholic-steatohepatitis (NASH), cardiovascular disease, diabetes, and hypertension that may contribute to economic and healthcare-system burdens.\n\nThe set-point theory is related to homeostasis. The theory posits that the human body has a predetermined weight or fat mass set-point range. Various compensatory physiological mechanisms maintain that set point and resist deviation from it. Feedback systems are vital in driving the body weight back toward the set point. In 1953, Kennedy proposed that body fat storage is regulated. In 1982, nutritional researchers William Bennett and Joel Gurin expanded on Kennedy's concept when they developed the set-point theory.\n\nNotably, the rate at which one regains weight following weight loss is considerably high, with over 80% of individuals eventually regaining the weight they lost. The set-point theory may explain the high incidence of regained weight. Garvey WT stated, \"Obesity protects obesity.\"",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "set-point theory basics",
+    "weight regain statistics"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "prevalence trends",
+            "obesity-related complications",
+            "severity assessment"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "population health and individual assessment"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "set-point theory",
+            "physiological mechanisms",
+            "weight regulation"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "theoretical foundations for clinical practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "comorbid conditions",
+            "relationship between obesity and complications"
+          ],
+          "skills": [
+            "condition identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.11 -> B.4",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "epidemiology principles",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "prevalence trends",
+            "obesity-related complications",
+            "severity assessment"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "set-point theory",
+            "physiological mechanisms",
+            "weight regulation"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "comorbid conditions",
+            "relationship between obesity and complications"
+          ],
+          "skills": [
+            "condition identification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

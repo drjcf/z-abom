@@ -1,0 +1,191 @@
+{
+  "doc_id": "Polycystic Ovarian Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology and Epidemiology\nPCOS is a complex, multigenic disorder with strong epigenetic factors. Genome-wide association studies (GWAS) have identified multiple PCOS-associated genetic loci; many of these genes are involved in various levels of insulin resistance, ovarian steroidogenesis, steroid hormone biosynthesis, PI3K-Akt signaling pathway, adrenal cortisone reductase deficiency, and gonadotrophic dysregulation. Twin studies have estimated that about 70% of PCOS pathogenesis is attributable to genetic components. The DENND1A gene was identified as a potential risk marker. Epigenetic factors like obesity affect the hypermethylation of granulosa cells in the ovary, inhibiting gene expression.\n\nAs evidence is growing, PCOS is being recognized as affecting between 5% and 26% of females. Rotterdam criteria, the most common criteria used in prevalence studies, includes broader criteria than the National Institute of Health 1990 Criteria. The Revised Rotterdam Criteria by Androgen Excess Society (RCAES) is more sensitive in including PCOS phenotype with polycystic ovarian morphology (PCOM) with infertility than the Rotterdam criteria. Higher prevalence has been associated with first-degree relatives, prepubertal obesity, congenital virilizing disorders, above-average or low birth weight for gestational age, premature adrenarche, and the use of valproic acid.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "genetic factors",
+    "prevalence",
+    "diagnostic criteria",
+    "risk factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "genetic factors",
+            "hormonal dysregulation"
+          ],
+          "knowledge": [
+            "PCOS genetic basis",
+            "epigenetic factors",
+            "prevalence data",
+            "risk factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "endocrine clinic, reproductive medicine"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "PCOS as obesity complication",
+            "genetic predisposition",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "condition recognition",
+            "criteria application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity clinic, endocrinology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "life stage considerations"
+          ],
+          "knowledge": [
+            "prepubertal factors",
+            "birth weight implications",
+            "developmental timing"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric and adult endocrinology"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "reproductive-age females"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.9",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "endocrine physiology knowledge",
+      "genetic concepts understanding",
+      "reproductive medicine basics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic factors",
+            "hormonal dysregulation"
+          ],
+          "knowledge": [
+            "PCOS genetic basis",
+            "epigenetic factors",
+            "prevalence data",
+            "risk factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "comorbidity identification"
+          ],
+          "knowledge": [
+            "PCOS as obesity complication",
+            "genetic predisposition",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "condition recognition",
+            "criteria application"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "life stage considerations"
+          ],
+          "knowledge": [
+            "prepubertal factors",
+            "birth weight implications",
+            "developmental timing"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

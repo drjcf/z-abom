@@ -1,0 +1,183 @@
+{
+  "doc_id": "Obesity Surgery Indications and Contraindications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nObesity Surgery Indications and Contraindications\n\nContinuing Education Activity\nObesity affects at least one-third of adults and 17 percent of youth in the United States and confers an increased risk of related comorbidities such as heart disease and type 2 diabetes. After many years of failed medical treatments for obesity, a variety of successful surgical treatments have evolved. Weight loss surgery has proven to be an effective cure for obesity and its secondary comorbidities.\n\nObjectives:\nSummarize the indications for bariatric surgery.\nOutline the contraindications to bariatric surgery.\nReview the complications of bariatric surgery.\nDescribe the importance of collaboration and coordination amongst the interprofessional team.\n\nIntroduction\nObesity affects at least one-third of adults and 17% of youth in the United States and confers an increased risk of related comorbidities such as heart disease and type 2 diabetes. After many years of failed medical treatments for obesity, a variety of successful surgical treatments have evolved. Weight loss surgery has proven to be an effective cure for obesity, as well as a treatment for the secondary comorbidities. Extensive research demonstrates the long-term benefits of obesity surgery versus other non-invasive treatments in similar populations.",
+  "section": "Front Matter and Introduction",
+  "topics": [
+    "obesity overview",
+    "educational objectives",
+    "surgery benefits"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical indications",
+            "contraindications",
+            "complications"
+          ],
+          "knowledge": [
+            "obesity prevalence",
+            "surgical treatment options",
+            "effectiveness of bariatric surgery",
+            "comparison with non-surgical treatments"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "surgical referral setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "cardiovascular complications",
+            "diabetes associations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "primary care and specialty settings"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional coordination"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "youth"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> A.10",
+      "B.7 -> C.1",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "knowledge of surgical principles",
+      "familiarity with obesity-related comorbidities"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "surgical indications",
+            "contraindications",
+            "complications"
+          ],
+          "knowledge": [
+            "obesity prevalence",
+            "surgical treatment options",
+            "effectiveness of bariatric surgery",
+            "comparison with non-surgical treatments"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "cardiovascular complications",
+            "diabetes associations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional coordination"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "doc_id": "Evaluation of Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nThe current recommendation to identify obesity is in terms of Body Mass Index (BMI). A person with a BMI of 30 kg/m^2 or more is defined as an obese individual. The rising prevalence of obesity is a significant health concern worldwide because excess weight is a risk factor for many diseases, such as cardiovascular disease, diabetes, hypertension, and certain cancers.\n\nPoor dietary intake, decreased physical activity and a sedentary lifestyle contribute as the risk factors for obesity. The World Health Organization in 2005 maintained that about 1.6 billion adults of age 15 or greater were overweight, 400 million were obese, and more than 20 million children less than five years of age were overweight. The numbers rose in 2015, and it was concluded that overweight adults make up approximately 2.3 billion of the world population, and over 700 million people are obese.\n\nThe heritability of obesity in various twin and family-based genetic studies is between 40 and 70%. The severe forms and majority of the early-onset monogenic forms of obesity have aroused from gene mutations in the leptin-melanocortin axis, particularly LEPR encoding for the leptin receptor, POMC, MC4R, NTRK2, and SIM1.",
+  "section": "Introduction and Epidemiology",
+  "topics": [
+    "obesity definition",
+    "prevalence",
+    "genetic factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "BMI calculation",
+            "BMI classification thresholds"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity classification",
+            "complication risks",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "primary care and specialty settings"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "c"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "lifestyle factors",
+            "heritability",
+            "monogenic obesity"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty care settings"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> A.11",
+      "A.11 -> B.5"
+    ],
+    "prerequisites": [
+      "basic understanding of BMI",
+      "knowledge of genetics",
+      "epidemiology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "BMI calculation",
+            "BMI classification thresholds"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity classification",
+            "complication risks",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "c"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "lifestyle factors",
+            "heritability",
+            "monogenic obesity"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Sodium and potassium are essential in regulating blood pressure and kidney function, with significant implications for cardiovascular and renal health. Excessive sodium intake, which is common in Western diets, is strongly associated with elevated blood pressure. Reducing dietary sodium to recommended levels (<2 g/d) can lower both systolic and diastolic blood pressure, with particularly notable effects observed in individuals with hypertension and across genetically diverse populations. However, the impact of sodium reduction on lipid profiles remains debated, as studies show mixed results regarding its influence on cholesterol and triglyceride levels. Additionally, high sodium intake is associated with an increased risk of CKD and worsening proteinuria. In contrast, sodium restriction has demonstrated benefits in patients with CKD and diabetic nephropathy by reducing urinary albumin excretion and slowing disease progression.",
+  "section": "Issues of Concern",
+  "topics": [
+    "sodium intake",
+    "potassium regulation",
+    "blood pressure",
+    "kidney function"
+  ],
+  "boundary_type": "conceptual_unit",
+  "context_needed": [
+    "previous discussion of CKD"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ordering appropriate labs",
+            "interpreting electrolytes"
+          ],
+          "knowledge": [
+            "sodium/potassium homeostasis",
+            "relationship to blood pressure",
+            "renal function markers"
+          ],
+          "skills": [
+            "lab interpretation",
+            "clinical correlation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "metabolic monitoring, cardiovascular risk assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying comorbidities",
+            "assessing cardiovascular risk"
+          ],
+          "knowledge": [
+            "hypertension pathophysiology",
+            "CKD relationship",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "risk assessment",
+            "comorbidity evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complex case scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "comorbidity management in obesity"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "managing cardiovascular complications",
+            "addressing renal complications"
+          ],
+          "knowledge": [
+            "impact of sodium on CKD",
+            "proteinuria management"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "management decision points"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complex obesity case management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "dietary recommendations",
+            "sodium restriction counseling"
+          ],
+          "knowledge": [
+            "sodium intake guidelines",
+            "dietary impact on blood pressure"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "patient education scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "dietary counseling for hypertension management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> B.9",
+      "B.2 -> B.9"
+    ],
+    "prerequisites": [
+      "basic understanding of cardiovascular physiology",
+      "knowledge of renal function",
+      "laboratory interpretation skills",
+      "nutrition science fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "ordering appropriate labs",
+            "interpreting electrolytes"
+          ],
+          "knowledge": [
+            "sodium/potassium homeostasis",
+            "relationship to blood pressure",
+            "renal function markers"
+          ],
+          "skills": [
+            "lab interpretation",
+            "clinical correlation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "complex case scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identifying comorbidities",
+            "assessing cardiovascular risk"
+          ],
+          "knowledge": [
+            "hypertension pathophysiology",
+            "CKD relationship",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "risk assessment",
+            "comorbidity evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "patient education scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary recommendations",
+            "sodium restriction counseling"
+          ],
+          "knowledge": [
+            "sodium intake guidelines",
+            "dietary impact on blood pressure"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "case-based scenarios",
+          "management decision points"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "managing cardiovascular complications",
+            "addressing renal complications"
+          ],
+          "knowledge": [
+            "impact of sodium on CKD",
+            "proteinuria management"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

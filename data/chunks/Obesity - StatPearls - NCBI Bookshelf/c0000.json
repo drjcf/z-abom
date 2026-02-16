@@ -1,0 +1,195 @@
+{
+  "doc_id": "Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nObesity\nAuthors\nKiran K. Panuganti; Minhthao Nguyen; Ravi K. Kshirsagar.\nAffiliations\nTexas health Presbyterian, Denton\nUniversity Hospitals Richmond and Bedford Medical Center\nLowell General Hospital / Tufts Medical Center\n\nContinuing Education Activity\nObesity is the excessive or abnormal accumulation of fat or adipose tissue in the body that may impair health. Obesity has become an epidemic which has worsened for the last 50 years. In the United States, the economic burden is estimated to be about $100 billion annually. Obesity is a complex disease and has multifactorial etiology. It is the second most common cause of preventable death after smoking.\n\nObjectives:\nRecall the epidemiology of obesity.\nDescribe the pathophysiology of obesity.\nSummarize the treatment options for obesity.\nExplore modalities to improve care coordination among interprofessional team members in order to improve outcomes for patients affected by obesity.",
+  "section": "Front Matter",
+  "topics": [
+    "document metadata",
+    "objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding etiology"
+          ],
+          "knowledge": [
+            "multifactorial nature of obesity",
+            "preventable causes"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "general obesity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "assess health impact"
+          ],
+          "knowledge": [
+            "impairment of health",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "risk stratification"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understand public health impact"
+          ],
+          "knowledge": [
+            "epidemic status",
+            "economic burden"
+          ],
+          "skills": [
+            "advocacy awareness"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "public health"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "epidemiological understanding"
+          ],
+          "knowledge": [
+            "prevalence trends",
+            "statistical data"
+          ],
+          "skills": [
+            "data interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "general population"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.11",
+      "C.2 -> C.5"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of preventive medicine",
+      "public health principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understanding etiology"
+          ],
+          "knowledge": [
+            "multifactorial nature of obesity",
+            "preventable causes"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "assess health impact"
+          ],
+          "knowledge": [
+            "impairment of health",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "understand public health impact"
+          ],
+          "knowledge": [
+            "epidemic status",
+            "economic burden"
+          ],
+          "skills": [
+            "advocacy awareness"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

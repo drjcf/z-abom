@@ -1,0 +1,182 @@
+{
+  "doc_id": "Obesity and Set-Point Theory - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function\nFactors Maintaining Set-Point Homeostasis\n\nNeurohormonal changes, metabolism changes, and behavioral modifications in response to weight changes could regulate and protect a weight or fat mass set-point range.\n\nNeurohormonal\nNeurohormonal regulation of feeding behavior involves the interplay between satiety hormones and the central nervous system feeding centers. The hypothalamus plays a crucial role in this regulation, with the orexigenic and anorexigenic pathways controlling appetite. The orexigenic pathway is activated by the hormone ghrelin, is released by the stomach, and binds to neuronal receptors, releasing neuropeptide YY. This sends orexigenic (appetite-stimulating) signals to higher cortical centers, increasing hunger.\n\nAlternatively, the anorexigenic pathway is activated by hormones such as leptin from fat tissue, GLP-1, amylin, and peptide YY from the gastrointestinal tract. These hormones activate pro-opiomelanocortin synthesizing cells (POMC), which release the alpha-melanocyte-stimulating hormone. This hormone binds to the melanocortin-4 receptor, signaling higher centers to activate the anorexigenic pathway and decrease appetite. Alterations in these pathways can disturb set-point regulation. These pathways are already dysregulated in obesity, increasing adipose tissue mass through increased caloric intake.",
+  "section": "Function",
+  "topics": [
+    "neurohormonal regulation",
+    "appetite pathways",
+    "hormonal control"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "neuroendocrine regulation of body weight",
+            "appetite regulation pathways",
+            "hormonal influences on weight",
+            "set-point theory"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "identifying hormonal causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "understanding obesity pathophysiology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "hormonal dysregulation in obesity",
+            "neuroendocrine complications"
+          ],
+          "skills": [
+            "identifying hormonal complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "evaluating obesity complications"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "mechanism of action for appetite-regulating medications",
+            "hormonal pathways affected by medications"
+          ],
+          "skills": [
+            "understanding pharmacological targets"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacotherapy selection"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> B.5",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of appetite regulation",
+      "knowledge of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "neuroendocrine regulation of body weight",
+            "appetite regulation pathways",
+            "hormonal influences on weight",
+            "set-point theory"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "identifying hormonal causes"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "hormonal dysregulation in obesity",
+            "neuroendocrine complications"
+          ],
+          "skills": [
+            "identifying hormonal complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "mechanism of action for appetite-regulating medications",
+            "hormonal pathways affected by medications"
+          ],
+          "skills": [
+            "understanding pharmacological targets"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

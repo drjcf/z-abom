@@ -1,0 +1,219 @@
+{
+  "doc_id": "Bariatric Surgery Cardiac Outcomes - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nBariatric Surgery Cardiac Outcomes\n\nContinuing Education Activity\nObesity has become a global epidemic, posing a substantial burden on healthcare systems and contributing to the prevalence of cardiovascular disease, which remains the leading cause of mortality worldwide. Bariatric surgery has emerged as a highly effective intervention for obesity, yielding significant weight loss and metabolic improvements. Recent evidence indicates that the metabolic benefits of bariatric surgery can help mitigate the risks associated with cardiovascular disease, leading to improved cardiac outcomes and reshaping cardiovascular health in individuals with obesity.\n\nObjectives:\n- Identify patients with the clinical indications for bariatric surgery.\n- Assess and manage the postoperative complications of bariatric surgery.\n- Apply effective counseling techniques to educate patients on the potential enhancements in cardiovascular disease risk profiles following bariatric surgery.\n- Implement effective interprofessional team processes for prehospital, hospital, and rehabilitation services to improve cardiovascular outcomes in patients undergoing bariatric surgery.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "course overview",
+    "learning objectives",
+    "bariatric surgery basics"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "patient selection",
+            "outcomes assessment"
+          ],
+          "knowledge": [
+            "cardiac outcomes after bariatric surgery",
+            "cardiovascular risk reduction",
+            "metabolic improvements"
+          ],
+          "skills": [
+            "patient identification",
+            "risk assessment",
+            "outcomes monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "bariatric surgery referral and follow-up"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular complication assessment"
+          ],
+          "knowledge": [
+            "obesity-related cardiovascular disease",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care processes"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "perioperative care"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient education"
+          ],
+          "knowledge": [
+            "cardiovascular benefits of bariatric surgery"
+          ],
+          "skills": [
+            "counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical consultation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "B.1 -> B.7",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "cardiovascular disease knowledge",
+      "surgical risk assessment skills",
+      "interprofessional communication"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "patient selection",
+            "outcomes assessment"
+          ],
+          "knowledge": [
+            "cardiac outcomes after bariatric surgery",
+            "cardiovascular risk reduction",
+            "metabolic improvements"
+          ],
+          "skills": [
+            "patient identification",
+            "risk assessment",
+            "outcomes monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "cardiovascular complication assessment"
+          ],
+          "knowledge": [
+            "obesity-related cardiovascular disease",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care processes"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient education"
+          ],
+          "knowledge": [
+            "cardiovascular benefits of bariatric surgery"
+          ],
+          "skills": [
+            "counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

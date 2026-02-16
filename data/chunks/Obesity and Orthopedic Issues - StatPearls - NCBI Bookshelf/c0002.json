@@ -1,0 +1,192 @@
+{
+  "doc_id": "Obesity and Orthopedic Issues - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Complications\nSoft Tissue\nMultiple studies have shown the correlation of obesity as a risk factor in multiple soft tissue injuries, which the orthopedic surgeon must consider. A systematic review broadly looking into the incidence of tendinopathies concluded that obesity was a significant risk factor.\n\nWithin the upper limb, rotator cuff tendonitis and shoulder impingement are more common in the obese population. Further to this, surgical management of these conditions in the obese population has shown inferior surgical outcomes compared with non-obese individuals undergoing identical surgical procedures.\n\nThe incidence of carpal tunnel syndrome correlates with obesity, yet weight loss does not improve symptoms. This alludes to the potential impact of the metabolic effects previously mentioned and their role in carpal tunnel syndrome in the obese.\n\nPlantar fasciitis, Achilles tendonitis, and posterior tibial tendon dysfunction are more common in the obese population within the lower limb. Studies have also demonstrated the significance between meniscal tears within the knee and an increased BMI. A larger proportion of the obese population requires surgical intervention for these conditions when compared to those with a normal BMI.\n\nBone\nThe association between fracture risk and obesity is less well documented. It was previously thought that obesity was a protective measure against fractures. However, reports over the last decade have suggested a higher incidence of fractures in those with obesity, especially in the elderly population. It must be noted that to date, obesity is a proven risk factor for ankle, leg, and humeral fracture but a protective factor for wrist, hip, and pelvic fractures. The science behind this correlation is not fully understood but thought to be due to falls risk, co-morbidities in obesity, distribution of body fat, and fracture patterns observed.",
+  "section": "Complications",
+  "topics": [
+    "soft tissue injuries",
+    "bone complications",
+    "surgical outcomes"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "biomechanical effects",
+    "metabolic effects"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess musculoskeletal complications",
+            "evaluate fracture risk"
+          ],
+          "knowledge": [
+            "soft tissue complications in obesity",
+            "fracture risk patterns",
+            "relationship between BMI and orthopedic conditions"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "orthopedic assessment, primary care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "tendinopathies",
+            "carpal tunnel syndrome",
+            "plantar fasciitis",
+            "meniscal tears"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "condition recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty referral, orthopedic care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "manage musculoskeletal complications"
+          ],
+          "knowledge": [
+            "surgical outcomes in obese patients",
+            "treatment considerations for soft tissue injuries"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "management questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical planning, post-operative care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.8",
+      "A.10 -> A.12"
+    ],
+    "prerequisites": [
+      "basic musculoskeletal examination skills",
+      "understanding of orthopedic conditions",
+      "knowledge of obesity-related pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess musculoskeletal complications",
+            "evaluate fracture risk"
+          ],
+          "knowledge": [
+            "soft tissue complications in obesity",
+            "fracture risk patterns",
+            "relationship between BMI and orthopedic conditions"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "tendinopathies",
+            "carpal tunnel syndrome",
+            "plantar fasciitis",
+            "meniscal tears"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "condition recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios",
+          "management questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "manage musculoskeletal complications"
+          ],
+          "knowledge": [
+            "surgical outcomes in obese patients",
+            "treatment considerations for soft tissue injuries"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

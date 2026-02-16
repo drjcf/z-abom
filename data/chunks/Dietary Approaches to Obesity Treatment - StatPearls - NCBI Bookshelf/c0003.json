@@ -1,0 +1,146 @@
+{
+  "doc_id": "Dietary Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Clinical Significance - Dietary Approaches\nOne kilogram of fat contains 9000 kilocalories. To lose half a kilogram of fat per week, a person should achieve a 4500 kcal net deficit, 642 kcal in 1 day. Net energy deficit is achieved by decreasing food intake (dieting) and increasing physical activity. No single diet can universally fit everyone for weight loss benefits. The initial dietary approach was based on achieving energy deficit by varying macronutrient composition. Meaningful improvement in overall health outcomes requires at least 10% weight loss. A 5% to 10% weight loss is associated with a reduced risk of diabetes mellitus and coronary artery disease.\n\nLow-fat Diet\nA low-fat diet has been traditionally advocated for the prevention of heart disease. Energy from fat amounts to 9 kcal per gram. A low-fat diet consists of 20 to 25% of energy from fat, whereas a very low-fat diet contains 10% to 20%. Recent meta-analyses show that a low-fat diet was less effective than a low-carbohydrate diet in achieving sustainable long-term weight loss. Evidence shows that a low-fat diet is not superior to other dietary interventions for obesity.",
+  "section": "Clinical Significance",
+  "topics": [
+    "weight loss calculations",
+    "low-fat diets"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "energy balance principles",
+            "dietary approaches",
+            "macronutrient composition",
+            "low-fat diet principles"
+          ],
+          "knowledge": [
+            "caloric calculations",
+            "weight loss targets",
+            "diet types",
+            "effectiveness of different diets"
+          ],
+          "skills": [
+            "dietary counseling",
+            "calculating energy deficits"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "weight loss targets",
+            "health outcome improvements"
+          ],
+          "knowledge": [
+            "clinical benefits of 5-10% weight loss",
+            "risk reduction for diabetes and CAD"
+          ],
+          "skills": [
+            "assessment of weight loss goals"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignettes"
+          ],
+          "cognitive_level": "Understand, Apply"
+        },
+        "clinical_context": "risk assessment and goal setting"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.10",
+      "B.2 -> B.4",
+      "B.2 -> B.3"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "understanding of energy balance",
+      "knowledge of cardiovascular risk factors"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "energy balance principles",
+            "dietary approaches",
+            "macronutrient composition",
+            "low-fat diet principles"
+          ],
+          "knowledge": [
+            "caloric calculations",
+            "weight loss targets",
+            "diet types",
+            "effectiveness of different diets"
+          ],
+          "skills": [
+            "dietary counseling",
+            "calculating energy deficits"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "clinical vignettes"
+        ],
+        "cognitive_level": "Understand, Apply",
+        "focus": {
+          "steps": [
+            "weight loss targets",
+            "health outcome improvements"
+          ],
+          "knowledge": [
+            "clinical benefits of 5-10% weight loss",
+            "risk reduction for diabetes and CAD"
+          ],
+          "skills": [
+            "assessment of weight loss goals"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 190
+  }
+}

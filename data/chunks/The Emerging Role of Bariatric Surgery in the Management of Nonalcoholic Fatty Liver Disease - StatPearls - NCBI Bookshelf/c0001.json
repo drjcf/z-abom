@@ -1,0 +1,215 @@
+{
+  "doc_id": "The Emerging Role of Bariatric Surgery in the Management of Nonalcoholic Fatty Liver Disease - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "The global prevalence of NAFLD is approximately 30%. Approximately 25% of adults in the United States have NAFLD, with about 20% of these patients meeting the clinical and histologic criteria for NASH. This equates to 6.5 to 16.3 million Americans. The prevalence of NAFLD is projected to increase with the rise in obesity and metabolic disorders, as overweight and obese individuals are at an increased risk of developing NAFLD. As many as 75% of patients who are overweight and more than 90% of patients with a body mass index (BMI) greater than 40 kg/m2 have NAFLD. With an increasing prevalence, NAFLD is estimated to become the leading cause of chronic liver disease worldwide and the most common indication for liver transplantation in the United States by 2030. The exact etiology of NAFLD is unknown. NAFLD is associated with type 2 diabetes, obesity, dyslipidemia, and metabolic syndrome; patients with these underlying comorbidities are at increased risk for developing NAFLD. Obesity, in particular, has been shown to have a strong association with the development of NAFLD. Genetics and diet may also play a role in the development of NAFLD.",
+  "section": "Epidemiology and Etiology",
+  "topics": [
+    "prevalence",
+    "risk factors",
+    "disease burden"
+  ],
+  "boundary_type": "epidemiological_data",
+  "context_needed": [
+    "NAFLD definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "NAFLD prevalence",
+            "relationship to obesity severity",
+            "complications of obesity"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "obesity-related liver disease assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "NAFLD pathophysiology",
+            "comorbid conditions",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "diagnosis of complicating conditions",
+            "risk factor identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "comorbidity assessment"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "NAFLD progression",
+            "liver transplantation risk",
+            "chronic liver disease outcomes"
+          ],
+          "skills": [
+            "complication management",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term complication management"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity with liver disease",
+            "metabolic comorbidities",
+            "disease interactions"
+          ],
+          "skills": [
+            "complex case management",
+            "multisystem approach"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complex case vignettes",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "complex obesity management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.9",
+      "B.8 -> B.9"
+    ],
+    "prerequisites": [
+      "understanding of liver pathophysiology",
+      "knowledge of metabolic syndrome",
+      "obesity classification systems",
+      "risk assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "NAFLD prevalence",
+            "relationship to obesity severity",
+            "complications of obesity"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "NAFLD pathophysiology",
+            "comorbid conditions",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "diagnosis of complicating conditions",
+            "risk factor identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "NAFLD progression",
+            "liver transplantation risk",
+            "chronic liver disease outcomes"
+          ],
+          "skills": [
+            "complication management",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "complex case vignettes",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "knowledge": [
+            "obesity with liver disease",
+            "metabolic comorbidities",
+            "disease interactions"
+          ],
+          "skills": [
+            "complex case management",
+            "multisystem approach"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

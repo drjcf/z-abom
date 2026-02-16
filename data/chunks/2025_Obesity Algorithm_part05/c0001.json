@@ -1,0 +1,187 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part05",
+  "chunk_index": 1,
+  "content": "Historic Adverse Consequences of Past Drug Treatments for Obesity:\n[Timeline from 1892-2023 showing drug failures and consequences]\nNotable Drugs Never FDA Approved:\n- Neuropeptide Y 5 antagonist (Inadequate efficacy)\n- Peptide YY analog (Nausea and vomiting)\n- Cannabinoid receptor antagonist (Depression/suicide)\n- Methionine aminopeptidase 2 inhibitor (Pulmonary emboli)\n\nPriorities of Anti-Obesity Drug Development:\n1. Improve the Health of Patients:\n- Improve hyperglycemia, high blood pressure, and abnormal lipid levels\n- Reduce cardiovascular disease risk and improve outcomes\n- Improve other metabolic, biomechanical, and psychosocial health consequences\n- Address underlying adiposopathy\n- Reduce mortality\n\n2. Improve the Weight of Patients:\n- Achieve clinically meaningful weight loss\n- Maintain weight loss long-term\n- Target visceral fat while sparing lean body mass",
+  "section": "Historical Context and Development Priorities",
+  "topics": [
+    "drug history",
+    "adverse effects",
+    "development goals"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "drug selection",
+            "risk assessment",
+            "monitoring"
+          ],
+          "knowledge": [
+            "historical drug failures",
+            "drug safety profiles",
+            "mechanism of action",
+            "therapeutic goals"
+          ],
+          "skills": [
+            "risk-benefit analysis",
+            "drug selection",
+            "outcome monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "medication management in obesity treatment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.75,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "cardiovascular risks",
+            "psychosocial impacts"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complication assessment"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "drug development history",
+            "efficacy criteria",
+            "safety requirements"
+          ],
+          "skills": [
+            "critical appraisal"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "evidence-based medication selection"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> A.10",
+      "B.5 -> B.8",
+      "B.5 -> B.10"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "risk assessment skills",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "drug selection",
+            "risk assessment",
+            "monitoring"
+          ],
+          "knowledge": [
+            "historical drug failures",
+            "drug safety profiles",
+            "mechanism of action",
+            "therapeutic goals"
+          ],
+          "skills": [
+            "risk-benefit analysis",
+            "drug selection",
+            "outcome monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "cardiovascular risks",
+            "psychosocial impacts"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "drug development history",
+            "efficacy criteria",
+            "safety requirements"
+          ],
+          "skills": [
+            "critical appraisal"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

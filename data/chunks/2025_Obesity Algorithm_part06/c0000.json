@@ -1,0 +1,234 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part06",
+  "chunk_index": 0,
+  "content": "BARIATRIC SURGERY NUTRIENTS\nAssessment and Supplementation for Calcium, Vitamin E, and Copper\n\nCalcium:\n\u2022 Need to ensure adequate vitamin D\n\u2022 Calcium deficiency treated with calcium citrate 1200-1500 mg/d after LAGB, SG, or RYGB, or 1800-2400 mg/d after BPD/DS in divided doses\n\u2022 Maintenance dose similar to treatment doses\n\u2022 Calcium citrate preferred over calcium carbonate for better absorption\n\u2022 Bariatric supplements: tablets/chewables (250-500mg), liquid preparations (500-1200mg per tablespoon)\n\u2022 Take calcium 1 hour apart from other supplements, especially iron\n\nVitamin E:\n\u2022 Treatment dose: 100-400 IU/d orally\n\u2022 Maintenance dose: minimum 15 mg per day (~22.5 IU)\n\u2022 Bariatric multivitamins range: 7.5 IU - 150 IU\n\nCopper:\n\u2022 Mild/moderate deficiency: 3-8 mg/d oral copper gluconate/sulfate\n\u2022 Severe deficiency: 2-4 mg/d IV copper for ~one week\n\u2022 Maintenance: 1 mg/day (SG/LAGB) or 2 mg/day (RYGB/BPD/DS)\n\u2022 1 mg copper per 8-15 mg zinc to prevent deficiency",
+  "section": "Nutrient Supplementation",
+  "topics": [
+    "calcium supplementation",
+    "vitamin E supplementation",
+    "copper supplementation"
+  ],
+  "boundary_type": "nutrient_category",
+  "context_needed": [
+    "bariatric surgery types"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "post-surgical nutrition management",
+            "supplementation protocols"
+          ],
+          "knowledge": [
+            "bariatric surgery types and nutrient needs",
+            "supplement dosing by surgery type",
+            "timing and interaction considerations"
+          ],
+          "skills": [
+            "supplement prescription",
+            "deficiency management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutrient deficiency management"
+          ],
+          "knowledge": [
+            "treatment protocols for deficiencies",
+            "maintenance dosing",
+            "supplement interactions"
+          ],
+          "skills": [
+            "complication prevention",
+            "deficiency treatment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "post-surgical complications management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring protocols",
+            "supplement adjustments"
+          ],
+          "knowledge": [
+            "maintenance dosing",
+            "long-term supplementation needs"
+          ],
+          "skills": [
+            "follow-up care",
+            "supplement monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term post-surgical care"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "nutrient deficiency testing"
+          ],
+          "knowledge": [
+            "nutrient level assessment"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "lab interpretation scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "nutritional assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "post-bariatric surgery patients"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8 -> B.10",
+      "A.6 -> B.8",
+      "B.7 -> B.2 (nutrition counseling)"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "bariatric surgery types and mechanisms",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "post-surgical nutrition management",
+            "supplementation protocols"
+          ],
+          "knowledge": [
+            "bariatric surgery types and nutrient needs",
+            "supplement dosing by surgery type",
+            "timing and interaction considerations"
+          ],
+          "skills": [
+            "supplement prescription",
+            "deficiency management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "clinical scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "nutrient deficiency management"
+          ],
+          "knowledge": [
+            "treatment protocols for deficiencies",
+            "maintenance dosing",
+            "supplement interactions"
+          ],
+          "skills": [
+            "complication prevention",
+            "deficiency treatment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "management questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring protocols",
+            "supplement adjustments"
+          ],
+          "knowledge": [
+            "maintenance dosing",
+            "long-term supplementation needs"
+          ],
+          "skills": [
+            "follow-up care",
+            "supplement monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "lab interpretation scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "nutrient deficiency testing"
+          ],
+          "knowledge": [
+            "nutrient level assessment"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

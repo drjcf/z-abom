@@ -1,0 +1,184 @@
+{
+  "doc_id": "Laparoscopic Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nLaparoscopic Gastric Bypass\nAuthors\nKevin Seeras ; Ken Philip ; Dustin L. Baldwin ; Shivana Prakash.\n\nContinuing Education Activity\nGastric Bypass is a common operation to assist patients with severe obesity with weight loss. This surgery was traditionally done with the open approach, however, this approach was associated with incidences as high as 20 percent of incisional hernias and wound complications as high as 8 percent. This led to the advent of the laparoscopic approach to improve postoperative outcomes in bariatric patients. The first case series of laparoscopic Roux-en-Y gastric bypass (RYGB) was presented in 1994 by Drs. Wittgrove and Clark. Much data has proven that the laparoscopic approach to RYGB results in decreased length of hospital stay, decreased intraoperative blood loss, less postoperative pain, fewer pulmonary complications, and fewer wound infections.\n\nObjectives:\nDescribe the indications for laparoscopic gastric bypass.\nExplain the technique involved in performing a laparoscopic gastric bypass.\nDescribe the potential complications of a laparoscopic gastric bypass.\nExplain the importance of optimizing care coordination among interprofessional team members to improve outcomes for patients requiring bariatric surgery.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "course introduction",
+    "educational objectives",
+    "historical context"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical technique",
+            "indications",
+            "complications"
+          ],
+          "knowledge": [
+            "laparoscopic RYGB procedure",
+            "surgical outcomes",
+            "comparative effectiveness vs open surgery"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "post-operative care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical case vignettes",
+            "complication management scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "manage surgical complications"
+          ],
+          "knowledge": [
+            "post-operative complications",
+            "wound infections",
+            "incisional hernias"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complication management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care requirements"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "team-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary bariatric care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> C.1",
+      "B.8 -> C.1"
+    ],
+    "prerequisites": [
+      "basic surgical knowledge",
+      "understanding of obesity pathophysiology",
+      "knowledge of surgical indications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical case vignettes",
+          "complication management scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "surgical technique",
+            "indications",
+            "complications"
+          ],
+          "knowledge": [
+            "laparoscopic RYGB procedure",
+            "surgical outcomes",
+            "comparative effectiveness vs open surgery"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "post-operative care coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "complication management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "manage surgical complications"
+          ],
+          "knowledge": [
+            "post-operative complications",
+            "wound infections",
+            "incisional hernias"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "team-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care requirements"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

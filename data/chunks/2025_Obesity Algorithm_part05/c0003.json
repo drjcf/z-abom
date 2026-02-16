@@ -1,0 +1,224 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part05",
+  "chunk_index": 3,
+  "content": "Hypothalamic Obesity and Investigational Treatments:\n\nDefinition and Characteristics:\n- Obesity due to dysfunction of the hypothalamus\n- Highly challenging to manage\n- Bidirectional energy balance signaling between gut/adipose tissue and hypothalamus\n- Hypothalamic survival functions ('4 Fs')\n\nNeural Mechanisms:\n- First Order Arcuate Nucleus Neurons (POMC, alpha MSH, CART, NPY, AgRP)\n- Second Order Arcuate Nucleus Neurons (various messengers affecting appetite/hunger)\n\nCauses:\n- Trauma\n- Surgical excision\n- Genetic dysfunction\n\nPathogenesis and Treatment:\n- CNS appetite center impairment\n- Disrupted neurologic signaling\n- Decreased resting energy expenditure\n- Treatment options including hormone replacement, bariatric surgery, and investigational therapies",
+  "section": "Hypothalamic Obesity",
+  "topics": [
+    "hypothalamic dysfunction",
+    "neural mechanisms",
+    "treatment approaches"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identify underlying causes",
+            "evaluate pathophysiology"
+          ],
+          "knowledge": [
+            "hypothalamic dysfunction mechanisms",
+            "neural pathways",
+            "etiologic factors",
+            "pathogenesis"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialty endocrine/obesity clinic"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "assess neural dysfunction"
+          ],
+          "knowledge": [
+            "energy balance disruption",
+            "hypothalamic functions"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty care setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "treatment selection"
+          ],
+          "knowledge": [
+            "hormone replacement options",
+            "investigational therapies"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "tertiary care"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical consideration"
+          ],
+          "knowledge": [
+            "bariatric surgery in hypothalamic obesity"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical consultation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.5",
+      "B.5 -> B.7"
+    ],
+    "prerequisites": [
+      "neuroanatomy knowledge",
+      "endocrine physiology",
+      "obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "identify underlying causes",
+            "evaluate pathophysiology"
+          ],
+          "knowledge": [
+            "hypothalamic dysfunction mechanisms",
+            "neural pathways",
+            "etiologic factors",
+            "pathogenesis"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "assess neural dysfunction"
+          ],
+          "knowledge": [
+            "energy balance disruption",
+            "hypothalamic functions"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "treatment selection"
+          ],
+          "knowledge": [
+            "hormone replacement options",
+            "investigational therapies"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "surgical consideration"
+          ],
+          "knowledge": [
+            "bariatric surgery in hypothalamic obesity"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

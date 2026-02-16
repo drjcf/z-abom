@@ -1,0 +1,166 @@
+{
+  "doc_id": "Intragastric Balloon - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Anatomy and Physiology\nThe stomach is an intraperitoneal digestive organ between the esophagus and the first portion of the small intestine, called the duodenum. The stomach primarily lies within the epigastric and umbilical regions of the abdomen. There are 4 main anatomical divisions within the stomach: the cardia, which surrounds the superior opening of the stomach at the thoracic level 11; the fundus, a rounded and often gas-filled portion of the stomach that is both superior and left of the cardia; the body, the large, central portion of the stomach inferior to the fundus; and the pylorus, which connects the stomach to the duodenum, with subdivisions into the antrum, canal, and pyloric sphincter.\n\nThe stomach has a greater and lesser curvature. The greater curvature is the long and convex curvature on the lateral border of the stomach, curving towards the right as it courses mediately to the antrum. It is vascularly supplied by the short gastric arteries and the right and left gastro-omental arteries. The lesser curvature is shorter and concave and located on the medial surface of the stomach. The vascular supply includes the left gastric artery and right gastric branch of the hepatic artery. The angular notch indicates the junction of the body and the pyloric region of the stomach.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "gastric anatomy",
+    "stomach divisions",
+    "vascular supply"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "gastric anatomy",
+            "stomach anatomical divisions",
+            "vascular supply",
+            "anatomical landmarks"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying anatomical structures"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "anatomical diagram labeling",
+            "surgical anatomy vignettes"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "bariatric surgery planning and follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "basic GI anatomy",
+            "anatomical relationships"
+          ],
+          "skills": [
+            "understanding anatomical basis of GI complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnosis of GI complications in obesity"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "anatomical basis for post-surgical complications",
+            "vascular considerations"
+          ],
+          "skills": [
+            "recognizing anatomical basis of complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "complication management vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> A.12",
+      "B.8 -> A.12"
+    ],
+    "prerequisites": [
+      "basic medical anatomy knowledge",
+      "understanding of GI system",
+      "surgical principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "anatomical diagram labeling",
+          "surgical anatomy vignettes"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "gastric anatomy",
+            "stomach anatomical divisions",
+            "vascular supply",
+            "anatomical landmarks"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying anatomical structures"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "basic GI anatomy",
+            "anatomical relationships"
+          ],
+          "skills": [
+            "understanding anatomical basis of GI complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios",
+          "complication management vignettes"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "anatomical basis for post-surgical complications",
+            "vascular considerations"
+          ],
+          "skills": [
+            "recognizing anatomical basis of complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "doc_id": "Sleep Deprivation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Pathophysiology:\nChronic sleep deprivation has significant adverse effects on health and overall quality of life. Chronically sleep-deprived individuals had significantly lower reported markers of quality of life on a 36-item survey. The survey looked at areas one's ability to function throughout the day, health problems, perception of pain, the general perception of one's health & vitality, social functioning, and mental health.\n\nInterestingly, many conditions that are commonly comorbid with sleep deprivation are associated with similar physiological states. Chronic sleep deprivation is associated with elevated cortisol and decreased testosterone levels. Testosterone is known to enhance the function of the gamma-aminobutyric acid (GABA) and serotonin systems in the brain. This reduced function provides one possible causal link between two of the most commonly associated psychiatric disorders, depression, and anxiety. Also, elevated serum cortisol levels have correlations with depression, anxiety, hypertension, obesity, and diabetes type II.",
+  "section": "Pathophysiology",
+  "topics": [
+    "physiological effects",
+    "hormonal changes",
+    "comorbid conditions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "understand pathophysiology"
+          ],
+          "knowledge": [
+            "sleep deprivation pathophysiology",
+            "hormonal changes",
+            "comorbid conditions",
+            "relationship between sleep and obesity"
+          ],
+          "skills": [
+            "recognize comorbidity patterns",
+            "interpret hormone interactions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "evaluation of comorbidities"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understand contributing factors"
+          ],
+          "knowledge": [
+            "hormonal mechanisms",
+            "sleep-obesity relationship",
+            "cortisol effects"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "diagnostic evaluation"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "hormone testing interpretation"
+          ],
+          "knowledge": [
+            "cortisol levels",
+            "testosterone levels"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> A.6",
+      "A.11 -> A.12",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of endocrine system",
+      "basic laboratory interpretation",
+      "knowledge of sleep physiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "understand pathophysiology"
+          ],
+          "knowledge": [
+            "sleep deprivation pathophysiology",
+            "hormonal changes",
+            "comorbid conditions",
+            "relationship between sleep and obesity"
+          ],
+          "skills": [
+            "recognize comorbidity patterns",
+            "interpret hormone interactions"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understand contributing factors"
+          ],
+          "knowledge": [
+            "hormonal mechanisms",
+            "sleep-obesity relationship",
+            "cortisol effects"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormone testing interpretation"
+          ],
+          "knowledge": [
+            "cortisol levels",
+            "testosterone levels"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

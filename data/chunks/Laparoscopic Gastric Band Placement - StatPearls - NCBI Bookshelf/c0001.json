@@ -1,0 +1,170 @@
+{
+  "doc_id": "Laparoscopic Gastric Band Placement - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nExtreme obesity is a widely recognized worldwide epidemic. The rates of obesity have exponentially risen in the United States during the last 2 decades. Accordingly, the prevalence of 30.5% has escalated to 41.9%. Similarly, the mortality rates of this disorder increased. It is the second most common cause of preventable death in the United States after smoking. Bariatric surgery, the surgical management of obesity, has demonstrated a substantial reduction in overall mortality in extremely obese individuals, according to multiple long-term studies.\n\nBariatric surgery was first conducted in the 1960s as the jejunoileal bypass procedure. This procedure showed good weight loss results that involved numerous complications, especially malabsorption. Over time, surgeons worked to develop techniques with limited complications. The Roux-en-Y gastric bypass was introduced in 1977 and became the procedure of choice by the 1980s. The nonadjustable gastric band procedure was introduced in the late 1970s with poor results, but the first adjustable gastric band was placed in 1985. The results of the adjustable band were released in 1986. They demonstrated improved weight loss with decreased complications compared to nonadjustable gastric banding. The first laparoscopically-placed adjustable gastric band (LAGB) was placed in 1993.",
+  "section": "Historical Development",
+  "topics": [
+    "obesity epidemic",
+    "bariatric surgery history",
+    "LAGB development"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiology of obesity",
+            "mortality implications",
+            "severity classifications"
+          ],
+          "skills": [
+            "risk assessment"
+          ],
+          "concepts": [
+            "obesity as preventable cause of death"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "population health, risk assessment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.95,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "historical development of bariatric surgery",
+            "types of bariatric procedures",
+            "evolution of surgical techniques",
+            "complications of early procedures"
+          ],
+          "concepts": [
+            "surgical options progression",
+            "risk-benefit considerations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "chronological ordering"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "surgical referral decision-making"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "surgical complications",
+            "malabsorption issues"
+          ],
+          "concepts": [
+            "post-surgical management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "B.7 -> B.8",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic understanding of surgical principles",
+      "knowledge of obesity epidemiology",
+      "understanding of surgical risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "epidemiology of obesity",
+            "mortality implications",
+            "severity classifications"
+          ],
+          "skills": [
+            "risk assessment"
+          ],
+          "concepts": [
+            "obesity as preventable cause of death"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "chronological ordering"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "historical development of bariatric surgery",
+            "types of bariatric procedures",
+            "evolution of surgical techniques",
+            "complications of early procedures"
+          ],
+          "concepts": [
+            "surgical options progression",
+            "risk-benefit considerations"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "surgical complications",
+            "malabsorption issues"
+          ],
+          "concepts": [
+            "post-surgical management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

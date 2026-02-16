@@ -1,0 +1,222 @@
+{
+  "doc_id": "Sleep Deprivation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Sleep loss from various causes is very common and often missed by physicians as a treatable health problem. There are strong associations with serious medical conditions such as diabetes mellitus and insulin resistance, hypertension, obesity, obstructive sleep apnea, depression, and anxiety. These medical and psychiatric comorbidities put a person at risk for heart attack and stroke.\n\nThis activity covers the topic of sleep deprivation. It includes common causes of sleep deprivation, the importance of proper sleep, the cause and effect relationship chronic sleep deprivation has with co-morbid conditions, how to effectively screen for insomnia, and the varied treatment options to improve sleep.\n\nObjectives:\n- Describe the most up-to-date knowledge of the mechanistic links between chronic sleep deprivation and numerous physical and psychiatric illnesses.\n- Summarize the numerous etiologies of sleep deprivation to understand better which patient populations are at risk of sleep deprivation.\n- Identify tools to properly screen patients for sleep deprivation.\n- Outline the different treatment options available to clinicians\n- Review the importance of an interprofessional approach",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "sleep deprivation overview",
+    "learning objectives"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "screening",
+            "assessment",
+            "diagnosis"
+          ],
+          "knowledge": [
+            "sleep disorders",
+            "comorbid conditions",
+            "relationship between sleep and obesity"
+          ],
+          "skills": [
+            "screening for sleep disorders",
+            "recognizing comorbidity patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "outpatient evaluation"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "sleep apnea as obesity complication",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complications screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.9",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "management planning"
+          ],
+          "knowledge": [
+            "sleep disorder treatment",
+            "comorbidity management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "chronic disease management"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.9",
+      "A.10 -> A.12",
+      "B.9 -> C.1"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "clinical assessment skills",
+      "understanding of sleep physiology",
+      "knowledge of obesity-related complications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "screening",
+            "assessment",
+            "diagnosis"
+          ],
+          "knowledge": [
+            "sleep disorders",
+            "comorbid conditions",
+            "relationship between sleep and obesity"
+          ],
+          "skills": [
+            "screening for sleep disorders",
+            "recognizing comorbidity patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "sleep apnea as obesity complication",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "management planning"
+          ],
+          "knowledge": [
+            "sleep disorder treatment",
+            "comorbidity management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

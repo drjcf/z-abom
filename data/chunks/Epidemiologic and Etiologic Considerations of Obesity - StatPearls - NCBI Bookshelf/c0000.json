@@ -1,0 +1,198 @@
+{
+  "doc_id": "Epidemiologic and Etiologic Considerations of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nEpidemiologic and Etiologic Considerations of Obesity\n\nContinuing Education Activity\nObesity is a complex, multifactorial condition and one of the leading preventable causes of morbidity and mortality, with a profound societal impact. Driven by genetic, socioeconomic, dietary, and lifestyle factors, obesity's prevalence has risen with modern shifts toward caloric excess and sedentary behavior. Additional contributors include racial and socioeconomic disparities, prenatal influences, and environmental changes promoting processed food consumption and decreased physical activity. Obesity is associated with significant comorbidities, including metabolic syndrome, diabetes, and hypertension, and can be exacerbated by conditions like hypothyroidism, Cushing syndrome, and certain medications, creating a need for comprehensive, personalized approaches to management.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "obesity definition",
+    "multifactorial causes",
+    "comorbidities"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "socioeconomic influences",
+            "dietary causes",
+            "lifestyle factors",
+            "endocrine disorders",
+            "medication effects"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causation analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "diabetes",
+            "hypertension",
+            "hypothyroidism",
+            "Cushing syndrome"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care and specialty settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "preventable causes of morbidity/mortality",
+            "societal impact",
+            "complication patterns"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "prenatal"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.10 -> A.12",
+      "A.11 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "clinical epidemiology understanding",
+      "social determinants of health awareness"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "socioeconomic influences",
+            "dietary causes",
+            "lifestyle factors",
+            "endocrine disorders",
+            "medication effects"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causation analysis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "diabetes",
+            "hypertension",
+            "hypothyroidism",
+            "Cushing syndrome"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "preventable causes of morbidity/mortality",
+            "societal impact",
+            "complication patterns"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

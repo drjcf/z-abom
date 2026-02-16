@@ -1,0 +1,187 @@
+{
+  "doc_id": "Sleeve Gastrectomy - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Personnel and Preparation\nFor bariatric surgery, the patient is required to be evaluated by an interprofessional team before being a surgical candidate. This includes a nutritionist, a psychiatric specialist, a surgical team, and a primary care physician. For the operative portion, the following personnel is required; an anesthesiologist, experienced metabolic surgeon, scrub nurse, and first assistant.\n\nPreoperative Considerations for Women\nMorbid obesity in women can have many implications including irregular menstrual cycles and infertility. Morbidly obese women are at increased risk of developing many obstetric complications such as gestational diabetes, pregnancy-induced hypertension/preeclampsia, and anesthesia-associated complications. Guidelines recommend avoiding pregnancy before, and at least 12-18 months after bariatric surgery due to concerns about rapid weight loss affecting the developing fetus and potential micronutrient deficiencies.\n\nThe American College of Obstetricians and Gynecologists (ACOG) recommends using nonoral hormonal contraception for women who undergo bariatric surgery. Barrier contraception is also helpful in preventing sexually transmitted diseases. The physiologic and anatomic changes of bariatric surgery may augment the risk of oral contraceptive failure.\n\nPreoperative Preparation\nAll patients should receive upper endoscopy. There is increasing evidence for the use of an 'ultra-low' preoperative carbohydrate diet to shrink the liver. The patient receives preoperative antibiotics 30 minutes prior to incision as well as VTE prophylaxis. After abdominal hair removal and positioning in supine position with extended arms, an orogastric tube is positioned within the stomach following anesthesia induction.",
+  "section": "Personnel and Preparation",
+  "topics": [
+    "surgical team requirements",
+    "women's health considerations",
+    "preoperative preparation"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "preoperative evaluation",
+            "team coordination",
+            "surgical preparation"
+          ],
+          "knowledge": [
+            "multidisciplinary team requirements",
+            "preoperative protocols",
+            "surgical preparation steps"
+          ],
+          "skills": [
+            "surgical candidate evaluation",
+            "preoperative planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery preparation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "team composition",
+            "role definition"
+          ],
+          "knowledge": [
+            "interprofessional team requirements",
+            "team member roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "bariatric surgery team coordination"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "obesity-related menstrual disorders",
+            "obstetric complications",
+            "contraceptive considerations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "women's health in obesity"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "women of reproductive age"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> C.1",
+      "A.12 -> B.7",
+      "B.7 -> B.8"
+    ],
+    "prerequisites": [
+      "surgical care principles",
+      "obstetric/gynecologic knowledge",
+      "team-based care concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "preoperative evaluation",
+            "team coordination",
+            "surgical preparation"
+          ],
+          "knowledge": [
+            "multidisciplinary team requirements",
+            "preoperative protocols",
+            "surgical preparation steps"
+          ],
+          "skills": [
+            "surgical candidate evaluation",
+            "preoperative planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team composition",
+            "role definition"
+          ],
+          "knowledge": [
+            "interprofessional team requirements",
+            "team member roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "obesity-related menstrual disorders",
+            "obstetric complications",
+            "contraceptive considerations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 310
+  }
+}

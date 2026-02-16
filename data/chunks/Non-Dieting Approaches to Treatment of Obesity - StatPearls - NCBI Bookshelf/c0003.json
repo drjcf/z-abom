@@ -1,0 +1,169 @@
+{
+  "doc_id": "Non-Dieting Approaches to Treatment of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Issues of Concern\nEven though lifestyle modification via diet, exercise, and behavioral therapy is considered the primary treatment of obesity, most people cannot achieve or maintain weight loss without the help of pharmacotherapy or surgery. Since 2013 many professional societies have endorsed pharmacotherapy for patients with a BMI of \u226530 or \u226527 with obesity-related complications who were struggling to achieve their weight goals with diet and exercise. This guideline was furthered in 2016 to endorse pharmacotherapy as a first-line treatment for weight loss in patients with severe obesity-related comorbidities. The Asia Pacific obesity guidelines endorse drug therapy for patients with a BMI of \u226525 or \u226523 with weight-related complications in Asian populations.\n\nBased on the 2007 FDA guidelines, any drug marketed for the treatment of obesity must produce a \u22655% weight reduction in at least 35% of the subjects studied in the trial with actual reduction of body fat measured by dual-energy absorptiometry and simultaneously demonstrate cardiovascular safety with improvements in metabolic parameters.",
+  "section": "Treatment Guidelines",
+  "topics": [
+    "treatment guidelines",
+    "FDA requirements"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "obesity definition",
+    "racial differences"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "indications for pharmacotherapy",
+            "BMI thresholds",
+            "regulatory requirements",
+            "efficacy criteria"
+          ],
+          "knowledge": [
+            "FDA guidelines",
+            "professional society recommendations",
+            "Asian population considerations",
+            "weight loss targets"
+          ],
+          "skills": [
+            "patient selection",
+            "treatment decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient obesity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "obesity-related complications assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for complications",
+            "comorbidity evaluation"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient evaluation"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition measurement"
+          ],
+          "knowledge": [
+            "dual-energy absorptiometry"
+          ],
+          "skills": [
+            "interpretation of body composition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge"
+        },
+        "clinical_context": "clinical research/trials"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "Asian populations"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.2",
+      "B.5 -> B.3",
+      "B.5 -> B.4",
+      "A.10 -> B.5"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity complications",
+      "familiarity with clinical practice guidelines"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "indications for pharmacotherapy",
+            "BMI thresholds",
+            "regulatory requirements",
+            "efficacy criteria"
+          ],
+          "knowledge": [
+            "FDA guidelines",
+            "professional society recommendations",
+            "Asian population considerations",
+            "weight loss targets"
+          ],
+          "skills": [
+            "patient selection",
+            "treatment decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "obesity-related complications assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for complications",
+            "comorbidity evaluation"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "doc_id": "Physiology, Body Mass Index - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Cellular Level and Development:\nBMI has significant associations with cellular processes and disease development:\n- Increased BMI correlates with higher levels of circulating progenitor cells, potentially supporting cancer growth\n- Shows strong correlation with insulin resistance\n- Excess weight leads to increased beta cell mass and insulin secretion\n- Can result in down-regulation of insulin receptors\n\nHistorical Development:\n- Developed by Lambert Adolphe Jacques Quetelet in mid-19th century\n- Originally intended for population studies rather than individual assessment\n- Remains widely used due to simplicity and objectivity compared to other anthropometric measurements",
+  "section": "Cellular Level and Development",
+  "topics": [
+    "cellular effects",
+    "historical context",
+    "metabolic impact"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "BMI definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology",
+            "cellular mechanisms"
+          ],
+          "knowledge": [
+            "cellular processes in obesity",
+            "insulin resistance pathways",
+            "beta cell function",
+            "insulin receptor regulation"
+          ],
+          "skills": [
+            "interpreting cellular mechanisms",
+            "understanding obesity pathophysiology"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "Understanding disease mechanisms"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "historical context"
+          ],
+          "knowledge": [
+            "BMI development history",
+            "limitations of BMI",
+            "anthropometric measurement principles"
+          ],
+          "skills": [
+            "understanding BMI limitations",
+            "appropriate use of anthropometric measures"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Short answer"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "Assessment and screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "historical context",
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "historical development of measurements",
+            "evidence-based limitations"
+          ],
+          "skills": [
+            "critical evaluation of measurement tools",
+            "applying evidence in practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Critical analysis"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "Evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.4 -> A.5",
+      "A.4 -> B.10"
+    ],
+    "prerequisites": [
+      "basic cellular biology knowledge",
+      "understanding of metabolic processes",
+      "statistical interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiology",
+            "cellular mechanisms"
+          ],
+          "knowledge": [
+            "cellular processes in obesity",
+            "insulin resistance pathways",
+            "beta cell function",
+            "insulin receptor regulation"
+          ],
+          "skills": [
+            "interpreting cellular mechanisms",
+            "understanding obesity pathophysiology"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "Short answer"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "historical context"
+          ],
+          "knowledge": [
+            "BMI development history",
+            "limitations of BMI",
+            "anthropometric measurement principles"
+          ],
+          "skills": [
+            "understanding BMI limitations",
+            "appropriate use of anthropometric measures"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "Critical analysis"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "historical context",
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "historical development of measurements",
+            "evidence-based limitations"
+          ],
+          "skills": [
+            "critical evaluation of measurement tools",
+            "applying evidence in practice"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 125
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part06",
+  "chunk_index": 4,
+  "content": "BARIATRIC SURGERY: EARLY OR LATE COMPLICATIONS\n\nIntestinal Obstruction (RNY, BPD-DS, Open Procedures):\n\u2022 Symptoms: abdominal pain, nausea/vomiting\n\u2022 Usually >6 months post-op but can occur anytime\n\u2022 Causes: internal hernia, scarring, intussusception, adhesions\n\u2022 Evaluation: CT or plain x-rays\n\nAnastomotic Stricture:\n\u2022 Post-prandial pain and frothy emesis\n\u2022 Typically 8-10 weeks post-RNY\n\u2022 Causes: anastomotic narrowing or limb angulation\n\u2022 May have associated ulcer\n\u2022 Treatment: EGD with balloon dilation\n\nBand Complications (LAGB):\n\u2022 Symptoms: pain, reflux, food regurgitation\n\u2022 Can cause weight gain from liquid calories\n\u2022 Diagnosis: clinical or imaging/EGD\n\u2022 Requires surgery if not resolved with band deflation\n\nDumping Syndrome (RNY):\n\u2022 Common in first 18 months (70-85% of patients)\n\u2022 Symptoms: flushing, lightheadedness, reactive hypoglycemia, diarrhea\n\u2022 Treatment: avoid high glycemic foods, separate fluids from meals\n\u2022 Acarbose may help symptoms\n\nGallbladder Disease:\n\u2022 Post-prandial or nocturnal RUQ pain\n\u2022 May need emergency evaluation for elevated labs/acute symptoms",
+  "section": "Mixed-Timing Complications",
+  "topics": [
+    "obstruction",
+    "stricture",
+    "band complications",
+    "dumping syndrome",
+    "gallbladder disease"
+  ],
+  "boundary_type": "complication_category",
+  "context_needed": [
+    "surgery types",
+    "normal anatomy"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "complications"
+          ],
+          "knowledge": [
+            "bariatric surgery types",
+            "post-surgical anatomy",
+            "common complications"
+          ],
+          "skills": [
+            "surgical referral",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "bariatric surgery follow-up"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identification",
+            "evaluation",
+            "management"
+          ],
+          "knowledge": [
+            "early complications",
+            "late complications",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "clinical assessment",
+            "diagnostic workup",
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric care"
+      },
+      {
+        "task_id": "A.7",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "imaging studies"
+          ],
+          "knowledge": [
+            "CT, X-ray, EGD indications"
+          ],
+          "skills": [
+            "imaging interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "image-based questions",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic imaging"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnostic testing"
+          ],
+          "knowledge": [
+            "lab evaluation for complications"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "A.6 -> A.7",
+      "B.8 -> A.6",
+      "B.8 -> A.7"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "diagnostic imaging principles",
+      "laboratory medicine basics",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "complications"
+          ],
+          "knowledge": [
+            "bariatric surgery types",
+            "post-surgical anatomy",
+            "common complications"
+          ],
+          "skills": [
+            "surgical referral",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identification",
+            "evaluation",
+            "management"
+          ],
+          "knowledge": [
+            "early complications",
+            "late complications",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "clinical assessment",
+            "diagnostic workup",
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnostic testing"
+          ],
+          "knowledge": [
+            "lab evaluation for complications"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "image-based questions",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "imaging studies"
+          ],
+          "knowledge": [
+            "CT, X-ray, EGD indications"
+          ],
+          "skills": [
+            "imaging interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

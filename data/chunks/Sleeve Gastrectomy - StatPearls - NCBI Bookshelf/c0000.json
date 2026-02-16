@@ -1,0 +1,166 @@
+{
+  "doc_id": "Sleeve Gastrectomy - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nSleeve Gastrectomy\nAuthors\nKevin Seeras ; Senthilkumar Sankararaman ; Peter P. Lopez\nContinuing Education Activity\nIn the United States, obesity has been increasing at an alarming rate over the past 50 years. In 2014, obesity and its comorbidities accounted for 14.3 percent of this country's healthcare expenditure. Weight loss surgery is considered a safe and durable treatment option for obesity. The techniques have been continuously evolving to yield better outcomes.\n\nObjectives:\nIdentify the technique involved in performing a sleeve gastrectomy.\nDescribe the indications for a sleeve gastrectomy.\nList the complications associated with sleeve gastrectomies.\nEmploy interprofessional team strategies for enhancing care coordination for patients undergoing sleeve gastrectomies and improving patient outcomes.\n\nIntroduction\nObesity in the United States has been increasing at an alarming rate in the past 50 years, and presently over 98.7 million US residents are affected. Weight loss surgery is considered a safe and durable treatment option for obesity. Sleeve gastrectomy, one of the most popular bariatric surgeries in the modern era, was first performed in 1990 as the first of a two-stage operation for biliopancreatic diversion with duodenal switch (BPD-DS). The first laparoscopic sleeve gastrectomy was performed in 1999. The original indication was for super obesity (BMI>60) to induce weight loss to more safely undergo the second stage BPD-DS.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "obesity statistics",
+    "sleeve gastrectomy history",
+    "educational objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical technique",
+            "indications",
+            "complications"
+          ],
+          "knowledge": [
+            "sleeve gastrectomy history",
+            "surgical evolution",
+            "BMI criteria",
+            "procedural details"
+          ],
+          "skills": [
+            "surgical referral assessment",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "obesity epidemiology"
+          ],
+          "knowledge": [
+            "obesity prevalence",
+            "healthcare impact",
+            "super obesity classification"
+          ],
+          "skills": [
+            "severity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.4,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care strategies",
+            "care coordination"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical care team"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8 (complications management)",
+      "B.7 -> B.10 (follow-up care)",
+      "A.10 -> B.7 (severity assessment leading to surgical consideration)"
+    ],
+    "prerequisites": [
+      "basic surgical knowledge",
+      "understanding of obesity classification",
+      "knowledge of bariatric surgery indications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "surgical technique",
+            "indications",
+            "complications"
+          ],
+          "knowledge": [
+            "sleeve gastrectomy history",
+            "surgical evolution",
+            "BMI criteria",
+            "procedural details"
+          ],
+          "skills": [
+            "surgical referral assessment",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "obesity epidemiology"
+          ],
+          "knowledge": [
+            "obesity prevalence",
+            "healthcare impact",
+            "super obesity classification"
+          ],
+          "skills": [
+            "severity assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

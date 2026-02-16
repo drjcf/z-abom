@@ -1,0 +1,242 @@
+{
+  "doc_id": "Risks Associated With Excessive Weight Loss - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Intermittent Fasting and Fluid Restriction Risks\nIntermittent fasting, thought to improve metabolic and glycemic control, is defined as abstinence from food for a given amount of time followed by a meal. There are many different approaches, including alternating days in which food is consumed or limiting food consumption to a time window such as 8 hours. Short-term risks identified over 1 to 3 months include headache, lethargy, and dizziness secondary to lack of fluid, hypoglycemia, and, in some cases, electrolyte imbalances.\n\nRapid weight loss, induced by intense dieting, extreme exercise, fluid restriction, medication use, or fasting without electrolyte supplementation, can lead to a series of adverse effects with electrolyte derangements, decreased athletic performance, hormone imbalance, and potential organ damage.\n\nIntermittent and long-term fasting can result in sodium, potassium, and uric acid imbalances due to fluid shifts, reduced electrolytes, and reduced water uptake. These shifts are typically transient, and electrolyte levels tend to normalize once the body reestablishes fluid balance. Athletes often employ fluid or calorie restrictions over short periods to induce rapid weight loss. This method is often used in combat sports to rapidly lose weight, pass a pre-competition weight test, and perform in a lower-weight class. The use of laxatives, diuretics, and sweating via saunas represent additional approaches athletes use to achieve rapid weight loss.",
+  "section": "Fasting and Fluid Restriction Risks",
+  "topics": [
+    "intermittent fasting",
+    "fluid restriction",
+    "athlete weight loss",
+    "electrolyte imbalances"
+  ],
+  "boundary_type": "risk_specific_section",
+  "context_needed": [
+    "previous diet risks"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "evaluate risks"
+          ],
+          "knowledge": [
+            "electrolyte imbalances",
+            "metabolic complications",
+            "fluid balance"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "weight management clinic, sports medicine"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "evaluate dietary patterns",
+            "assess fasting protocols"
+          ],
+          "knowledge": [
+            "intermittent fasting approaches",
+            "dietary risks"
+          ],
+          "skills": [
+            "dietary counseling",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutrition counseling, weight management"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "manage adverse effects"
+          ],
+          "knowledge": [
+            "rapid weight loss complications",
+            "electrolyte disorders",
+            "fluid balance"
+          ],
+          "skills": [
+            "complication management",
+            "risk mitigation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "acute care, sports medicine"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "order appropriate tests",
+            "interpret results"
+          ],
+          "knowledge": [
+            "electrolyte testing",
+            "metabolic parameters"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "lab interpretation",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "clinical laboratory assessment"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "athletes"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.8",
+      "B.2 -> B.8",
+      "A.6 -> A.12"
+    ],
+    "prerequisites": [
+      "basic understanding of fluid and electrolyte balance",
+      "knowledge of laboratory medicine",
+      "nutritional science fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "evaluate risks"
+          ],
+          "knowledge": [
+            "electrolyte imbalances",
+            "metabolic complications",
+            "fluid balance"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "evaluate dietary patterns",
+            "assess fasting protocols"
+          ],
+          "knowledge": [
+            "intermittent fasting approaches",
+            "dietary risks"
+          ],
+          "skills": [
+            "dietary counseling",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "manage adverse effects"
+          ],
+          "knowledge": [
+            "rapid weight loss complications",
+            "electrolyte disorders",
+            "fluid balance"
+          ],
+          "skills": [
+            "complication management",
+            "risk mitigation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "lab interpretation",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "order appropriate tests",
+            "interpret results"
+          ],
+          "knowledge": [
+            "electrolyte testing",
+            "metabolic parameters"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 275
+  }
+}

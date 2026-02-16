@@ -1,0 +1,240 @@
+{
+  "doc_id": "Public Health Considerations Regarding Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is increasing as a global public health issue. It affects 2 in 5 adults and 1 in 5 children in the United States and has been characterized as an epidemic. Several countries worldwide have witnessed a doubling or tripling in the prevalence of obesity in the last 3 decades, likely due to urbanization, sedentary lifestyles, and increased consumption of high-calorie processed foods.\n\nThe alarming increase in childhood obesity forecasts a significant burden of chronic disease worldwide. Obesity prevention is critical in controlling obesity-related noncommunicable diseases (OR-NCDs), including type 2 diabetes, insulin resistance/metabolic syndrome with hyperinsulinemia, hyperlipidemia, hypertension, metabolic-associated fatty liver disease, and coronary artery disease.\n\nThe failure of traditional obesity prevention and control measures underscores the need for a new, nonstigmatizing public health policy model. This approach shifts the focus from solely targeting individual behavior changes to implementing strategies that address broader environmental factors contributing to obesity. Weight bias and discrimination against people with obesity exist in public settings, eg, workplaces, healthcare facilities, and schools, and must be confronted on a societal level.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "prevention challenges",
+    "policy needs"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess obesity complications"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "type 2 diabetes",
+            "metabolic syndrome",
+            "cardiovascular complications",
+            "fatty liver disease"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care, endocrinology"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "lifecycle management"
+          ],
+          "knowledge": [
+            "childhood obesity trends",
+            "adult obesity prevalence",
+            "age-specific considerations"
+          ],
+          "skills": [
+            "lifecycle assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "developmental scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric and adult care"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "advocacy planning",
+            "policy development"
+          ],
+          "knowledge": [
+            "public health policy",
+            "weight stigma",
+            "discrimination issues",
+            "environmental interventions"
+          ],
+          "skills": [
+            "advocacy",
+            "policy analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "policy analysis scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "public health, policy"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "environmental factors",
+            "lifestyle contributors",
+            "urbanization impact",
+            "processed food consumption"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.13",
+      "A.11 -> C.2",
+      "A.13 -> C.2"
+    ],
+    "prerequisites": [
+      "epidemiology knowledge",
+      "public health principles",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess obesity complications"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "type 2 diabetes",
+            "metabolic syndrome",
+            "cardiovascular complications",
+            "fatty liver disease"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "environmental factors",
+            "lifestyle contributors",
+            "urbanization impact",
+            "processed food consumption"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "developmental scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "lifecycle management"
+          ],
+          "knowledge": [
+            "childhood obesity trends",
+            "adult obesity prevalence",
+            "age-specific considerations"
+          ],
+          "skills": [
+            "lifecycle assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "policy analysis scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "advocacy planning",
+            "policy development"
+          ],
+          "knowledge": [
+            "public health policy",
+            "weight stigma",
+            "discrimination issues",
+            "environmental interventions"
+          ],
+          "skills": [
+            "advocacy",
+            "policy analysis"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "doc_id": "test_obesity_doc",
+  "chunk_index": 0,
+  "content": "Obesity Treatment Guidelines\nObesity is a chronic disease requiring comprehensive management.",
+  "section": "Introduction",
+  "topics": [
+    "obesity definition",
+    "disease classification"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "comprehensive management approach",
+            "chronic disease model"
+          ],
+          "skills": [
+            "treatment planning",
+            "patient engagement"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "treatment planning"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "chronic disease framework",
+            "disease severity assessment"
+          ],
+          "skills": [
+            "disease classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "general clinical practice"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based guidelines",
+            "chronic disease management principles"
+          ],
+          "skills": [
+            "guideline implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "clinical practice guidelines"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.1",
+      "B.1 -> C.5"
+    ],
+    "prerequisites": [
+      "understanding of chronic disease management",
+      "knowledge of clinical guidelines",
+      "basic medical knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "chronic disease framework",
+            "disease severity assessment"
+          ],
+          "skills": [
+            "disease classification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "comprehensive management approach",
+            "chronic disease model"
+          ],
+          "skills": [
+            "treatment planning",
+            "patient engagement"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based guidelines",
+            "chronic disease management principles"
+          ],
+          "skills": [
+            "guideline implementation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 25
+  }
+}

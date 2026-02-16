@@ -1,0 +1,279 @@
+{
+  "doc_id": "Obesity-Hypoventilation Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "An elevated serum bicarbonate level (>27 mEq/L) may indicate chronic hypercapnia, but arterial blood gas analysis is required for confirmation. Positive airway pressure (PAP) therapy is the first-line treatment, with continuous PAP preferred in patients with coexisting OSA. Bilevel PAP is favored in cases of predominant sleep-related hypoventilation. Supplemental oxygen may be added if hypoxemia persists despite PAP, but it should not be used alone due to the risk of worsening hypercapnia. This activity reviews the epidemiology, etiology, pathogenesis, clinical features, management, and prognosis of OHS. This activity also emphasizes the importance of early recognition and intervention to prevent severe complications, such as pulmonary hypertension and right heart failure.\n\nObjectives:\nIdentify key clinical features and risk factors associated with obesity-hypoventilation syndrome.\nImplement evidence-based management strategies.\nApply current clinical guidelines to tailor individualized treatment plans.\nCollaborate with the interprofessional healthcare team to ensure comprehensive care.",
+  "section": "Treatment and Objectives",
+  "topics": [
+    "treatment options",
+    "clinical objectives",
+    "management strategies"
+  ],
+  "boundary_type": "section_transition",
+  "context_needed": [
+    "definition of OHS"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interpreting serum bicarbonate",
+            "arterial blood gas analysis"
+          ],
+          "knowledge": [
+            "normal lab values",
+            "interpretation of blood gases"
+          ],
+          "skills": [
+            "lab test interpretation",
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity-related respiratory complications"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identifying complications",
+            "assessing severity"
+          ],
+          "knowledge": [
+            "OHS pathophysiology",
+            "complications like pulmonary hypertension"
+          ],
+          "skills": [
+            "clinical assessment",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "respiratory complications of obesity"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosing OSA",
+            "identifying hypoventilation"
+          ],
+          "knowledge": [
+            "OHS diagnostic criteria",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity-related respiratory disorders"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "PAP therapy selection",
+            "oxygen management"
+          ],
+          "knowledge": [
+            "treatment options",
+            "complications management"
+          ],
+          "skills": [
+            "treatment planning",
+            "monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "management of obesity complications"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care principles"
+          ],
+          "skills": [
+            "collaborative care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary obesity care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.10",
+      "A.10 -> B.8",
+      "A.12 -> B.8",
+      "B.8 -> C.1"
+    ],
+    "prerequisites": [
+      "basic knowledge of respiratory physiology",
+      "understanding of obesity pathophysiology",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "interpreting serum bicarbonate",
+            "arterial blood gas analysis"
+          ],
+          "knowledge": [
+            "normal lab values",
+            "interpretation of blood gases"
+          ],
+          "skills": [
+            "lab test interpretation",
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identifying complications",
+            "assessing severity"
+          ],
+          "knowledge": [
+            "OHS pathophysiology",
+            "complications like pulmonary hypertension"
+          ],
+          "skills": [
+            "clinical assessment",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosing OSA",
+            "identifying hypoventilation"
+          ],
+          "knowledge": [
+            "OHS diagnostic criteria",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "PAP therapy selection",
+            "oxygen management"
+          ],
+          "knowledge": [
+            "treatment options",
+            "complications management"
+          ],
+          "skills": [
+            "treatment planning",
+            "monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care principles"
+          ],
+          "skills": [
+            "collaborative care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

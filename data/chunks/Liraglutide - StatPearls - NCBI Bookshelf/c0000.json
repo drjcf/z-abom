@@ -1,0 +1,167 @@
+{
+  "doc_id": "Liraglutide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nLiraglutide\nAuthors\nJohn L. Cerillo ; Mayur Parmar.\nAffiliations\nNova Southeastern University\nNova Southeastern University\nLast Update: October 6, 2024.\n\nContinuing Education Activity\nLiraglutide is a glucagon-like peptide-1 receptor agonist (GLP-1 RA) used to treat type 2 diabetes (T2D) and obesity. This drug belongs to the incretin mimetic class of antidiabetic agents and acts on pancreatic \u03b2-cells to stimulate the release of endogenous insulin, helping to control blood glucose levels and suppress appetite. The FDA approved liraglutide in 2010 as a treatment for T2D and in 2014 for weight loss.\n\nObjectives:\nIdentify the appropriate indications for liraglutide administration.\nDetermine the appropriate dosage adjustments for liraglutide if necessary.\nIdentify the adverse effects associated with liraglutide administration.\nImplement effective collaboration and communication among interprofessional team members to improve outcomes and treatment efficacy for patients who might benefit from liraglutide therapy.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "drug overview",
+    "regulatory approval",
+    "educational objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "mechanism of action",
+            "FDA approval history"
+          ],
+          "knowledge": [
+            "GLP-1 RA class",
+            "liraglutide indications",
+            "insulin regulation",
+            "glucose control",
+            "appetite suppression"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dosage determination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "outpatient medical management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.9",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diabetes management in obesity"
+          ],
+          "knowledge": [
+            "T2D treatment",
+            "dual indication medications"
+          ],
+          "skills": [
+            "comorbidity management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complex patient management"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team communication"
+          ],
+          "knowledge": [
+            "interprofessional collaboration"
+          ],
+          "skills": [
+            "team-based care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> B.10",
+      "B.9 -> C.1"
+    ],
+    "prerequisites": [
+      "pharmacology fundamentals",
+      "diabetes management principles",
+      "obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "mechanism of action",
+            "FDA approval history"
+          ],
+          "knowledge": [
+            "GLP-1 RA class",
+            "liraglutide indications",
+            "insulin regulation",
+            "glucose control",
+            "appetite suppression"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dosage determination"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diabetes management in obesity"
+          ],
+          "knowledge": [
+            "T2D treatment",
+            "dual indication medications"
+          ],
+          "skills": [
+            "comorbidity management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

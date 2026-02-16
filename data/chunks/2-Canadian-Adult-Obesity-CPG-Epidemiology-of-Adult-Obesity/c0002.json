@@ -1,0 +1,208 @@
+{
+  "doc_id": "2-Canadian-Adult-Obesity-CPG-Epidemiology-of-Adult-Obesity",
+  "chunk_index": 2,
+  "content": "\u2022 Health professionals should not rely solely on BMI to predict an individual's health risk but use it in conjunction with other screening and assessment tools.\n\u2022 Weight bias, stigma and discrimination are pervasive in the healthcare system and society and result in the unjust treatment of individuals living with obesity.\n\u2022 Obesity affects individuals, families and society. The economic burden is significant. In 2014, the global economic impact of obesity was estimated to be USD $2.0 trillion or 2.8% of the global gross domestic product (GDP).\n\u2022 In Canada, obesity and its related illnesses result in a large cost to society due to increases in direct (i.e., physician, hospital, emergency room use) and indirect costs (i.e., lost productivity, absenteeism, disability), estimated to be $7.1 billion in 2010.\n\u2022 Successful management (i.e., prevention, management and treatment) of obesity requires collective effort at the policy, health system, community and individual level.",
+  "section": "Key Messages",
+  "topics": [
+    "health assessment",
+    "economic impact",
+    "management approach"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous BMI discussion"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "economic impact of obesity",
+            "societal burden",
+            "healthcare system costs",
+            "weight bias and discrimination"
+          ],
+          "skills": [
+            "advocacy",
+            "policy understanding"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "healthcare system level"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "collective effort needed",
+            "multiple intervention levels"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multi-level healthcare delivery"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "limitations of BMI as screening tool",
+            "need for multiple assessment methods"
+          ],
+          "skills": [
+            "anthropometric interpretation"
+          ],
+          "clinical_context": [
+            "screening and risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        }
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "weight bias",
+            "ethical treatment",
+            "professional responsibilities"
+          ],
+          "skills": [
+            "ethical decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "clinical ethics"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "all age groups"
+    ],
+    "cross_task_relationships": [
+      "C.2 -> C.1",
+      "C.4 -> C.1",
+      "A.4 -> C.4"
+    ],
+    "prerequisites": [
+      "understanding of healthcare systems",
+      "basic ethics principles",
+      "public health concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "knowledge": [
+            "limitations of BMI as screening tool",
+            "need for multiple assessment methods"
+          ],
+          "skills": [
+            "anthropometric interpretation"
+          ],
+          "clinical_context": [
+            "screening and risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "economic impact of obesity",
+            "societal burden",
+            "healthcare system costs",
+            "weight bias and discrimination"
+          ],
+          "skills": [
+            "advocacy",
+            "policy understanding"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "collective effort needed",
+            "multiple intervention levels"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "weight bias",
+            "ethical treatment",
+            "professional responsibilities"
+          ],
+          "skills": [
+            "ethical decision making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 130
+  }
+}

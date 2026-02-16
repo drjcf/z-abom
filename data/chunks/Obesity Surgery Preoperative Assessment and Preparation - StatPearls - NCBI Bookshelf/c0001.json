@@ -1,0 +1,192 @@
+{
+  "doc_id": "Obesity Surgery Preoperative Assessment and Preparation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity in the United States (US) has become synonymous with heart disease, diabetes, and early death. Research supports the link between obesity and adverse health outcomes. Obesity is one of the most challenging public health issues not only in the USA but globally. According to the Centers for Disease Control and Prevention (CDC), there are 93 million adults with obesity in the US, representing 39.8% of the adult population. Obesity is a major risk factor for the development of diabetes, heart disease, and is a leading cause of preventable death. Estimates are that the medical cost of obesity ascends to 147 billion dollars per year.\n\nThere is no medical treatment for obesity that works consistently or in a predictive manner. To date, bariatric surgery is the only known treatment for obesity. Bariatric surgery has gained particular importance due to its success in reversing the abnormal metabolic profile; after bariatric surgery, there is a marked improvement in the management of diabetes, hypertension, sleep apnea, arthritis, and the metabolic syndrome. This surgical approach to obesity has been significantly more successful at sustained weight loss in patients with extreme obesity compared to diet and medical interventions.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "bariatric surgery benefits"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity complications",
+            "comorbidity burden",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "population health, primary care"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "bariatric surgery indications",
+            "metabolic benefits",
+            "treatment efficacy"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical referral, specialty care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "comorbid conditions",
+            "metabolic complications",
+            "cardiovascular risk"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "comprehensive assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiological data",
+            "treatment evidence",
+            "public health impact"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "A.12 -> A.10",
+      "B.7 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of obesity epidemiology",
+      "basic medical knowledge",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "obesity complications",
+            "comorbidity burden",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "bariatric surgery indications",
+            "metabolic benefits",
+            "treatment efficacy"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "outcome assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "comorbid conditions",
+            "metabolic complications",
+            "cardiovascular risk"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "epidemiological data",
+            "treatment evidence",
+            "public health impact"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

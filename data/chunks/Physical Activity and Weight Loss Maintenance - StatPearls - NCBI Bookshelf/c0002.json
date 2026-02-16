@@ -1,0 +1,212 @@
+{
+  "doc_id": "Physical Activity and Weight Loss Maintenance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function and Physical Activity Recommendations\n\nThe American College of Sports Medicine initially recommended at least 150 minutes of PA per week to promote and maintain weight loss, later advising that 200 to 300 minutes would be more effective. In 2009, this position was revised to recommend 150 minutes as a minimum level of PA per week, with >250 minutes per week optimal for weight loss maintenance.\n\nMultiple large trials have demonstrated that PA volume directly correlates with successful weight loss maintenance. Key studies include:\n\n- The Diabetes Prevention Program (DPP): Examined 1079 patients at 1 and 3-year intervals, showing mean PA levels of 224 and 247 minutes respectively, with weight loss goals reached in 49% and 37% of patients.\n\n- The Action for Health for Diabetes (Look AHEAD) study: Analysis of 5145 patients showed direct correlation between PA amount and weight loss over 4 years. Highest quartile patients (287 minutes/week) showed significant maintenance, though only 25% maintained after 3 years.\n\n- Jeffrey et al. (2003) demonstrated high-intensity PA (~75 minutes/day) improved maintenance compared to lower intensity (~35 minutes/day), though adherence was poor (<50% at 6 months).",
+  "section": "Function and Recommendations",
+  "topics": [
+    "exercise guidelines",
+    "clinical studies",
+    "PA recommendations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of PA"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "physical activity recommendations",
+            "exercise prescription",
+            "activity monitoring"
+          ],
+          "knowledge": [
+            "ACSM guidelines",
+            "evidence-based PA recommendations",
+            "PA intensity levels",
+            "PA duration requirements",
+            "weight loss maintenance correlations"
+          ],
+          "skills": [
+            "prescribing appropriate PA levels",
+            "interpreting PA research",
+            "activity goal setting"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes",
+            "evidence interpretation"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring progress",
+            "adjusting interventions"
+          ],
+          "knowledge": [
+            "long-term follow-up outcomes",
+            "adherence patterns",
+            "maintenance strategies"
+          ],
+          "skills": [
+            "tracking PA compliance",
+            "adjusting recommendations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term obesity management"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "clinical trial interpretation",
+            "research methodology",
+            "evidence quality assessment"
+          ],
+          "skills": [
+            "critical appraisal of literature"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "evidence-based questions"
+          ],
+          "cognitive_level": [
+            "Analyze",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.3 -> B.4 (behavioral support)",
+      "B.3 -> B.10 (monitoring)",
+      "B.3 -> C.5 (evidence application)"
+    ],
+    "prerequisites": [
+      "understanding of exercise physiology",
+      "clinical trial interpretation skills",
+      "basic counseling techniques"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes",
+          "evidence interpretation"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "physical activity recommendations",
+            "exercise prescription",
+            "activity monitoring"
+          ],
+          "knowledge": [
+            "ACSM guidelines",
+            "evidence-based PA recommendations",
+            "PA intensity levels",
+            "PA duration requirements",
+            "weight loss maintenance correlations"
+          ],
+          "skills": [
+            "prescribing appropriate PA levels",
+            "interpreting PA research",
+            "activity goal setting"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring progress",
+            "adjusting interventions"
+          ],
+          "knowledge": [
+            "long-term follow-up outcomes",
+            "adherence patterns",
+            "maintenance strategies"
+          ],
+          "skills": [
+            "tracking PA compliance",
+            "adjusting recommendations"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "evidence-based questions"
+        ],
+        "cognitive_level": [
+          "Analyze",
+          "Evaluate"
+        ],
+        "focus": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "clinical trial interpretation",
+            "research methodology",
+            "evidence quality assessment"
+          ],
+          "skills": [
+            "critical appraisal of literature"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

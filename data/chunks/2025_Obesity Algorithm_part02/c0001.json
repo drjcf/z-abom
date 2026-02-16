@@ -1,0 +1,222 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part02",
+  "chunk_index": 1,
+  "content": "Obesity and Heart Disease: Definitions\n\nPericardial Fat: Adipose tissue surrounding the heart and is divided into two layers (paracardial fat and epicardial fat)\n\nHFpEF: Heart failure with preserved ejection fraction, formerly known as 'diastolic heart failure'. Patients may have shortness of breath, decreased exercise tolerance, fatigue, and peripheral edema, despite left ventricular ejection fraction (LVEF) > 50%. Abdominal obesity increases mortality among patients with HFpEF.\n\nEpicardial Adipose Tissue (EAT): Adipose tissue most adjacent to heart. As with other visceral fat accumulation, EAT correlates with metabolic syndrome. An increase in body weight, and low leisure-time physical activity increases the risk of heart disease, especially HFpEF. Weight loss in patients with obesity may decrease the thickness of epicardial fat. EAT shares a mesodermal embryological origin with other visceral fat depots and shares common blood supply with the myocardium wherein it may transfer free fatty acids, as well as endocrinologic and immunologic signaling to multiple layers of the heart.\n\n\u2022 Paracrine signaling may occur when adipocytokines secreted from the epicardial adipocytes diffuse into the interstitial fluid of the heart adventitia, media, and intima.\n\u2022 Vasocrine signaling may occur when adipocytokines secreted from the epicardial adipocytes diffuse into the adventitial vasa vasorum, and are then transported to heart cells in the media and intima.",
+  "section": "Definitions",
+  "topics": [
+    "cardiac anatomy",
+    "heart failure",
+    "adipose tissue"
+  ],
+  "boundary_type": "definition_list",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular complications",
+            "anatomical considerations"
+          ],
+          "knowledge": [
+            "pericardial fat anatomy",
+            "HFpEF pathophysiology",
+            "epicardial adipose tissue impacts"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "cardiovascular assessment in obesity"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular comorbidity diagnosis"
+          ],
+          "knowledge": [
+            "HFpEF diagnosis",
+            "obesity-related cardiac complications"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "cardiac evaluation"
+          ],
+          "knowledge": [
+            "cardiac fat distribution",
+            "ejection fraction assessment"
+          ],
+          "skills": [
+            "cardiovascular study interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "cardiac imaging and assessment"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "cardiac complication management"
+          ],
+          "knowledge": [
+            "impact of weight loss on cardiac fat"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complication management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.7 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic cardiovascular anatomy and physiology",
+      "cardiac diagnostic interpretation",
+      "understanding of metabolic syndrome"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "cardiovascular complications",
+            "anatomical considerations"
+          ],
+          "knowledge": [
+            "pericardial fat anatomy",
+            "HFpEF pathophysiology",
+            "epicardial adipose tissue impacts"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "cardiac evaluation"
+          ],
+          "knowledge": [
+            "cardiac fat distribution",
+            "ejection fraction assessment"
+          ],
+          "skills": [
+            "cardiovascular study interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "cardiovascular comorbidity diagnosis"
+          ],
+          "knowledge": [
+            "HFpEF diagnosis",
+            "obesity-related cardiac complications"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "cardiac complication management"
+          ],
+          "knowledge": [
+            "impact of weight loss on cardiac fat"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

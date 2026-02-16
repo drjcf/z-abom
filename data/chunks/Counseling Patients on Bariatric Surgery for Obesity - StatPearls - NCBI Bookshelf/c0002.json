@@ -1,0 +1,249 @@
+{
+  "doc_id": "Counseling Patients on Bariatric Surgery for Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "POSTOPERATIVE CARE AND CONCERNS:\nHospital stays average 1 day for REYGB and 2 days for LSG. BMI over 50 and sleeve gastrectomy associate with longer admissions. Enhanced recovery protocols can reduce stay length. Early complications (<30 days) are higher with REYGB but don't increase mortality, readmission, or reoperation rates. Work return typically takes 1-2 weeks post-band and 2-3 weeks post-bypass/LSG.\n\nKey concerns include:\n1. Vitamin supplementation compliance: Declines after 5 months, significantly reduced by 2-3 years\n2. Common deficiencies: Vitamin B12 and iron (especially in menstruating women)\n3. Required supplements: Vitamins A, B12, C, D, calcium, magnesium, phosphate, iron, folate, zinc, copper, selenium, thiamine\n\nSurgical failure can occur from:\n- Complications requiring revision\n- Insufficient weight loss\n- Weight regain\nRevision surgery carries higher risk due to anatomical changes and adhesions. Weight regain factors include inadequate follow-up and detrimental lifestyle changes. Psychological factors like depression, binge eating, and uncontrolled snacking affect outcomes. Most US programs require preoperative psychological assessment, with postoperative CBT showing best results for eating behaviors.",
+  "section": "Issues of Concern",
+  "topics": [
+    "postoperative care",
+    "complications",
+    "psychological factors"
+  ],
+  "boundary_type": "clinical_protocol",
+  "context_needed": [
+    "surgical procedure types"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "postoperative care",
+            "complications monitoring"
+          ],
+          "knowledge": [
+            "length of stay expectations",
+            "surgical failure modes",
+            "revision surgery risks",
+            "return to work timing"
+          ],
+          "skills": [
+            "postoperative management",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery follow-up"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutritional deficiency management",
+            "complication management"
+          ],
+          "knowledge": [
+            "common nutritional deficiencies",
+            "supplement requirements",
+            "compliance patterns"
+          ],
+          "skills": [
+            "deficiency monitoring",
+            "supplement prescription"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "laboratory interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term bariatric care"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "follow-up planning",
+            "monitoring compliance"
+          ],
+          "knowledge": [
+            "follow-up importance",
+            "compliance patterns",
+            "weight regain factors"
+          ],
+          "skills": [
+            "longitudinal monitoring",
+            "compliance assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term follow-up care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychological assessment",
+            "behavioral intervention"
+          ],
+          "knowledge": [
+            "psychological factors in outcomes",
+            "CBT effectiveness",
+            "eating behavior management"
+          ],
+          "skills": [
+            "behavioral assessment",
+            "intervention selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "behavioral management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.4 -> B.10",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "surgical principles knowledge",
+      "nutrition fundamentals",
+      "behavioral health basics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "postoperative care",
+            "complications monitoring"
+          ],
+          "knowledge": [
+            "length of stay expectations",
+            "surgical failure modes",
+            "revision surgery risks",
+            "return to work timing"
+          ],
+          "skills": [
+            "postoperative management",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "laboratory interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutritional deficiency management",
+            "complication management"
+          ],
+          "knowledge": [
+            "common nutritional deficiencies",
+            "supplement requirements",
+            "compliance patterns"
+          ],
+          "skills": [
+            "deficiency monitoring",
+            "supplement prescription"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "case vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "psychological assessment",
+            "behavioral intervention"
+          ],
+          "knowledge": [
+            "psychological factors in outcomes",
+            "CBT effectiveness",
+            "eating behavior management"
+          ],
+          "skills": [
+            "behavioral assessment",
+            "intervention selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "follow-up planning",
+            "monitoring compliance"
+          ],
+          "knowledge": [
+            "follow-up importance",
+            "compliance patterns",
+            "weight regain factors"
+          ],
+          "skills": [
+            "longitudinal monitoring",
+            "compliance assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 225
+  }
+}

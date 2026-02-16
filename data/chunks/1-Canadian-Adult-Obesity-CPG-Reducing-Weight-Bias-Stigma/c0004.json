@@ -1,0 +1,187 @@
+{
+  "doc_id": "1-Canadian-Adult-Obesity-CPG-Reducing-Weight-Bias-Stigma",
+  "chunk_index": 4,
+  "content": "What do we mean by the terms weight bias, stigma and discrimination?\n\nThe terms weight bias, stigma and discrimination are often used interchangeably, but more accurately reflect a continuum, with weight bias describing the negative weight-related attitudes, beliefs, assumptions and judgments in society that are held about people living in large bodies. Weight bias can be expressed in explicit, implicit and internalized forms. Explicit weight bias is defined as having overtly negative attitudes toward people with obesity. Examples of explicit weight bias include assumptions that people living with obesity are lazy, unmotivated, lacking self-discipline or willpower and noncompliant with medical treatment. Implicit weight bias is having unconscious negative attitudes toward people in large bodies. That is, implicit weight-biased attitudes are not acknowledged by those holding them but can nevertheless shape the way that people view and treat individuals living with obesity.",
+  "section": "Definitions",
+  "topics": [
+    "weight bias",
+    "stigma",
+    "discrimination",
+    "definitions"
+  ],
+  "boundary_type": "conceptual_unit",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "understanding bias",
+            "ethical considerations"
+          ],
+          "knowledge": [
+            "weight bias definitions",
+            "explicit vs implicit bias",
+            "stigma concepts",
+            "discrimination in healthcare"
+          ],
+          "skills": [
+            "recognizing bias",
+            "professional self-awareness"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "advocacy awareness"
+          ],
+          "knowledge": [
+            "societal weight bias",
+            "barriers to care"
+          ],
+          "skills": [
+            "identifying discrimination",
+            "advocacy planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "healthcare policy and patient advocacy"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient communication"
+          ],
+          "knowledge": [
+            "impact of bias on patient care",
+            "patient-centered approaches"
+          ],
+          "skills": [
+            "bias-free communication",
+            "therapeutic alliance building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient consultation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "C.4 -> B.1",
+      "C.4 -> C.2",
+      "C.2 -> B.1"
+    ],
+    "prerequisites": [
+      "basic medical ethics",
+      "professional communication skills",
+      "cultural competency training"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understanding bias",
+            "ethical considerations"
+          ],
+          "knowledge": [
+            "weight bias definitions",
+            "explicit vs implicit bias",
+            "stigma concepts",
+            "discrimination in healthcare"
+          ],
+          "skills": [
+            "recognizing bias",
+            "professional self-awareness"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "advocacy awareness"
+          ],
+          "knowledge": [
+            "societal weight bias",
+            "barriers to care"
+          ],
+          "skills": [
+            "identifying discrimination",
+            "advocacy planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient communication"
+          ],
+          "knowledge": [
+            "impact of bias on patient care",
+            "patient-centered approaches"
+          ],
+          "skills": [
+            "bias-free communication",
+            "therapeutic alliance building"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

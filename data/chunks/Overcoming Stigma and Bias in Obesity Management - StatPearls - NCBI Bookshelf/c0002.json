@@ -1,0 +1,184 @@
+{
+  "doc_id": "Overcoming Stigma and Bias in Obesity Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Obesity is often associated with stigma due to prevailing societal attitudes linking body weight to personal character flaws and a lack of self-discipline. Obesity discrimination rivals that based on race and age, but lacks comparable legal safeguards. In the United States, no federal legislation prohibits discrimination based on weight. Clinicians often view obesity solely as the result of individual choices, rather than acknowledging the multifactorial etiology.\n\nPeople who are overweight or obese report experiencing discrimination from an early age in education, at work, and in healthcare. This stigmatization occurs at younger ages than in the past as the prevalence of childhood obesity increases. Children with obesity are more likely to be bullied than their healthy-weight peers. Commonly held societal beliefs that individuals with obesity are lazy, overindulgent, and lacking in self-control are inaccurate and negatively impact patients.\n\nResults from multiple international studies demonstrate the prevalence of weight bias among healthcare providers. A 2005 French study showed that 30% of clinicians expressed negative attitudes towards obese patients. In another study across 6 Western countries, more than two-thirds of patients reported experiencing weight stigma from their doctors. A 2022 Israeli study reported that more than half of patients with a BMI greater than 25 kg/m\u00b2 noted \"insensitive and judgmental comments\" from their clinicians.",
+  "section": "Societal Impact and Research Evidence",
+  "topics": [
+    "discrimination",
+    "childhood impact",
+    "research studies",
+    "healthcare provider bias"
+  ],
+  "boundary_type": "thematic_transition",
+  "context_needed": [
+    "previous definition of bias"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "ethical considerations",
+            "professional conduct"
+          ],
+          "knowledge": [
+            "weight bias in healthcare",
+            "discrimination issues",
+            "professional responsibility"
+          ],
+          "skills": [
+            "recognizing bias",
+            "ethical decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "advocacy awareness"
+          ],
+          "knowledge": [
+            "lack of legal protections",
+            "societal stigma",
+            "healthcare discrimination"
+          ],
+          "skills": [
+            "advocacy recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "policy and practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient-centered approach"
+          ],
+          "knowledge": [
+            "impact of stigma on care",
+            "provider bias awareness"
+          ],
+          "skills": [
+            "bias-free communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient encounters"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "C.4 -> B.1",
+      "C.2 -> C.4",
+      "B.1 -> C.4"
+    ],
+    "prerequisites": [
+      "understanding of medical ethics",
+      "cultural competency",
+      "professional communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "ethical considerations",
+            "professional conduct"
+          ],
+          "knowledge": [
+            "weight bias in healthcare",
+            "discrimination issues",
+            "professional responsibility"
+          ],
+          "skills": [
+            "recognizing bias",
+            "ethical decision making"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "advocacy awareness"
+          ],
+          "knowledge": [
+            "lack of legal protections",
+            "societal stigma",
+            "healthcare discrimination"
+          ],
+          "skills": [
+            "advocacy recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient-centered approach"
+          ],
+          "knowledge": [
+            "impact of stigma on care",
+            "provider bias awareness"
+          ],
+          "skills": [
+            "bias-free communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 290
+  }
+}

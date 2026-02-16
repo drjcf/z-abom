@@ -1,0 +1,198 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 0,
+  "content": "Physical Activity History\nSuccess and failure of Previous physical activity/ exercise efforts:\nCurrent physical activity (FITTE)\nDiseases of the heart, lung, neuromusculoskeletal, and other body systems\nMetabolic diseases having potential risks with increased physical activity:\nCurrent fitness level, endurance capacity, mobility limitations, and equipment needs\nPhysical, social, financial, and perceived barriers to increased physical activity\nAccess to locations amenable to increased physical activity/exercise\n\nWhen? (they used to exercise and when stopped)\nWhat? (activities they enjoyed)\nWhy? (Identify barriers to re-engagement)\nFrequency\nIntensity\nTime or Duration\nType\nEnjoyment (physical activity/exercise preferences)\n\nExamples of Common Medical Conditions Best Evaluated Before Prescribing an Exercise Program:\n\u2022 Atherosclerotic coronary heart disease (worsening ischemia)\n\u2022 Diabetes mellitus (hypoglycemia)\n\u2022 High blood pressure (acute increase during exercise but decrease post-exercise and chronically)",
+  "section": "History and Physical Exam",
+  "topics": [
+    "physical activity assessment",
+    "exercise history",
+    "medical contraindications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.8",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "physical activity assessment",
+            "fitness evaluation",
+            "mobility limitations"
+          ],
+          "knowledge": [
+            "FITTE framework",
+            "exercise history components",
+            "fitness capacity assessment"
+          ],
+          "skills": [
+            "activity history taking",
+            "barrier assessment",
+            "fitness evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "outpatient assessment"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "exercise history",
+            "barrier identification",
+            "safety screening"
+          ],
+          "knowledge": [
+            "exercise contraindications",
+            "medical conditions affecting exercise",
+            "activity parameters"
+          ],
+          "skills": [
+            "exercise counseling",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "exercise prescription setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "medical condition assessment"
+          ],
+          "knowledge": [
+            "cardiovascular conditions",
+            "metabolic diseases",
+            "exercise contraindications"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pre-exercise screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.8 -> B.3",
+      "A.12 -> B.3",
+      "A.8 -> A.12"
+    ],
+    "prerequisites": [
+      "basic medical history taking",
+      "physical examination skills",
+      "understanding of exercise physiology",
+      "knowledge of chronic disease management"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.8",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "physical activity assessment",
+            "fitness evaluation",
+            "mobility limitations"
+          ],
+          "knowledge": [
+            "FITTE framework",
+            "exercise history components",
+            "fitness capacity assessment"
+          ],
+          "skills": [
+            "activity history taking",
+            "barrier assessment",
+            "fitness evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "vignette",
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "exercise history",
+            "barrier identification",
+            "safety screening"
+          ],
+          "knowledge": [
+            "exercise contraindications",
+            "medical conditions affecting exercise",
+            "activity parameters"
+          ],
+          "skills": [
+            "exercise counseling",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "medical condition assessment"
+          ],
+          "knowledge": [
+            "cardiovascular conditions",
+            "metabolic diseases",
+            "exercise contraindications"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

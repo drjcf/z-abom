@@ -1,0 +1,191 @@
+{
+  "doc_id": "peds_2022060641",
+  "chunk_index": 4,
+  "content": "Inequities that promote obesity in childhood can have a longitudinal effect, which leads to disparities in adult health and contributes to adult obesity and other chronic diseases. Attainment of health equity for children with obesity requires addressing inequities in available resources and systemic barriers to quality health care services. To that end, \"practice standards must evolve to support an equity-based practice paradigm,\" and payment strategies must promote this approach to care.\n\nIndividuals with overweight and obesity experience weight stigma and weight-based victimization, teasing, and bullying. This experience contributes to binge eating, social isolation, avoidance of health care services, and decreased physical activity, further complicating the health trajectory. It is important for pediatricians and other PHCPs to communicate support and alliance with children, adolescents, and parents/caregivers as they evaluate patients, diagnose obesity and overweight, and guide obesity treatment. Discussions about weight and obesity\u2014even when conducted using nonstigmatizing language and preferred terms\u2014can elicit strong emotional responses.",
+  "section": "Clinical Approach",
+  "topics": [
+    "health equity",
+    "stigma management",
+    "provider communication"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous discussion of inequities"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "communication",
+            "patient engagement"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "patient sensitivity",
+            "emotional responses"
+          ],
+          "skills": [
+            "supportive communication",
+            "alliance building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "pediatric and adult care settings"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "ethical practice",
+            "patient dignity"
+          ],
+          "knowledge": [
+            "health equity",
+            "systemic barriers",
+            "weight stigma"
+          ],
+          "skills": [
+            "non-stigmatizing communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "advocacy",
+            "system change"
+          ],
+          "knowledge": [
+            "health disparities",
+            "payment strategies",
+            "practice standards"
+          ],
+          "skills": [
+            "advocacy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "healthcare system level"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.1 -> C.4",
+      "C.2 -> C.4",
+      "B.1 -> B.4"
+    ],
+    "prerequisites": [
+      "understanding of health equity principles",
+      "communication skills",
+      "cultural competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "communication",
+            "patient engagement"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "patient sensitivity",
+            "emotional responses"
+          ],
+          "skills": [
+            "supportive communication",
+            "alliance building"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "ethical practice",
+            "patient dignity"
+          ],
+          "knowledge": [
+            "health equity",
+            "systemic barriers",
+            "weight stigma"
+          ],
+          "skills": [
+            "non-stigmatizing communication"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "advocacy",
+            "system change"
+          ],
+          "knowledge": [
+            "health disparities",
+            "payment strategies",
+            "practice standards"
+          ],
+          "skills": [
+            "advocacy"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

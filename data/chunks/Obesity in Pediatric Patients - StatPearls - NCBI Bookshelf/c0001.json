@@ -1,0 +1,190 @@
+{
+  "doc_id": "Obesity in Pediatric Patients - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is a complex and widespread health issue that often persists into adolescence. The prevalence of obesity in children aged 6 to 11 years increased from 4.2% between 1963 and 1965 to 15.3% between 1999 and 2000. According to the National Health and Nutrition Examination Survey, approximately 20% of children in the U.S. have obesity, while another 16% have a body mass index (BMI) in the overweight category.\n\nObesity is defined as having a BMI greater than or equal to the 95th percentile for age and sex in children 2 years and older. To minimize stigma and reflect current clinical practice, obesity is now categorized as class 1, 2, or 3 instead of being labeled \"severe\" or \"morbid.\" Classes are defined based on percentiles of BMI for age and sex from standardized growth charts, such as those from the Centers for Disease Control and Prevention (CDC) or the World Health Organization (WHO).\n\nClass 1 obesity: BMI greater than or equal to the 95th percentile but less than 120% of the 95th percentile\nClass 2 obesity: BMI greater than or equal to 120% but less than 140% of the 95th percentile\nClass 3 obesity: BMI greater than or equal to 140% of the 95th percentile.\n\nFor children younger than 2 years, the CDC recommends using the WHO weight-for-length charts, which are age-and sex-specific, rather than the BMI. In 2025, a global commission on obesity proposed a comprehensive redefinition of obesity incorporating BMI along with additional anthropometric measurements and evidence of organ system dysfunction or functional limitations.",
+  "section": "Definition and Classification",
+  "topics": [
+    "obesity definition",
+    "BMI classification",
+    "measurement standards"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "percentile assessment",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI percentile cutoffs",
+            "obesity classification system",
+            "WHO vs CDC growth charts",
+            "weight-for-length in young children"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation",
+            "classification determination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based calculation",
+            "classification scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "pediatric and adolescent care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "class 1-3 obesity definitions",
+            "severity assessment criteria"
+          ],
+          "skills": [
+            "severity classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity assessment"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "age-specific assessment"
+          ],
+          "knowledge": [
+            "pediatric obesity prevalence",
+            "age-specific considerations"
+          ],
+          "skills": [
+            "age-appropriate assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology questions"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "pediatric care across age groups"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "children under 2 years"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> A.13",
+      "A.4 -> A.13"
+    ],
+    "prerequisites": [
+      "understanding of growth charts",
+      "basic anthropometric measurement knowledge",
+      "pediatric growth and development principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "case-based calculation",
+          "classification scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "percentile assessment",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI percentile cutoffs",
+            "obesity classification system",
+            "WHO vs CDC growth charts",
+            "weight-for-length in young children"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation",
+            "classification determination"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "class 1-3 obesity definitions",
+            "severity assessment criteria"
+          ],
+          "skills": [
+            "severity classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "epidemiology questions"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "age-specific assessment"
+          ],
+          "knowledge": [
+            "pediatric obesity prevalence",
+            "age-specific considerations"
+          ],
+          "skills": [
+            "age-appropriate assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

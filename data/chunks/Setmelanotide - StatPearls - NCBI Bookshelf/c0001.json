@@ -1,0 +1,186 @@
+{
+  "doc_id": "Setmelanotide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "The deficiencies or mutations in the POMC, PCSK1, or LEPR have been shown to cause hyperphagia resulting in severe childhood-onset obesity leading to multiple endocrinopathies. Setmelanotide is a disulfide cyclic octapeptide that can cross the blood-brain barrier and act on the hypothalamus. It binds to and activates multiple melanocortin receptors, including MC4R, MC3R, and MC1R selectively over MC2R and MC5R. These melanocortin receptor systems consist of five 7-transmembrane G-protein coupled receptors, involved in feeding behavior, energy balance, sexual function, cardiovascular function, kidney function, and immune response. The effectiveness of setmelanotide was assessed in phase 3 clinical trials in which 80% of the patients with POMC deficiency and 46% of the patients with LEPR deficiency lost at least 10% of their body weight.",
+  "section": "Mechanism of Action",
+  "topics": [
+    "drug mechanism",
+    "clinical efficacy"
+  ],
+  "boundary_type": "concept_completion",
+  "context_needed": [
+    "basic understanding of receptor systems"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic causes",
+            "endocrine disorders"
+          ],
+          "knowledge": [
+            "POMC mutations",
+            "PCSK1 mutations",
+            "LEPR mutations",
+            "melanocortin pathway"
+          ],
+          "skills": [
+            "identifying genetic causes of obesity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "genetic obesity evaluation"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "mechanism of action"
+          ],
+          "knowledge": [
+            "setmelanotide",
+            "melanocortin receptors",
+            "clinical trial outcomes"
+          ],
+          "skills": [
+            "selecting appropriate pharmacotherapy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "targeted genetic obesity treatment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "endocrine complications"
+          ],
+          "knowledge": [
+            "multiple endocrinopathies",
+            "hypothalamic function"
+          ],
+          "skills": [
+            "identifying obesity complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity-related endocrine disorders"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "childhood-onset obesity"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.5",
+      "A.11 -> A.12",
+      "B.5 -> A.12"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "endocrinology fundamentals",
+      "pharmacology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic causes",
+            "endocrine disorders"
+          ],
+          "knowledge": [
+            "POMC mutations",
+            "PCSK1 mutations",
+            "LEPR mutations",
+            "melanocortin pathway"
+          ],
+          "skills": [
+            "identifying genetic causes of obesity"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "mechanism of action"
+          ],
+          "knowledge": [
+            "setmelanotide",
+            "melanocortin receptors",
+            "clinical trial outcomes"
+          ],
+          "skills": [
+            "selecting appropriate pharmacotherapy"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "endocrine complications"
+          ],
+          "knowledge": [
+            "multiple endocrinopathies",
+            "hypothalamic function"
+          ],
+          "skills": [
+            "identifying obesity complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

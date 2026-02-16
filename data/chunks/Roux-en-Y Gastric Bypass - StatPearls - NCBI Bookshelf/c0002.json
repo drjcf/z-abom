@@ -1,0 +1,40 @@
+{
+  "doc_id": "Roux-en-Y Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The estimated medical cost of adult obesity in the United States (US) ranges from 147 billion to nearly 210 billion dollars annually, with the cost for an individual with obesity being 1429 dollars higher than those of healthy weight. The United Kingdom National Health Service estimates the cost of managing obesity-related disease at 5 billion pounds (6.5 billion US dollars) per year, set to increase to 10 billion pounds (13 billion dollars) by 2050.\n\nVarious treatment modalities have been developed to address the challenges posed by overweight and obesity. These include bariatric surgery, weight loss-inducing medications, and lifestyle modifications. Lifestyle changes are not yet as successful as bariatric surgery for treating class III obesity. Although success is achieved with lifestyle changes in the short term, patients' long-term noncompliance with diet or inability to maintain physical exercise prevents weight loss in patients. Medical treatments have been tried, and their studies are still ongoing. Semaglutide has provided promising results for medically treated obesity and may open new horizons depending on long-term results.\n\nBariatric surgery can result in significant and long-lasting weight loss, anywhere between 50% to 75% of extra body weight, with some study results showing weight maintenance up to 16 years after surgery. Bariatric surgery also is currently the most effective treatment for class III, super, and super-super obesity and its related comorbidities. The continuous rise of bariatric surgery procedures has also been significantly influenced by increased awareness among patients and physicians, media attention highlighting celebrity patients' experiences, extended coverage by health insurance companies and third-party payers, and increased surgery safety with shorter hospital stays through the advent of laparoscopic procedures.",
+  "section": "Treatment Overview",
+  "topics": [
+    "economic impact",
+    "treatment options",
+    "bariatric surgery effectiveness"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [],
+    "cross_task_relationships": [],
+    "prerequisites": [],
+    "test_item_seeds": []
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  },
+  "tags": [
+    "B.7",
+    "B.5",
+    "A.6"
+  ],
+  "confidence_scores": {
+    "B.7": 0.9,
+    "B.5": 0.8,
+    "A.6": 0.7
+  }
+}

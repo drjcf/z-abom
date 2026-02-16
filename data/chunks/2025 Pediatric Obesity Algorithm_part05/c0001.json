@@ -1,0 +1,206 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part05",
+  "chunk_index": 1,
+  "content": "Dietary and Behavioral Management (15-18 years):\n\u2022 Parenting style should not be overly controlling\n\u2022 Peer groups become increasing important\n\u2022 All meals at table with family and encourage socialization\n\u2022 Recommend meal and exercising tracking\n\u2022 3 meals; nutritious snacks\n\u2022 3 servings of protein/day\n\u2022 3 servings of dairy/day\n\u2022 4-5 servings of non-starchy vegetables\n\u2022 Dessert only on special occasion\n\u2022 No sugar sweetened beverages\n\u2022 No fast food\n\u2022 Age-appropriate portion sizes\n\u2022 Allow adolescent to leave food on plate",
+  "section": "Management Guidelines",
+  "topics": [
+    "diet",
+    "behavior modification",
+    "family involvement"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "meal planning",
+            "portion control",
+            "nutritional recommendations"
+          ],
+          "knowledge": [
+            "dietary guidelines",
+            "protein requirements",
+            "dairy requirements",
+            "vegetable servings",
+            "beverage recommendations"
+          ],
+          "skills": [
+            "dietary counseling",
+            "meal planning guidance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "adolescent nutrition counseling"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "behavioral modification",
+            "family-based intervention",
+            "tracking behaviors"
+          ],
+          "knowledge": [
+            "parenting styles",
+            "social influences",
+            "meal tracking",
+            "exercise tracking",
+            "family meal importance"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "family dynamic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "adolescent behavioral management"
+      },
+      {
+        "task_id": "B.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific management",
+            "developmental considerations"
+          ],
+          "knowledge": [
+            "adolescent development",
+            "peer influence",
+            "age-appropriate interventions"
+          ],
+          "skills": [
+            "age-appropriate counseling",
+            "developmental assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "adolescent obesity management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adolescent (15-18 years)"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.4 (dietary and behavioral integration)",
+      "B.4 -> B.11 (age-specific behavioral management)",
+      "B.2 -> B.11 (age-specific dietary recommendations)"
+    ],
+    "prerequisites": [
+      "understanding of adolescent development",
+      "basic nutrition knowledge",
+      "behavioral modification principles",
+      "family systems understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "meal planning",
+            "portion control",
+            "nutritional recommendations"
+          ],
+          "knowledge": [
+            "dietary guidelines",
+            "protein requirements",
+            "dairy requirements",
+            "vegetable servings",
+            "beverage recommendations"
+          ],
+          "skills": [
+            "dietary counseling",
+            "meal planning guidance"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "behavioral modification",
+            "family-based intervention",
+            "tracking behaviors"
+          ],
+          "knowledge": [
+            "parenting styles",
+            "social influences",
+            "meal tracking",
+            "exercise tracking",
+            "family meal importance"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "family dynamic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "case-based",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-specific management",
+            "developmental considerations"
+          ],
+          "knowledge": [
+            "adolescent development",
+            "peer influence",
+            "age-appropriate interventions"
+          ],
+          "skills": [
+            "age-appropriate counseling",
+            "developmental assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

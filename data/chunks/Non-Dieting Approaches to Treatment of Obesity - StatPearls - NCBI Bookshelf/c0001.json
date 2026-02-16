@@ -1,0 +1,191 @@
+{
+  "doc_id": "Non-Dieting Approaches to Treatment of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nA body mass index of \u226530 (>27 in those of Asian descent) kilograms per square meter constitutes the definition of obesity. Obesity involves a complex interplay of genetic, sociocultural, environmental, and behavioral factors. In 1997, the World Health Organization (WHO) declared obesity a major global health issue along with undernutrition and climate change-the triad being termed \"the Global Syndemic.\" Today in the United States of America (USA), one-third of the adult population is obese, with the Center for Disease Control projecting that by 2050 60% of men and 40% of women in the USA will be obese.\n\nObesity once again came into focus during the SARS-CoV-2 pandemic, when patients with obesity were found to have an increased need for mechanical ventilation and higher mortality. South-East Asians have a higher percentage of body fat, truncal/central obesity, and insulin resistance than their White race counterparts prompting the WHO to endorse a lower cut-off point for action against obesity at \u226527kg/m^2 in the Asian population. The latest terminology introduced for obesity is ABCD-adiposity based chronic disease, which shifts the focus to the chronic nature of obesity and its comorbidities.",
+  "section": "Introduction",
+  "topics": [
+    "obesity definition",
+    "epidemiology",
+    "racial differences"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "BMI cutoff definitions",
+            "ethnic-specific BMI criteria",
+            "Asian population considerations"
+          ],
+          "skills": [
+            "BMI calculation",
+            "anthropometric interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental factors",
+            "sociocultural factors",
+            "behavioral factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "diagnostic evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "COVID-19 complications",
+            "mechanical ventilation risk",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "acute care, critical care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "Asian populations"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.11 -> A.10",
+      "A.4 -> A.12"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of BMI calculation",
+      "knowledge of obesity definitions"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "BMI cutoff definitions",
+            "ethnic-specific BMI criteria",
+            "Asian population considerations"
+          ],
+          "skills": [
+            "BMI calculation",
+            "anthropometric interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "genetic factors",
+            "environmental factors",
+            "sociocultural factors",
+            "behavioral factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "COVID-19 complications",
+            "mechanical ventilation risk",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "doc_id": "Dietary Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Low Carbohydrate Diet\nThe modern diet is very calorie-dense and high in refined carbohydrates. Historical data shows that during paleolithic times, our ancestors' primary energy source relied mainly on carbohydrates that were high in fiber, low glycemic, and plant-based. A typical American diet has a 45% to 65% carbohydrate energy intake. A low carbohydrate diet can be defined as less than 45% dietary energy source from carbohydrates. Low carbohydrate diets have shown better weight loss outcomes compared to low-fat diets in multiple studies. These diets are also associated with improved glycemic control, reduced inflammation markers, and favorable changes in cardiovascular risk factors. The benefits may be attributed to reduced insulin secretion, increased fat oxidation, and improved insulin sensitivity.",
+  "section": "Clinical Significance",
+  "topics": [
+    "low-carbohydrate diets",
+    "dietary history",
+    "metabolic effects"
+  ],
+  "boundary_type": "subsection",
+  "context_needed": [
+    "previous discussion of dietary approaches"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary assessment",
+            "macronutrient planning"
+          ],
+          "knowledge": [
+            "carbohydrate composition of diets",
+            "historical dietary patterns",
+            "low-carb diet definition",
+            "metabolic effects of low-carb diets",
+            "comparison with other diet types"
+          ],
+          "skills": [
+            "dietary counseling",
+            "macronutrient calculation",
+            "diet effectiveness assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient nutrition counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "metabolic effects of diet",
+            "insulin sensitivity",
+            "cardiovascular risk factors",
+            "inflammation markers"
+          ],
+          "skills": [
+            "interpretation of metabolic effects"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "metabolic assessment"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "glycemic control assessment",
+            "cardiovascular markers",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory monitoring"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.12",
+      "B.2 -> A.6",
+      "B.2 -> B.4"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "understanding of metabolism",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "dietary assessment",
+            "macronutrient planning"
+          ],
+          "knowledge": [
+            "carbohydrate composition of diets",
+            "historical dietary patterns",
+            "low-carb diet definition",
+            "metabolic effects of low-carb diets",
+            "comparison with other diet types"
+          ],
+          "skills": [
+            "dietary counseling",
+            "macronutrient calculation",
+            "diet effectiveness assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "metabolic effects of diet",
+            "insulin sensitivity",
+            "cardiovascular risk factors",
+            "inflammation markers"
+          ],
+          "skills": [
+            "interpretation of metabolic effects"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

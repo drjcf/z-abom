@@ -1,0 +1,192 @@
+{
+  "doc_id": "Obesity Surgery Indications and Contraindications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Indications and Contraindications\nThe indications to undergo bariatric surgery, are based on body mass index (BMI) as well as the presence of comorbidity. Patients with a BMI of 40 kg/m2 or greater without coexisting medical problems, and for whom bariatric surgery would not carry an excessive risk, should be candidates for one of the surgeries mentioned above. Patients with a BMI greater than or equal to 35 kg/m2 and 1 or more severe obesity-related comorbidities, including type 2 diabetes, hypertension, hyperlipidemia, obstructive sleep apnea (OSA), non-alcoholic fatty liver disease (NAFLD), GERD, asthma, venous stasis disease, severe urinary incontinence, debilitating arthritis, or considerably impaired quality of life, would also qualify as surgical candidates. Patients with BMI OF 30 to 34.9 kg/m2 with diabetes or metabolic syndrome also may undergo weight loss surgery.\n\nWhile there are no absolute contraindications to bariatric surgery, relative contraindications do exist. These include severe heart failure, unstable coronary artery disease, end-stage lung disease, active cancer treatment, portal hypertension, drug/alcohol dependency, and impaired intellectual capacity. In the case of LRYGB, Crohn's disease is a relative contraindication. Furthermore, since these procedures are performed under general anesthesia, any contraindication to receiving general anesthesia would also be a contraindication for these surgeries.",
+  "section": "Indications and Contraindications",
+  "topics": [
+    "BMI requirements",
+    "comorbidities",
+    "contraindications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "patient selection criteria",
+            "contraindications assessment",
+            "BMI thresholds",
+            "comorbidity evaluation"
+          ],
+          "knowledge": [
+            "BMI cutoffs for surgery",
+            "obesity-related comorbidities",
+            "contraindications",
+            "surgical candidacy criteria"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment",
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignettes",
+            "decision-making scenarios"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "surgical referral setting"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.75,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity identification",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity types"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "medical assessment setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity diagnosis"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "contraindications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medical evaluation setting"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "A.12 -> B.7",
+      "B.7 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity-related comorbidities",
+      "basic surgical risk assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignettes",
+          "decision-making scenarios"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "patient selection criteria",
+            "contraindications assessment",
+            "BMI thresholds",
+            "comorbidity evaluation"
+          ],
+          "knowledge": [
+            "BMI cutoffs for surgery",
+            "obesity-related comorbidities",
+            "contraindications",
+            "surgical candidacy criteria"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment",
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "comorbidity identification",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity types"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "comorbidity diagnosis"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "contraindications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

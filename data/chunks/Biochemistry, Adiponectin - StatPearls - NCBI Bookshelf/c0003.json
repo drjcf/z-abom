@@ -1,0 +1,187 @@
+{
+  "doc_id": "Biochemistry, Adiponectin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Function and Mechanism\nAdiponectin serves critical metabolic and cellular functions affecting disease pathobiology. It mediates insulin sensitivity through AMP kinase and PPAR-alpha in skeletal muscle. In the liver, it regulates glucose transport, gluconeogenesis, and fatty acid oxidation through AMPK and PPAR-alpha pathways. It increases insulin sensitivity by upregulating phosphorylation of insulin receptor and substrate receptor 1.\n\nIn inflammation modulation, adiponectin decreases inflammation in various cell types through cAMP-protein kinase A and AMPK activation. It prevents reactive oxidative species production and suppresses inflammatory pathways involving NF-kB signaling and TNF-\u03b1. Additionally, adiponectin has shown tumor-suppressing effects through AMPK stimulation and activation of p21 and p23 in various cancer cell lines, though some studies also indicate anti-apoptotic and proliferative roles.\n\nSignaling occurs primarily through AdipoR1 and AdipoR2 receptors, with specific tissue distribution patterns. The binding activates various pathways including APPL recruitment, Rab5 activation for GLUT4 translocation, and AMPK activation for metabolic regulation.",
+  "section": "Function and Mechanism",
+  "topics": [
+    "metabolic regulation",
+    "inflammation",
+    "signaling pathways"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "receptor types",
+    "basic structure"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding pathophysiology",
+            "metabolic mechanisms"
+          ],
+          "knowledge": [
+            "adiponectin signaling pathways",
+            "metabolic regulation",
+            "insulin sensitivity mechanisms"
+          ],
+          "skills": [
+            "interpreting metabolic pathways",
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "metabolic evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology assessment"
+          ],
+          "knowledge": [
+            "inflammation pathways",
+            "metabolic complications",
+            "cancer relationships"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "adiponectin function",
+            "metabolic markers",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "cellular biology understanding",
+      "metabolic pathway knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "understanding pathophysiology",
+            "metabolic mechanisms"
+          ],
+          "knowledge": [
+            "adiponectin signaling pathways",
+            "metabolic regulation",
+            "insulin sensitivity mechanisms"
+          ],
+          "skills": [
+            "interpreting metabolic pathways",
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "pathophysiology assessment"
+          ],
+          "knowledge": [
+            "inflammation pathways",
+            "metabolic complications",
+            "cancer relationships"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "adiponectin function",
+            "metabolic markers",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "doc_id": "Ketogenic Diet - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nKetogenic Diet\n\nDespite continuous advances in the medical world, obesity remains a significant worldwide health hazard, contributing to adult mortality rates as high as 2.8 million per year. Obesity is closely linked to numerous chronic diseases, including diabetes, hypertension, and heart disease, often resulting from an unhealthy lifestyle and poor dietary habits. The implementation of appropriately tailored diet regimens for weight reduction can help mitigate the obesity epidemic to some extent. One diet regimen that has shown efficacy in rapid weight loss is the very low-carbohydrate and high-fat ketogenic diet.\n\nObjectives:\n- Differentiate between the ketogenic diet and other dietary approaches\n- Screen patients for potential contraindications\n- Assess and monitor patients' progress\n- Collaborate with healthcare professionals\n\nThe ketogenic or keto diet is a dietary approach characterized by high-fat and low-carbohydrate intake, aiming to facilitate weight loss, enhance mental clarity, and boost energy levels. By significantly reducing carbohydrate consumption and increasing fat and protein intake, this diet induces a metabolic state called ketosis, where the body utilizes fat as its primary fuel source instead of carbohydrates.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "obesity",
+    "ketogenic diet introduction",
+    "objectives"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary approach selection",
+            "macronutrient modification"
+          ],
+          "knowledge": [
+            "ketogenic diet principles",
+            "carbohydrate restriction",
+            "fat intake requirements",
+            "metabolic effects"
+          ],
+          "skills": [
+            "diet planning",
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "weight management clinic, primary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring progress",
+            "assessing adherence"
+          ],
+          "knowledge": [
+            "ketosis monitoring",
+            "diet effectiveness assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "progress evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "ongoing patient management"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "obesity complications assessment"
+          ],
+          "knowledge": [
+            "obesity-related health risks",
+            "mortality statistics"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "initial patient evaluation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.5,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "healthcare team coordination"
+          ],
+          "skills": [
+            "collaborative care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.10",
+      "A.10 -> B.2",
+      "B.2 -> C.1"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "metabolic physiology understanding",
+      "patient assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "dietary approach selection",
+            "macronutrient modification"
+          ],
+          "knowledge": [
+            "ketogenic diet principles",
+            "carbohydrate restriction",
+            "fat intake requirements",
+            "metabolic effects"
+          ],
+          "skills": [
+            "diet planning",
+            "nutritional counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring progress",
+            "assessing adherence"
+          ],
+          "knowledge": [
+            "ketosis monitoring",
+            "diet effectiveness assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "progress evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "obesity complications assessment"
+          ],
+          "knowledge": [
+            "obesity-related health risks",
+            "mortality statistics"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

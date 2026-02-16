@@ -1,0 +1,162 @@
+{
+  "doc_id": "Ketogenic Diet - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Energy Production and Ketone Body Utilization:\nKetone bodies synthesized within the body can be effectively utilized as an energy source by vital organs such as the heart, muscle tissue, and kidneys. Ketone bodies can also cross the blood-brain barrier to provide an alternative energy source for the brain. RBCs and the liver do not utilize ketones due to a lack of mitochondria and enzyme diaphorase.\n\nKetone body production depends on several factors, such as resting basal metabolic rate (BMR), body mass index (BMI), and body fat percentage. Ketone bodies produce more ATP than glucose - 100 grams of acetoacetate generates 9,400 grams of ATP, 100 grams of beta-hydroxybutyrate yields 10,500 grams of ATP, while 100 grams of glucose produces only 8,700 grams of ATP. Ketone bodies enable the body to maintain efficient fuel production even when experiencing a caloric deficit and can reduce free radical damage and enhance the body's antioxidant capacity.",
+  "section": "Energy Production",
+  "topics": [
+    "ketone body metabolism",
+    "energy efficiency",
+    "organ utilization"
+  ],
+  "boundary_type": "clinical_concept",
+  "context_needed": [
+    "ketogenesis basics"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "understanding metabolic pathways",
+            "energy utilization"
+          ],
+          "knowledge": [
+            "ketone body metabolism",
+            "energy production efficiency",
+            "tissue-specific fuel utilization"
+          ],
+          "skills": [
+            "interpreting metabolic states"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "metabolic assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding nutritional ketosis"
+          ],
+          "knowledge": [
+            "ketone body production",
+            "ATP generation comparison",
+            "metabolic efficiency"
+          ],
+          "skills": [
+            "counseling on ketogenic diets"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "dietary counseling"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "BMI influence on ketone production",
+            "body fat percentage relationships"
+          ],
+          "skills": [
+            "interpreting body composition metrics"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "assessment"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.2",
+      "A.5 -> A.11",
+      "B.2 -> B.4"
+    ],
+    "prerequisites": [
+      "basic metabolism knowledge",
+      "understanding of cellular energetics",
+      "biochemistry fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "understanding metabolic pathways",
+            "energy utilization"
+          ],
+          "knowledge": [
+            "ketone body metabolism",
+            "energy production efficiency",
+            "tissue-specific fuel utilization"
+          ],
+          "skills": [
+            "interpreting metabolic states"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "understanding nutritional ketosis"
+          ],
+          "knowledge": [
+            "ketone body production",
+            "ATP generation comparison",
+            "metabolic efficiency"
+          ],
+          "skills": [
+            "counseling on ketogenic diets"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

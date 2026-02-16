@@ -1,0 +1,223 @@
+{
+  "doc_id": "Metabolic Consequences of Weight Reduction - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Objectives:\n- Describe weight loss and weight loss maintenance as complex metabolic processes impacting major metabolic pathways.\n- Explain calorie restriction and dietary modifications for weight loss and its metabolic consequences.\n- Summarize maintaining energy balance to resist regain of lost weight.\n- Summarize the metabolic adaptation of weight loss management as advised by the interprofessional team through physical activity, exercise training, pharmacological or surgical interventions.\n\nIntroduction\nMetabolism is a dedicated network of enzyme and metabolite-derived mechanisms that is a hallmark of life activities. A healthy metabolism is a basic necessity for a healthy life that depends on lifestyle, energy intake, and expenditure. A balanced lifestyle comprising healthy eating habits, exercise, sleep cycle, and behavioral features is the utmost regulator of healthy body weight and robust metabolism.\n\nThe present-day world is challenged by an increasing prevalence of overweight and obesity, amounting to epidemic proportions. This creates a public health concern and points to our lack of success in achieving healthy population indices in terms of healthy body weight maintenance.",
+  "section": "Objectives and Introduction",
+  "topics": [
+    "learning objectives",
+    "metabolism basics",
+    "obesity epidemic"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary modification principles",
+            "caloric restriction"
+          ],
+          "knowledge": [
+            "metabolic pathways",
+            "energy balance",
+            "caloric requirements"
+          ],
+          "skills": [
+            "dietary counseling fundamentals"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "weight management clinic"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical activity recommendations"
+          ],
+          "knowledge": [
+            "exercise physiology",
+            "metabolic adaptation",
+            "energy expenditure"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifestyle intervention programs"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic evaluation"
+          ],
+          "knowledge": [
+            "metabolic pathways",
+            "weight regulation mechanisms"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty clinic"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "weight maintenance monitoring"
+          ],
+          "knowledge": [
+            "weight regain prevention",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "progress monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term follow-up care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.3",
+      "B.2 -> B.10",
+      "A.11 -> B.2"
+    ],
+    "prerequisites": [
+      "basic metabolism knowledge",
+      "nutrition science fundamentals",
+      "exercise physiology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "dietary modification principles",
+            "caloric restriction"
+          ],
+          "knowledge": [
+            "metabolic pathways",
+            "energy balance",
+            "caloric requirements"
+          ],
+          "skills": [
+            "dietary counseling fundamentals"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical activity recommendations"
+          ],
+          "knowledge": [
+            "exercise physiology",
+            "metabolic adaptation",
+            "energy expenditure"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "metabolic evaluation"
+          ],
+          "knowledge": [
+            "metabolic pathways",
+            "weight regulation mechanisms"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "weight maintenance monitoring"
+          ],
+          "knowledge": [
+            "weight regain prevention",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "progress monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

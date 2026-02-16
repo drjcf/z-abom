@@ -1,0 +1,139 @@
+{
+  "doc_id": "Genetics and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The concept of epigenetics was introduced to help understand the heritability of obesity better. Waddington first introduced the definition of epigenetics in the 1940s and subsequently elaborated by Holiday in 1990. The modern definition comes from Riggs et al. in 1996: \"the study of mitotically heritable changes in gene expression that occur without changes in the DNA sequence.\" Epigenetic marks on the genome alter the way each gene is read to produce a distinct phenotype. This provides a better explanation of how the environment plays a significant role in affecting how genes are expressed.\n\nEpigenome-wide Association Studies (EWAS) began in 2013 to map the epigenome and understand the varied expressions of genes in different tissues. The Genetic Investigation of Anthropomorphic Traits Consortium is the organization involved in furthering research in GWAS. GWAS and EWAS have heralded a new era in the study of genetics and obesity.",
+  "section": "Epigenetics Background",
+  "topics": [
+    "epigenetics definition",
+    "EWAS",
+    "research organizations"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [
+    "basic genetics concepts"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "genetic factors",
+            "epigenetic mechanisms"
+          ],
+          "knowledge": [
+            "epigenetics definition",
+            "genetic heritability of obesity",
+            "EWAS and GWAS concepts"
+          ],
+          "skills": [
+            "interpreting genetic factors",
+            "understanding hereditary patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "genetic assessment and counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "research interpretation"
+          ],
+          "knowledge": [
+            "current genetic research methods",
+            "evidence-based understanding of obesity genetics"
+          ],
+          "skills": [
+            "applying research findings to practice",
+            "interpreting genetic studies"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "research application in clinical practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "all populations - genetic factors apply across lifespan"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12 (genetic factors affecting comorbidities)",
+      "A.11 -> B.1 (informed decision-making based on genetic factors)",
+      "C.5 -> A.11 (application of genetic research evidence)"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of molecular biology",
+      "research interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "genetic factors",
+            "epigenetic mechanisms"
+          ],
+          "knowledge": [
+            "epigenetics definition",
+            "genetic heritability of obesity",
+            "EWAS and GWAS concepts"
+          ],
+          "skills": [
+            "interpreting genetic factors",
+            "understanding hereditary patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "research interpretation"
+          ],
+          "knowledge": [
+            "current genetic research methods",
+            "evidence-based understanding of obesity genetics"
+          ],
+          "skills": [
+            "applying research findings to practice",
+            "interpreting genetic studies"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

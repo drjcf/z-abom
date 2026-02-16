@@ -1,0 +1,189 @@
+{
+  "doc_id": "Weight Gain Prevention Strategies - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Issues of Concern\nObesity is an issue of concern because it is a significant cause of co-morbidities, which include diabetes, hypertension, cancer, and cardiovascular disease. This situation raises overall mortality in overweight individuals and puts a strain on the healthcare system with obesity-related spending estimated at 190 billion in the US. Data from the National Health and Nutrition Examination Survey have shown an increasing prevalence of obesity in adults and children over the past years with no signs of slowing down. As of 2015 to 2016, the prevalence of obesity in adults is 39.8 percent, and it predicted that by 2030, it would be every 1 in 2 adults. This data positions obesity as a public health concern as its trends upward, affecting millions of people. This upward trend also raises the question if the current public health weight gain prevention strategies are effective, and if new public health strategies should be implemented.\n\nClinical Significance\nAs obesity levels rise in both children and adults, the healthcare team must educate the population on weight gain prevention. Possible clinical interventions are in areas of diet, physical activity, surgery, and pharmacotherapy. Even just a modest reduction in weight can improve many obesity-related conditions leading to better healthcare outcomes, improved quality of life, and reduced socioeconomic costs.",
+  "section": "Issues and Clinical Significance",
+  "topics": [
+    "obesity complications",
+    "healthcare impact",
+    "prevalence trends",
+    "clinical interventions"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity comorbidities",
+            "mortality risk",
+            "prevalence statistics",
+            "healthcare system impact"
+          ],
+          "skills": [
+            "assessing obesity severity",
+            "identifying complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "population health, primary care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "comorbid conditions",
+            "diabetes",
+            "hypertension",
+            "cardiovascular disease",
+            "cancer"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, specialty care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "dietary intervention importance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "preventive care"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "public health impact",
+            "healthcare costs",
+            "prevention strategies"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "public health, policy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.2",
+      "A.10 -> C.2"
+    ],
+    "prerequisites": [
+      "epidemiology knowledge",
+      "clinical assessment skills",
+      "public health principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "knowledge": [
+            "obesity comorbidities",
+            "mortality risk",
+            "prevalence statistics",
+            "healthcare system impact"
+          ],
+          "skills": [
+            "assessing obesity severity",
+            "identifying complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "comorbid conditions",
+            "diabetes",
+            "hypertension",
+            "cardiovascular disease",
+            "cancer"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "dietary intervention importance"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "public health impact",
+            "healthcare costs",
+            "prevention strategies"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

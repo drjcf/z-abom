@@ -1,0 +1,197 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part04",
+  "chunk_index": 2,
+  "content": "Motivational Interviewing Principles and Strategies:\n\nPrinciples:\n- Collaboration: Working together to find and implement pragmatic solutions, not focusing on who is right and wrong\n- Evocation: Drawing out the patient's thoughts and ideas regarding solutions, not telling the patient what to do\n- Autonomy: Empowering the patient to own the solution, the patient is the expert on their own life\n\nStrategies:\n1. Express Empathy\n- Communicate understanding\n- Listen and encourage\n- Support collaboration\n- Examples: \"I am here for you.\" \"That sounds really challenging.\"\n\n2. Develop Discrepancy\n3. Resolve Ambivalence\n4. Avoid Arguments\n5. Support Self-Efficacy",
+  "section": "Motivational Interviewing Principles",
+  "topics": [
+    "motivational interviewing",
+    "counseling strategies"
+  ],
+  "boundary_type": "conceptual_break",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "establishing rapport",
+            "patient engagement",
+            "collaborative decision-making"
+          ],
+          "knowledge": [
+            "motivational interviewing principles",
+            "patient-centered communication",
+            "shared decision-making strategies"
+          ],
+          "skills": [
+            "empathetic communication",
+            "active listening",
+            "collaborative problem-solving"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "behavioral counseling",
+            "motivation enhancement"
+          ],
+          "knowledge": [
+            "motivational interviewing techniques",
+            "behavior change principles",
+            "ambivalence resolution"
+          ],
+          "skills": [
+            "developing discrepancy",
+            "supporting self-efficacy",
+            "resolving resistance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral counseling sessions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team communication",
+            "collaborative care"
+          ],
+          "knowledge": [
+            "interprofessional collaboration principles",
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative communication",
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "multidisciplinary settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.1 -> B.4",
+      "B.4 -> B.10",
+      "B.1 -> C.1"
+    ],
+    "prerequisites": [
+      "basic communication skills",
+      "understanding of behavior change theories",
+      "patient-centered care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "establishing rapport",
+            "patient engagement",
+            "collaborative decision-making"
+          ],
+          "knowledge": [
+            "motivational interviewing principles",
+            "patient-centered communication",
+            "shared decision-making strategies"
+          ],
+          "skills": [
+            "empathetic communication",
+            "active listening",
+            "collaborative problem-solving"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "behavioral counseling",
+            "motivation enhancement"
+          ],
+          "knowledge": [
+            "motivational interviewing techniques",
+            "behavior change principles",
+            "ambivalence resolution"
+          ],
+          "skills": [
+            "developing discrepancy",
+            "supporting self-efficacy",
+            "resolving resistance"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team communication",
+            "collaborative care"
+          ],
+          "knowledge": [
+            "interprofessional collaboration principles",
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative communication",
+            "team coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

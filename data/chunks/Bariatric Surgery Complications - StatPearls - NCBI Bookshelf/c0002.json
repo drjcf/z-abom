@@ -1,0 +1,180 @@
+{
+  "doc_id": "Bariatric Surgery Complications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Issues of Concern - Complications\nBariatric surgery is associated with immediate and long-term complications, which require careful monitoring and management. Some study results demonstrate a correlation between postoperative complications and comorbidities but have no association with surgical approaches or equipment. Anastomotic leaks and bleeding can occur either immediately or later postoperatively, and their management depends on the scope and severity of the issue. Bleeding is the most common immediate complication, reported at 2.7% for RYGB and between 0.6% to 2.3% for LSG. Bleeding may be gastrointestinal or intraabdominal, and the need for intervention\u2014either endoscopic or surgical\u2014depends on the location.\n\nThe incidence of leaks after LSG ranges from 1.5% to 3%, while for RYGB, the incidence falls between 0.3% and 2%. Leaks that manifest a few weeks after surgery are often near the gastroesophageal junction and may result from thermal injury during surgical dissection. In sleeve gastrectomy, narrowing of the proximal sleeve can lead to pressure-related blowouts. Leaks following gastric bypass may stem from gaps in stapled or hand-sewn suture lines, thermal injury, or distal obstruction, commonly due to narrowing at the entero-entero anastomosis or complications like internal hernias or adhesions.\n\nRYGB is associated with a higher incidence of complications. An internal hernia can occur through a defect between the bypass limbs, transverse mesocolon, and retroperitoneum posterior to the Roux limb mesentery, or through a trocar site hernia, or any location where a gap is left in the mesentery. Intusussusception at the level of the jejunojejunostomy can also cause obstruction. Marginal ulceration, occurring at the gastrojejunal anastomosis, has a reported incidence of 4.6% and is a possible complication following RYGB.",
+  "section": "Complications",
+  "topics": [
+    "immediate complications",
+    "bleeding risks",
+    "anastomotic leaks",
+    "internal hernias",
+    "marginal ulceration"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic surgical procedure knowledge"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "types of bariatric procedures",
+            "surgical complications",
+            "risk assessment"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "immediate complications",
+            "long-term complications",
+            "bleeding rates",
+            "leak rates",
+            "internal hernia risks",
+            "marginal ulceration"
+          ],
+          "skills": [
+            "complication identification",
+            "management decision-making",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "surgical complications as obesity consequences",
+            "risk assessment"
+          ],
+          "skills": [
+            "complication recognition",
+            "severity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "A.10 -> B.7",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "basic surgical principles",
+      "post-operative care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "types of bariatric procedures",
+            "surgical complications",
+            "risk assessment"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "immediate complications",
+            "long-term complications",
+            "bleeding rates",
+            "leak rates",
+            "internal hernia risks",
+            "marginal ulceration"
+          ],
+          "skills": [
+            "complication identification",
+            "management decision-making",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "surgical complications as obesity consequences",
+            "risk assessment"
+          ],
+          "skills": [
+            "complication recognition",
+            "severity assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 320
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "doc_id": "Obesity in Pediatric Patients - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Other critical risk factors may predispose individuals to obesity. Perinatal and postnatal conditions that increase risk include elevated maternal BMI during pregnancy, large-for-gestational-age birth weight, rapid weight gain in infancy and early childhood, and the contrast between breastfeeding, a protective factor, and formula feeding. Environmental chemicals, microbiota, early antibiotic use, and adverse life experiences are also considered potential risk factors.\n\nAlterations in the gut microbiome may contribute to unhealthy weight gain, as dysbiosis increases the production of short-chain fatty acids associated with a higher risk of obesity, type 2 diabetes (T2D), and metabolic syndrome. Prenatal exposure to endocrine-disrupting chemicals such as bisphenol A and dichlorodiphenyltrichloroethane has been hypothesized to increase obesity risk by modulating estrogen receptor activity and altering metabolic programming.\n\nPolygenic and monogenic obesity, though uncommon, merit consideration. Polygenic obesity results from the interaction of several polygenic variants with environmental factors. Monogenic obesity is severe and has an early onset, typically caused by an autosomal recessive mutation in the leptin-melanocortin pathway. Deficiencies in melanocortin 4 receptors (MC4R) and proopiomelanocortin increase food-seeking behaviors in children, while leptin and leptin receptor deficiencies result in early-onset extreme obesity.\n\nGenetic disorders associated with obesity include Prader-Willi (PWS), Alstrom, Bardet-Biedl (BBS), and Beckwith-Wiedemann syndromes, as well as Albright hereditary osteodystrophy. Secondary etiologies of obesity should be considered when the onset of obesity is sudden or unexpected.",
+  "section": "Risk Factors and Genetic Considerations",
+  "topics": [
+    "risk factors",
+    "genetic factors",
+    "medical conditions"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous discussion of basic etiology"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identifying genetic causes",
+            "evaluating secondary causes",
+            "assessing risk factors"
+          ],
+          "knowledge": [
+            "monogenic obesity",
+            "polygenic obesity",
+            "genetic syndromes",
+            "environmental risk factors",
+            "perinatal risk factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialty obesity care, genetic counseling"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "perinatal care considerations",
+            "childhood obesity risk assessment"
+          ],
+          "knowledge": [
+            "maternal BMI impacts",
+            "infant feeding patterns",
+            "early childhood weight gain"
+          ],
+          "skills": [
+            "life course assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "early life history",
+            "environmental exposure history"
+          ],
+          "knowledge": [
+            "perinatal risk factors",
+            "environmental chemicals",
+            "microbiota impacts",
+            "early life feeding patterns"
+          ],
+          "skills": [
+            "risk factor identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "primary care, pediatric care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "gut microbiome dysbiosis",
+            "metabolic syndrome relationships",
+            "type 2 diabetes associations"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "specialty obesity care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "maternal",
+      "genetic disorder patients"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.2 -> A.13",
+      "A.11 -> B.9"
+    ],
+    "prerequisites": [
+      "genetics knowledge",
+      "pediatric development understanding",
+      "basic endocrinology knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "identifying genetic causes",
+            "evaluating secondary causes",
+            "assessing risk factors"
+          ],
+          "knowledge": [
+            "monogenic obesity",
+            "polygenic obesity",
+            "genetic syndromes",
+            "environmental risk factors",
+            "perinatal risk factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "early life history",
+            "environmental exposure history"
+          ],
+          "knowledge": [
+            "perinatal risk factors",
+            "environmental chemicals",
+            "microbiota impacts",
+            "early life feeding patterns"
+          ],
+          "skills": [
+            "risk factor identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "perinatal care considerations",
+            "childhood obesity risk assessment"
+          ],
+          "knowledge": [
+            "maternal BMI impacts",
+            "infant feeding patterns",
+            "early childhood weight gain"
+          ],
+          "skills": [
+            "life course assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "gut microbiome dysbiosis",
+            "metabolic syndrome relationships",
+            "type 2 diabetes associations"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "doc_id": "Psychological Issues Associated With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Psychological Etiologies\nThe psychological effects of obesity can be deeply intertwined with emotional and behavioral factors, where psychological vulnerabilities may predispose individuals to obesity and vice versa. For instance, stress and emotional distress are significant contributors; individuals may turn to food as a coping mechanism for managing stress, leading to a cycle of emotional eating and weight gain. This behavior not only increases the risk of obesity but can also exacerbate feelings of guilt and shame, further impacting mental health. The stigma associated with obesity can lead to social isolation, low self-esteem and body image dissatisfaction, contributing to depressive symptoms and anxiety. This social isolation can create a feedback loop, where reduced social support and increased loneliness make it harder to engage in healthier behaviors or seek help. Additionally, body image dissatisfaction is a critical psychological factor; societal pressures to adhere to specific body standards can lead to a negative self-image and low self-esteem among individuals with obesity. This dissatisfaction can contribute to mood disorders, anxiety, and eating disorders. Childhood experiences and trauma can also play a role in shaping eating behaviors and self-esteem, affecting weight in the long term.",
+  "section": "Etiology",
+  "topics": [
+    "psychological causes",
+    "emotional eating",
+    "body image",
+    "trauma",
+    "social isolation"
+  ],
+  "boundary_type": "subsection",
+  "context_needed": [
+    "biological etiology context"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychological causes",
+            "behavioral factors"
+          ],
+          "knowledge": [
+            "emotional eating patterns",
+            "stress-related eating",
+            "psychological comorbidities",
+            "trauma impact"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "psychological assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "behavioral health integration"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "mental health assessment"
+          ],
+          "knowledge": [
+            "depression",
+            "anxiety",
+            "eating disorders",
+            "body image disorders"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "psychiatric comorbidity management"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.85,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "emotional eating intervention"
+          ],
+          "knowledge": [
+            "stress management",
+            "coping mechanisms",
+            "behavioral modification"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based",
+            "management questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral therapy setting"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.4",
+      "A.12 -> B.4",
+      "A.11 -> A.12"
+    ],
+    "prerequisites": [
+      "basic psychological assessment skills",
+      "understanding of mental health conditions",
+      "behavioral therapy principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "psychological causes",
+            "behavioral factors"
+          ],
+          "knowledge": [
+            "emotional eating patterns",
+            "stress-related eating",
+            "psychological comorbidities",
+            "trauma impact"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "psychological assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "mental health assessment"
+          ],
+          "knowledge": [
+            "depression",
+            "anxiety",
+            "eating disorders",
+            "body image disorders"
+          ],
+          "skills": [
+            "comorbidity identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "scenario-based",
+          "management questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "emotional eating intervention"
+          ],
+          "knowledge": [
+            "stress management",
+            "coping mechanisms",
+            "behavioral modification"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

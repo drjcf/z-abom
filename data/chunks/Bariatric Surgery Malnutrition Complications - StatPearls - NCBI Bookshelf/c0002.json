@@ -1,0 +1,192 @@
+{
+  "doc_id": "Bariatric Surgery Malnutrition Complications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Biliopancreatic Diversion with Duodenal Switch (BPD/DS)\nBPD/DS is often combined with a gastric sleeve procedure. Surgery involves dividing a small bowel creating a biliopancreatic loop (BPL) and alimentary limb. Duodeno-ileostomy is created by anastomosis of a resected ileum (alimentary limb) with the duodenum.\n\nBiliopancreatic loop (BPL) is anastomosed side to side distally, forming an ileoileostomy anastomosis. The common channel (CC) is the length of the small intestine between enteroenteric anastomosis and the ileocecal valve. This channel length determines the malabsorptive element; the shorter the length, the lesser the distance available for mixing with biliopancreatic juices. Prophylactic cholecystectomy is often done to prevent cholelithiasis.\n\nIssues of Concern\nSeveral studies reported that adherence to multivitamin supplementation after bariatric surgery is poor. Patients are often lost to follow-up care. Thereaux et al reported a long-term study of 5-year follow-ups showing a significant drop in patients receiving long-term follow-up care, with only 29.6% returning for follow-up care after 5 years. Similar study results were reported by Krizizek et al in which only 80 out of 1216 patients undergoing surgery were still receiving follow-up care by the third year.\n\nFactors Playing a Role in Poor Nutritional Status in Patients after Bariatric Surgery:\n1. Restricted energy intake with higher protein intake\n2. Altered anatomy and physiology of the gastrointestinal tract\n3. Changes in gut microbiota\n4. Lack of adequate nutritional supplementation",
+  "section": "Surgical Procedures and Post-operative Concerns",
+  "topics": [
+    "BPD/DS procedure",
+    "follow-up care",
+    "nutritional challenges"
+  ],
+  "boundary_type": "multiple_sections",
+  "context_needed": [
+    "previous surgical techniques"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical technique",
+            "anatomical modifications"
+          ],
+          "knowledge": [
+            "BPD/DS procedure details",
+            "anatomical changes",
+            "surgical considerations"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical anatomy vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "follow-up monitoring",
+            "adherence assessment"
+          ],
+          "knowledge": [
+            "follow-up rates",
+            "compliance challenges",
+            "long-term monitoring requirements"
+          ],
+          "skills": [
+            "patient monitoring",
+            "follow-up planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutritional assessment",
+            "supplement recommendations"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "malabsorption effects",
+            "supplementation needs"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "patient education scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical nutrition management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.10",
+      "B.7 -> B.2",
+      "B.2 -> B.10"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "nutrition principles",
+      "post-surgical care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical anatomy vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "surgical technique",
+            "anatomical modifications"
+          ],
+          "knowledge": [
+            "BPD/DS procedure details",
+            "anatomical changes",
+            "surgical considerations"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "follow-up monitoring",
+            "adherence assessment"
+          ],
+          "knowledge": [
+            "follow-up rates",
+            "compliance challenges",
+            "long-term monitoring requirements"
+          ],
+          "skills": [
+            "patient monitoring",
+            "follow-up planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "patient education scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutritional assessment",
+            "supplement recommendations"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "malabsorption effects",
+            "supplementation needs"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 290
+  }
+}

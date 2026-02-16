@@ -1,0 +1,231 @@
+{
+  "doc_id": "Prader-Willi Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "This activity provides clinicians with evidence-based knowledge on the pathophysiology, clinical features, diagnostic criteria, and management strategies associated with PWS. Emphasis is placed on recognizing early signs to ensure timely diagnosis and understanding the full scope of endocrine, metabolic, cognitive, and behavioral challenges that require coordinated care. The activity also highlights the value of working collaboratively with an interprofessional team to improve clinical outcomes.\n\nObjectives:\n- Identify characteristic clinical features of Prader-Willi syndrome\n- Assess developmental, behavioral, and intellectual aspects\n- Implement evidence-based interventions and management strategies\n- Collaborate with the healthcare team comprehensively\n\nPrader-Willi syndrome (PWS) is a rare, complex genetic condition that affects the metabolic, endocrine, and neurological systems; this disorder stands out as the predominant syndromic manifestation of obesity. Affected individuals exhibit behavioral, developmental, and intellectual difficulties characterized by severe hypotonia and feeding difficulties in the first years of life.",
+  "section": "Educational Objectives",
+  "topics": [
+    "learning objectives",
+    "clinical management",
+    "interprofessional care"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic PWS definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "syndromic obesity assessment"
+          ],
+          "knowledge": [
+            "PWS pathophysiology",
+            "genetic basis",
+            "clinical features"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "syndrome recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "genetic/endocrine clinic"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "endocrine evaluation",
+            "developmental assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "developmental issues"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "team coordination",
+            "interprofessional care"
+          ],
+          "knowledge": [
+            "multidisciplinary management"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comprehensive care setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "developmental monitoring"
+          ],
+          "knowledge": [
+            "life course management",
+            "age-specific issues"
+          ],
+          "skills": [
+            "longitudinal care planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "management vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.13",
+      "A.13 -> C.1"
+    ],
+    "prerequisites": [
+      "genetic disorder knowledge",
+      "endocrine system understanding",
+      "developmental assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "syndromic obesity assessment"
+          ],
+          "knowledge": [
+            "PWS pathophysiology",
+            "genetic basis",
+            "clinical features"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "syndrome recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "endocrine evaluation",
+            "developmental assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "developmental issues"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "management vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "developmental monitoring"
+          ],
+          "knowledge": [
+            "life course management",
+            "age-specific issues"
+          ],
+          "skills": [
+            "longitudinal care planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination",
+            "interprofessional care"
+          ],
+          "knowledge": [
+            "multidisciplinary management"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "doc_id": "Obesity Surgery Preoperative Assessment and Preparation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Indications\nThe surgical management of obesity has gained popularity in the last decade with more than 200000 bariatric procedures performed in the US and Canada every year. Obesity is generally classified based on body mass index (BMI), calculated by dividing the weight in kilograms (kg) by the square of height in meters (m). A BMI of 20 to 25 kg/m2 identifies a subject with a normal weight, whereas a BMI of 26 to 29.9 kg/m2 is considered overweight, and a BMI of 30 to 39.9 kg/m2 is considered obese. A patient with a BMI over 40 kg/m2 is called extremely obese; a patient with a BMI over 50 kg/m2 is superobese, and with a BMI greater than 60 kg/m2 is super-super obese.\n\nAccording to the SAGES guidelines for bariatric surgery, the indications for weight loss surgery are as follows:\n- BMI more than 40 without comorbidities\n- BMI 35 to 39.9 with at least one serious comorbidity including diabetes, hypertension, sleep apnea or limitations in the quality of life\n- BMI 30 to 34.9 with metabolic syndrome or diabetes that is uncontrolled with medical therapy",
+  "section": "Indications",
+  "topics": [
+    "BMI classification",
+    "surgical indications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "obesity classification"
+          ],
+          "knowledge": [
+            "BMI categories and cutoffs",
+            "super obesity classifications",
+            "weight/height measurement relationships"
+          ],
+          "skills": [
+            "BMI calculation",
+            "obesity classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "severity classification"
+          ],
+          "knowledge": [
+            "BMI-based severity categories",
+            "relationship to comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignettes"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "surgical evaluation settings"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 1.0,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical candidacy assessment"
+          ],
+          "knowledge": [
+            "surgical indications",
+            "BMI thresholds",
+            "comorbidity considerations"
+          ],
+          "skills": [
+            "patient selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignettes",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "bariatric surgery referral"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10 -> B.7",
+      "A.12 -> B.7 (comorbidity assessment)"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity-related comorbidities",
+      "basic surgical principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "obesity classification"
+          ],
+          "knowledge": [
+            "BMI categories and cutoffs",
+            "super obesity classifications",
+            "weight/height measurement relationships"
+          ],
+          "skills": [
+            "BMI calculation",
+            "obesity classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignettes"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "severity classification"
+          ],
+          "knowledge": [
+            "BMI-based severity categories",
+            "relationship to comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "case vignettes",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "surgical candidacy assessment"
+          ],
+          "knowledge": [
+            "surgical indications",
+            "BMI thresholds",
+            "comorbidity considerations"
+          ],
+          "skills": [
+            "patient selection"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 190
+  }
+}

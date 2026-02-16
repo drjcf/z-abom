@@ -1,0 +1,195 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part07",
+  "chunk_index": 2,
+  "content": "Obesity and Sleep References:\n315-319. [References on sleep deprivation, weight loss, recommended sleep amounts, and circadian timing]\n320-325. [References covering sleep disorders classification, weight stigma, and circadian rhythm disorders]\n326-332. [References on restless legs syndrome, obesity hypoventilation syndrome, and sleep scoring manuals]",
+  "section": "Sleep References",
+  "topics": [
+    "sleep disorders",
+    "weight loss",
+    "circadian rhythm"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "sleep disorders classification",
+            "obesity hypoventilation syndrome",
+            "restless legs syndrome",
+            "circadian rhythm disorders"
+          ],
+          "skills": [
+            "diagnosis of sleep disorders",
+            "interpretation of sleep studies"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "sleep medicine clinic, primary care"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "sleep deprivation impacts",
+            "obesity-related sleep disorders",
+            "severity assessment"
+          ],
+          "skills": [
+            "assessment of sleep-related complications",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "general practice, sleep clinic"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "sleep hygiene counseling",
+            "circadian timing interventions",
+            "recommended sleep amounts"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "sleep education"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral counseling setting"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.4",
+      "A.10 -> B.8",
+      "A.12 -> A.10"
+    ],
+    "prerequisites": [
+      "basic knowledge of sleep physiology",
+      "understanding of circadian rhythms",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "sleep disorders classification",
+            "obesity hypoventilation syndrome",
+            "restless legs syndrome",
+            "circadian rhythm disorders"
+          ],
+          "skills": [
+            "diagnosis of sleep disorders",
+            "interpretation of sleep studies"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "sleep deprivation impacts",
+            "obesity-related sleep disorders",
+            "severity assessment"
+          ],
+          "skills": [
+            "assessment of sleep-related complications",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "sleep hygiene counseling",
+            "circadian timing interventions",
+            "recommended sleep amounts"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "sleep education"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

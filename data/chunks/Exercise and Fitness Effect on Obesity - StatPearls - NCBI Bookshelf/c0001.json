@@ -1,0 +1,169 @@
+{
+  "doc_id": "Exercise and Fitness Effect on Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Reducing adipose tissue is one of the ways to reduce weight in individuals with obesity and is necessary to mitigate negative cardio-metabolic comorbidities in obesity. Two methods exist that can effectively decrease adipose tissue and include:\n- Dietary modification\n- Energy expenditure modification (ie, exercise)\n\nThus, increasing energy expenditure can help reduce excess adipose tissue and obesity. The current guidelines by the American College of Sports Medicine (ACSM) include aerobic or anaerobic exercise. Aerobic exercise (eg, running, cycling, rowing) is an exercise that exhausts the oxygen in the muscles. Still, oxygen consumption is sufficient to supply the energy demands placed on the muscles and does not need to derive energy from another source. On the other hand, anaerobic exercise or resistance exercise, eg, weight lifting)is oxygen consumption insufficient to supply the energy demands placed on the muscles, and muscles must break down other energy supplies, such as sugars, to produce energy and lactic acid.\n\nThe measurement of exercise is conducted in 'metabolic equivalent tasks' (METs), which roughly equate to the effort and energy expenditure it takes for an individual to sit quietly. Physical activity is frequently incorporated into different lifestyle interventions, highlighting the need for regular daily physical activity.",
+  "section": "Exercise Fundamentals",
+  "topics": [
+    "adipose reduction",
+    "exercise types",
+    "METs"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "understanding exercise types",
+            "measuring exercise intensity",
+            "exercise prescription basics"
+          ],
+          "knowledge": [
+            "aerobic vs anaerobic exercise",
+            "METs concept",
+            "energy expenditure principles",
+            "ACSM guidelines"
+          ],
+          "skills": [
+            "exercise counseling",
+            "activity measurement interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient obesity management, exercise prescription"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "physical activity assessment",
+            "exercise capacity evaluation"
+          ],
+          "knowledge": [
+            "METs understanding",
+            "exercise physiology basics"
+          ],
+          "skills": [
+            "activity level assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "fitness assessment in obesity care"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.5,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "adipose tissue assessment"
+          ],
+          "knowledge": [
+            "relationship between adiposity and health outcomes",
+            "cardio-metabolic complications"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity complication assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "individuals capable of exercise"
+    ],
+    "cross_task_relationships": [
+      "B.3 -> A.8",
+      "B.3 -> A.10",
+      "B.3 -> B.2",
+      "B.3 -> B.4"
+    ],
+    "prerequisites": [
+      "basic exercise physiology knowledge",
+      "understanding of energy balance",
+      "knowledge of cardio-metabolic health"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "Case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "understanding exercise types",
+            "measuring exercise intensity",
+            "exercise prescription basics"
+          ],
+          "knowledge": [
+            "aerobic vs anaerobic exercise",
+            "METs concept",
+            "energy expenditure principles",
+            "ACSM guidelines"
+          ],
+          "skills": [
+            "exercise counseling",
+            "activity measurement interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "physical activity assessment",
+            "exercise capacity evaluation"
+          ],
+          "knowledge": [
+            "METs understanding",
+            "exercise physiology basics"
+          ],
+          "skills": [
+            "activity level assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

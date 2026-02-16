@@ -1,0 +1,229 @@
+{
+  "doc_id": "peds_2022060641",
+  "chunk_index": 2,
+  "content": "Obesity is a Chronic Disease With Complex Contributing Factors\nChildhood obesity results from a multifactorial set of socioecological, environmental, and genetic influences that act on children and families. The CPG describes risk factors for overweight and obesity, many of which are SDoHs. These SDoHs include factors related to broader policies and systems; institutions and organizations (ie, schools); neighborhoods and communities; and family, socioeconomic, environmental, ecological, genetic, and biological factors. These risk factors often overlap and/or influence one another and can operate chronically throughout childhood and adolescence, initiating weight gain and escalating degrees of existing obesity. The subcommittee recommends that pediatricians and other PHCPs perform initial and longitudinal assessment of individual, structural, and contextual risk factors to provide individualized and tailored treatment of the child/adolescent with overweight/obesity.\n\nThe term \"disparities\" is commonly used to describe differences in disease prevalence and outcomes in populations, defined by ethnicity, race, gender, and/or age. This word, however, does not acknowledge the causes of these disease prevalence differences, better labeled \"inequities,\" a term that includes structural racism and the lack of \"economic, civil-political, cultural, or environmental conditions that are required to generate parity and equality.\"",
+  "section": "Disease Complexity and Contributing Factors",
+  "topics": [
+    "risk factors",
+    "social determinants of health",
+    "health disparities"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "previous definition of obesity as chronic disease"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors",
+            "assess multifactorial nature"
+          ],
+          "knowledge": [
+            "socioecological factors",
+            "environmental influences",
+            "genetic factors",
+            "health disparities/inequities"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "social determinants of health",
+            "structural factors",
+            "health inequities"
+          ],
+          "skills": [
+            "contextual assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "comprehensive obesity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "longitudinal assessment"
+          ],
+          "knowledge": [
+            "chronic disease progression",
+            "life course approach"
+          ],
+          "skills": [
+            "ongoing monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term obesity management"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence interpretation"
+          ],
+          "knowledge": [
+            "disease complexity",
+            "multifactorial etiology"
+          ],
+          "skills": [
+            "evidence application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.13",
+      "A.11 -> C.5"
+    ],
+    "prerequisites": [
+      "understanding of social determinants of health",
+      "basic epidemiology concepts",
+      "pediatric growth and development"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify contributing factors",
+            "assess multifactorial nature"
+          ],
+          "knowledge": [
+            "socioecological factors",
+            "environmental influences",
+            "genetic factors",
+            "health disparities/inequities"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "social determinants of health",
+            "structural factors",
+            "health inequities"
+          ],
+          "skills": [
+            "contextual assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "longitudinal assessment"
+          ],
+          "knowledge": [
+            "chronic disease progression",
+            "life course approach"
+          ],
+          "skills": [
+            "ongoing monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "evidence interpretation"
+          ],
+          "knowledge": [
+            "disease complexity",
+            "multifactorial etiology"
+          ],
+          "skills": [
+            "evidence application"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

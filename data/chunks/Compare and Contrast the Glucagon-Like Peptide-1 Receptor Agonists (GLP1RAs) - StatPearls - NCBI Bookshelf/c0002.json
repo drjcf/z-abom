@@ -1,0 +1,189 @@
+{
+  "doc_id": "Compare and Contrast the Glucagon-Like Peptide-1 Receptor Agonists (GLP1RAs) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The FDA did not approve of using GLP-1RA for patients with type 1 diabetes. However, the ADA's 2023 guidelines acknowledge the potential off-label application of GLP-1RAs in treating T1DM. Notably, extensive clinical trials, primarily utilizing liraglutide at a daily dosage of 1.8 mg, have shown modest decreases in HbA1c levels of approximately 0.4%. Furthermore, patients in these trials had significantly reduced body weight by around 5 kg and had lowered insulin requirements.\n\nSubcutaneous semaglutide is FDA-approved to reduce the risk of major cardiovascular (CV) adverse events in patients with type 2 diabetes and established cardiovascular disease. Dulaglutide is FDA-approved for improving HbA1c in patients with an increased risk of CV events. High-dose liraglutide has been FDA-approved for chronic weight management in patients aged 12 or older with a BMI of 30 or greater. Semaglutide at 2.4 mg once-weekly injection has been studied for weight loss and is effective. The FDA has also approved this medication for chronic weight management as of 2021.",
+  "section": "Special Indications and Off-Label Use",
+  "topics": [
+    "off-label use",
+    "cardiovascular benefits",
+    "weight management"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "FDA approvals"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "dosing",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "GLP-1RA indications",
+            "off-label use considerations",
+            "dosing protocols",
+            "FDA approval criteria"
+          ],
+          "skills": [
+            "medication prescribing",
+            "risk-benefit assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity management, diabetes care"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "managing comorbid conditions"
+          ],
+          "knowledge": [
+            "diabetes management",
+            "cardiovascular risk reduction",
+            "medication selection for complex cases"
+          ],
+          "skills": [
+            "comorbidity management",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complex case scenarios"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "complex obesity cases with diabetes/cardiovascular disease"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship between obesity and diabetes",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "diagnostic evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adolescent (\u226512 years)",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "A.12 -> B.9",
+      "B.5 -> B.10"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "diabetes management principles",
+      "cardiovascular risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "dosing",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "GLP-1RA indications",
+            "off-label use considerations",
+            "dosing protocols",
+            "FDA approval criteria"
+          ],
+          "skills": [
+            "medication prescribing",
+            "risk-benefit assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "complex case scenarios"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "managing comorbid conditions"
+          ],
+          "knowledge": [
+            "diabetes management",
+            "cardiovascular risk reduction",
+            "medication selection for complex cases"
+          ],
+          "skills": [
+            "comorbidity management",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship between obesity and diabetes",
+            "cardiovascular complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

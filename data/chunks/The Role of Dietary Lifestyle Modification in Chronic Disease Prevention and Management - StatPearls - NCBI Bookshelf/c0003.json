@@ -1,0 +1,191 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Function\nMaintaining a balanced diet is essential for achieving optimal nutrition and overall well-being. Healthy eating habits can significantly influence health outcomes by improving physiological and psychological parameters. Proper nutrition provides various benefits, including better mood regulation, enhanced functioning of vital organs, and a reduced risk of chronic conditions such as cancer, diabetes, and cardiovascular disease (CVD).\n\nThe impact of daily nutrient intake on health outcomes is often overlooked by individuals and their healthcare providers. Prioritizing a nutrient-rich diet\u2014one that is low in saturated and trans fats, added sugars, and excessive sodium\u2014is essential for promoting long-term health and well-being. This approach supports better physical health and aids in disease prevention, ultimately improving quality of life. Evidence-based dietary modifications are crucial in improving health outcomes, with an emphasis on individualized counseling and active patient engagement to support informed lifestyle changes.",
+  "section": "Function",
+  "topics": [
+    "balanced diet",
+    "nutrition benefits",
+    "disease prevention"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary assessment",
+            "nutrition counseling"
+          ],
+          "knowledge": [
+            "balanced diet principles",
+            "nutrient requirements",
+            "diet-disease relationships",
+            "nutritional impact on health outcomes"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutrition education",
+            "evidence-based recommendations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "preventive care, chronic disease management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "prevention strategies"
+          ],
+          "knowledge": [
+            "relationship between nutrition and chronic diseases",
+            "cardiovascular disease prevention",
+            "diabetes prevention"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "chronic disease prevention"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "evidence-based practice"
+          ],
+          "knowledge": [
+            "evidence-based dietary modifications",
+            "nutrition research application"
+          ],
+          "skills": [
+            "applying evidence to practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "clinical decision making"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.8",
+      "B.2 -> C.5",
+      "B.8 -> B.9"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "understanding of chronic disease pathophysiology",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "dietary assessment",
+            "nutrition counseling"
+          ],
+          "knowledge": [
+            "balanced diet principles",
+            "nutrient requirements",
+            "diet-disease relationships",
+            "nutritional impact on health outcomes"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutrition education",
+            "evidence-based recommendations"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "prevention strategies"
+          ],
+          "knowledge": [
+            "relationship between nutrition and chronic diseases",
+            "cardiovascular disease prevention",
+            "diabetes prevention"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "evidence-based practice"
+          ],
+          "knowledge": [
+            "evidence-based dietary modifications",
+            "nutrition research application"
+          ],
+          "skills": [
+            "applying evidence to practice"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

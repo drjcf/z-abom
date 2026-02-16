@@ -1,0 +1,170 @@
+{
+  "doc_id": "Insulin Resistance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Epidemiology\nEpidemiologic assessment of insulin resistance is typically measured in relation to the prevalence of metabolic syndrome or insulin resistance syndrome. Criteria proposed by the National Cholesterol Education Program Adult Treatment Panel III national survey data suggest insulin resistance syndrome is widespread.\n\nAn analysis from 2003 of the National Health and Nutrition Examination Survey (NHANES) data showed insulin resistance affects about 22% of United States (US) adults older than 20 years. A more recent analysis of NHANES data from 2021 found that 40% of US adults aged 18 to 44 are insulin-resistant based on HOMA-IR measurements. While obesity rates have increased considerably over the past 2 decades, this rapid increase in prevalence was not only associated with increased adiposity. Hypertension, dyslipidemia, and limited physical activity also increased insulin resistance.",
+  "section": "Epidemiology",
+  "topics": [
+    "prevalence data",
+    "trends over time",
+    "risk factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of insulin resistance syndrome"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "insulin resistance prevalence",
+            "metabolic syndrome epidemiology",
+            "obesity complications"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "assessing metabolic complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology interpretation"
+          ],
+          "cognitive_level": "Knowledge, Application"
+        },
+        "clinical_context": "population health, risk assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "insulin resistance",
+            "metabolic syndrome components",
+            "relationship between obesity and comorbidities"
+          ],
+          "skills": [
+            "recognizing comorbidity patterns",
+            "understanding disease associations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Application, Analysis"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "HOMA-IR testing",
+            "metabolic syndrome criteria"
+          ],
+          "skills": [
+            "interpreting insulin resistance tests"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Application"
+        },
+        "clinical_context": "laboratory assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "young adult (18-44)",
+      "general population"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.6 -> A.10",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of epidemiology",
+      "knowledge of metabolic syndrome",
+      "laboratory test interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "epidemiology interpretation"
+        ],
+        "cognitive_level": "Knowledge, Application",
+        "focus": {
+          "knowledge": [
+            "insulin resistance prevalence",
+            "metabolic syndrome epidemiology",
+            "obesity complications"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "assessing metabolic complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Application, Analysis",
+        "focus": {
+          "knowledge": [
+            "insulin resistance",
+            "metabolic syndrome components",
+            "relationship between obesity and comorbidities"
+          ],
+          "skills": [
+            "recognizing comorbidity patterns",
+            "understanding disease associations"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Application",
+        "focus": {
+          "knowledge": [
+            "HOMA-IR testing",
+            "metabolic syndrome criteria"
+          ],
+          "skills": [
+            "interpreting insulin resistance tests"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

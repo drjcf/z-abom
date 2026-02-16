@@ -1,0 +1,173 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part05",
+  "chunk_index": 0,
+  "content": "INVESTIGATIONAL ANTI-OBESITY PHARMACOTHERAPY\n\nTakeaway Messages:\n- GLP-1 RA are being combined with other agents as double or triple hormone receptor agonists (e.g., retatrutide)\n- Targets of current anti-obesity drug development are mainly focused on intervention pathways related to the central nervous system, gastrointestinal systems, and adipose tissue\n- An emerging concept is that the development of anti-obesity agents must not only reduce fat mass (adiposity) but must also correct fat dysfunction (adiposity-related disease)\n- Novel agents are becoming more effective and reaching outcomes similar to what is observed with bariatric surgery\n- With the exception of anti-obesity agents that are a combination of drugs in a single formulation, limited data exists for combination of multiple anti-obesity medications",
+  "section": "Introduction",
+  "topics": [
+    "key messages",
+    "anti-obesity drugs",
+    "development goals"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "novel medication mechanisms",
+            "combination therapy approaches",
+            "efficacy expectations"
+          ],
+          "knowledge": [
+            "GLP-1 RA combinations",
+            "emerging drug targets",
+            "adiposity vs adiposity-related disease",
+            "comparative efficacy with surgery"
+          ],
+          "skills": [
+            "medication selection",
+            "outcome prediction",
+            "risk-benefit assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialty obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "evaluating new evidence",
+            "applying research findings"
+          ],
+          "knowledge": [
+            "investigational therapies",
+            "emerging treatment concepts"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "evidence interpretation"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "research and clinical practice integration"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "comparing treatment options"
+          ],
+          "knowledge": [
+            "comparative effectiveness with pharmacotherapy",
+            "treatment selection criteria"
+          ],
+          "skills": [
+            "treatment comparison",
+            "patient education"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.7",
+      "B.5 -> B.8",
+      "B.5 -> C.5"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "obesity pathophysiology understanding",
+      "clinical trial interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "novel medication mechanisms",
+            "combination therapy approaches",
+            "efficacy expectations"
+          ],
+          "knowledge": [
+            "GLP-1 RA combinations",
+            "emerging drug targets",
+            "adiposity vs adiposity-related disease",
+            "comparative efficacy with surgery"
+          ],
+          "skills": [
+            "medication selection",
+            "outcome prediction",
+            "risk-benefit assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "evidence interpretation"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "evaluating new evidence",
+            "applying research findings"
+          ],
+          "knowledge": [
+            "investigational therapies",
+            "emerging treatment concepts"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

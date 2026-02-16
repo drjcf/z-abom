@@ -1,0 +1,202 @@
+{
+  "doc_id": "Setmelanotide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Setmelanotide is administered subcutaneously and is available as a 1 mL multidose vial with a concentration of 10 mg/mL. The starting dose varies by age: For ages 6 to <12 years: 1 mg daily for two weeks, adjustable to 2 mg if tolerated. For patients \u226512 years: 2 mg daily, adjustable from 1-3 mg based on tolerance. Weight evaluation is necessary after 12-16 weeks of treatment. Treatment should be discontinued if the patient hasn't lost either 5% of baseline body weight or 5% of baseline BMI. Monitoring for GI and hypersensitivity reactions is required throughout treatment.",
+  "section": "Administration",
+  "topics": [
+    "dosing",
+    "administration guidelines",
+    "monitoring"
+  ],
+  "boundary_type": "procedural_steps",
+  "context_needed": [
+    "drug safety profile"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "medication dosing",
+            "dose adjustment",
+            "monitoring parameters",
+            "discontinuation criteria"
+          ],
+          "knowledge": [
+            "setmelanotide administration",
+            "dose titration protocols",
+            "treatment response criteria",
+            "safety monitoring"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose calculations",
+            "treatment monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity pharmacotherapy management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "treatment monitoring",
+            "response assessment",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "weight loss thresholds",
+            "monitoring intervals",
+            "treatment continuation criteria"
+          ],
+          "skills": [
+            "treatment response evaluation",
+            "clinical decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medication monitoring and follow-up"
+      },
+      {
+        "task_id": "B.11",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific dosing",
+            "pediatric considerations"
+          ],
+          "knowledge": [
+            "age-based dose adjustments",
+            "pediatric obesity management"
+          ],
+          "skills": [
+            "age-appropriate prescribing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric and adolescent obesity treatment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric (6-12 years)",
+      "adolescent (\u226512 years)"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.10 (monitoring and follow-up)",
+      "B.5 -> B.11 (age-specific management)",
+      "B.10 -> B.8 (complication monitoring)"
+    ],
+    "prerequisites": [
+      "pharmacology principles",
+      "weight assessment skills",
+      "pediatric dosing knowledge",
+      "adverse event monitoring"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication dosing",
+            "dose adjustment",
+            "monitoring parameters",
+            "discontinuation criteria"
+          ],
+          "knowledge": [
+            "setmelanotide administration",
+            "dose titration protocols",
+            "treatment response criteria",
+            "safety monitoring"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose calculations",
+            "treatment monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "treatment monitoring",
+            "response assessment",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "weight loss thresholds",
+            "monitoring intervals",
+            "treatment continuation criteria"
+          ],
+          "skills": [
+            "treatment response evaluation",
+            "clinical decision making"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-specific dosing",
+            "pediatric considerations"
+          ],
+          "knowledge": [
+            "age-based dose adjustments",
+            "pediatric obesity management"
+          ],
+          "skills": [
+            "age-appropriate prescribing"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 110
+  }
+}

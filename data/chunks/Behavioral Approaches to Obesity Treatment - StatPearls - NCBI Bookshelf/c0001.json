@@ -1,0 +1,185 @@
+{
+  "doc_id": "Behavioral Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Objectives:\n- Determine the principles of behavioral approaches to obesity management, including motivational interviewing.\n- Identify the goals and principles of motivational interviewing in a patient encounter, creating ambivalence, eliciting change talk, summarizing, and planning.\n- Evaluate the clinical significance of cognitive-behavioral therapy and its efficacy in treating common eating disorders associated with obesity.\n- Implement collaboration among the interprofessional team to enhance care coordination for persons with obesity.\n\nIntroduction\nObesity is a complex and multifactorial neurobehavioral condition where eating behavior is affected by an imbalance between physiologic and psychological factors. Eating behavior is influenced by environment, senses, stress, emotions, habits, rewards, sleep, eating disorders, and lack of information.\n\nStandard behavioral approaches to obesity treatment include:\n1. Motivational interviewing (MI)\n2. Behavioral therapy (BT)\n3. Cognitive therapy (CT)\n4. Cognitive-behavioral therapy (CBT)\n5. Interpersonal therapy (IT)\n6. Acceptance-based therapy (ABT)",
+  "section": "Objectives and Treatment Approaches",
+  "topics": [
+    "learning objectives",
+    "behavioral treatment methods"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "motivational interviewing",
+            "behavioral therapy",
+            "cognitive therapy",
+            "CBT"
+          ],
+          "knowledge": [
+            "behavioral approaches to obesity",
+            "principles of MI",
+            "change talk techniques",
+            "cognitive-behavioral interventions"
+          ],
+          "skills": [
+            "conducting MI sessions",
+            "implementing behavioral interventions",
+            "facilitating behavior change"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "case-based"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "outpatient behavioral counseling"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care coordination"
+          ],
+          "skills": [
+            "collaborative care management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "eating disorder assessment"
+          ],
+          "knowledge": [
+            "eating disorders in obesity"
+          ],
+          "skills": [
+            "diagnostic evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.4 -> B.10",
+      "B.4 -> B.1",
+      "A.12 -> B.4"
+    ],
+    "prerequisites": [
+      "basic counseling skills",
+      "understanding of behavioral psychology",
+      "communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "case-based"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "motivational interviewing",
+            "behavioral therapy",
+            "cognitive therapy",
+            "CBT"
+          ],
+          "knowledge": [
+            "behavioral approaches to obesity",
+            "principles of MI",
+            "change talk techniques",
+            "cognitive-behavioral interventions"
+          ],
+          "skills": [
+            "conducting MI sessions",
+            "implementing behavioral interventions",
+            "facilitating behavior change"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care coordination"
+          ],
+          "skills": [
+            "collaborative care management"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "eating disorder assessment"
+          ],
+          "knowledge": [
+            "eating disorders in obesity"
+          ],
+          "skills": [
+            "diagnostic evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

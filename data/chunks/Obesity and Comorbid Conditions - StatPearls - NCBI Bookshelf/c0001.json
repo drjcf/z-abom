@@ -1,0 +1,166 @@
+{
+  "doc_id": "Obesity and Comorbid Conditions - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Numbers and Classifications of Body Mass Index\nSeverely underweight individuals: BMI <16.5 kg/m\u00b2\nUnderweight individuals: BMI <18.5 kg/m\u00b2\nIndividuals with normal weight: BMI \u226518.5 to 24.9 kg/m\u00b2\nIndividuals who are overweight: BMI \u226525 to 29.9 kg/m\u00b2\nObesity: BMI \u226530 kg/m\u00b2\nObesity class I: BMI 30 to 34.9 kg/m\u00b2\nObesity class II: BMI 35 to 39.9 kg/m\u00b2\nObesity class III: BMI \u226540 kg/m\u00b2\n\nAsian and South Asian populations\nIndividuals who are overweight: BMI between 23 and 24.9 kg/m\u00b2\nObesity: BMI >25 kg/m\u00b2\n\nNotably, different countries and ethnicities have different cutoffs for obesity, especially in Asia. For instance, Japan uses a BMI greater than 25 kg/m\u00b2 as the cutoff for obesity. Global obesity rates have seen a dramatic increase in the last decade, often described as a pandemic. The Centers for Disease Control and Prevention (CDC) reports that 42.4% of all adults in the United States experience obesity, and worldwide, obesity affects 650 million people.",
+  "section": "BMI Classifications",
+  "topics": [
+    "BMI categories",
+    "ethnic variations",
+    "epidemiology"
+  ],
+  "boundary_type": "classification_system",
+  "context_needed": [
+    "definition of BMI"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "classification thresholds"
+          ],
+          "knowledge": [
+            "standard BMI categories",
+            "ethnic-specific cutoffs",
+            "international variations"
+          ],
+          "skills": [
+            "BMI interpretation",
+            "population-specific classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Remember, Apply"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "obesity class definitions",
+            "population prevalence",
+            "epidemiological trends"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology-based questions"
+          ],
+          "cognitive_level": "Understand, Apply"
+        },
+        "clinical_context": "population health, individual assessment"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.5,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "population considerations"
+          ],
+          "knowledge": [
+            "ethnic variations in BMI classification"
+          ],
+          "skills": [
+            "cultural competency"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diverse population care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "Asian populations",
+      "South Asian populations"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> B.1",
+      "A.13 -> C.4"
+    ],
+    "prerequisites": [
+      "basic anthropometric measurement knowledge",
+      "understanding of population health metrics",
+      "cultural competency awareness"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Remember, Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "classification thresholds"
+          ],
+          "knowledge": [
+            "standard BMI categories",
+            "ethnic-specific cutoffs",
+            "international variations"
+          ],
+          "skills": [
+            "BMI interpretation",
+            "population-specific classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "epidemiology-based questions"
+        ],
+        "cognitive_level": "Understand, Apply",
+        "focus": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "obesity class definitions",
+            "population prevalence",
+            "epidemiological trends"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

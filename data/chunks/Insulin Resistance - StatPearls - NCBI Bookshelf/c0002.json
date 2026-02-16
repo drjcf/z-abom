@@ -1,0 +1,218 @@
+{
+  "doc_id": "Insulin Resistance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The predominant consequence of insulin resistance is type 2 diabetes (T2D). Insulin resistance is thought to precede the development of T2D by 10 to 15 years. The development of insulin resistance typically results in impaired glucose disposal into insulin-resistant tissues, especially skeletal muscle. Consequently, in the presence of excess calorie consumption, more insulin is required to traffic glucose into these tissues. The resultant hyperinsulinemia further contributes to insulin resistance. This vicious cycle continues until pancreatic beta-cell activity can no longer adequately meet the insulin demand created by insulin resistance, resulting in hyperglycemia. With a continued mismatch between insulin demand and insulin production, glycemic levels rise to those consistent with T2D.\n\nResistance to exogenous insulin has also been described. An arbitrary but clinically useful benchmark considers patients insulin-resistant when requiring more than 1 unit/kilogram/day of exogenous insulin to maintain glycemic control. Patients requiring greater than 200 units of exogenous insulin per day are considered severely insulin-resistant.\n\nIn addition to T2D, the disease spectrum associated with insulin resistance includes obesity, cardiovascular disease, NAFLD, metabolic syndrome, and polycystic ovary syndrome (PCOS). These are all of great consequence in the United States, with a tremendous burden on the healthcare system.",
+  "section": "Clinical Consequences",
+  "topics": [
+    "diabetes development",
+    "exogenous insulin resistance",
+    "associated conditions"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic insulin resistance definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "insulin resistance pathophysiology",
+            "type 2 diabetes development",
+            "comorbid conditions",
+            "metabolic complications"
+          ],
+          "skills": [
+            "identifying obesity-related complications",
+            "recognizing metabolic disease patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine and metabolic disease management"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "severity markers of metabolic dysfunction",
+            "insulin resistance criteria",
+            "complications spectrum"
+          ],
+          "skills": [
+            "assessing disease severity",
+            "identifying complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complications assessment"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.75,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "insulin resistance management",
+            "metabolic complications",
+            "disease progression"
+          ],
+          "skills": [
+            "complication management",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complications management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "insulin levels interpretation",
+            "glucose metabolism markers",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "metabolic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "laboratory medicine"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.8",
+      "A.6 -> A.10",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "metabolic disease understanding",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "insulin resistance pathophysiology",
+            "type 2 diabetes development",
+            "comorbid conditions",
+            "metabolic complications"
+          ],
+          "skills": [
+            "identifying obesity-related complications",
+            "recognizing metabolic disease patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "severity markers of metabolic dysfunction",
+            "insulin resistance criteria",
+            "complications spectrum"
+          ],
+          "skills": [
+            "assessing disease severity",
+            "identifying complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "insulin levels interpretation",
+            "glucose metabolism markers",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "metabolic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case vignette",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "insulin resistance management",
+            "metabolic complications",
+            "disease progression"
+          ],
+          "skills": [
+            "complication management",
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

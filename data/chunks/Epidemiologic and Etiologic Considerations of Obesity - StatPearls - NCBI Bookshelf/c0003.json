@@ -1,0 +1,162 @@
+{
+  "doc_id": "Epidemiologic and Etiologic Considerations of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Molecular and Physiological Processes Associated With Fat Storage and Energy Utilization\nFood consumption undergoes a rigorous digestion process that breaks down food into nutrients essential for bodily functions. At its core, the fundamental building blocks for all cells in our body rely on fats, carbohydrates, and proteins, which we collectively call macronutrients (ie, macros). Digestion occurs in 3 phases: the cephalic, gastric, and intestinal phases, each involving complex interactions of stimulatory and inhibitory hormones to ensure proper food degradation.\n\nIn the cephalic phase, the sight, smell, or thought of food triggers an innate biological reflex. The oral cavity is the location for food's mechanical and early enzymatic breakdown. The cephalic phase activates salivary glands to produce saliva, which contains lingual lipase and amylase, beginning the process of digestion. This reflex response is triggered by the cerebral cortex acting on the hypothalamus and medulla oblongata, sending signals to the vagus nerve to stimulate gastric juices. This signaling action will activate and prime the gastrointestinal tract in preparation for the meal.",
+  "section": "Physiology",
+  "topics": [
+    "digestion process",
+    "cephalic phase",
+    "macronutrients"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "understanding physiological mechanisms"
+          ],
+          "knowledge": [
+            "molecular processes of digestion",
+            "macronutrient metabolism",
+            "hormonal regulation",
+            "neural control of digestion"
+          ],
+          "skills": [
+            "interpreting physiological processes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "foundational science for obesity diagnosis"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding nutritional physiology"
+          ],
+          "knowledge": [
+            "macronutrient basics",
+            "digestive processes",
+            "food breakdown mechanisms"
+          ],
+          "skills": [
+            "applying nutritional science"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutrition counseling background"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding scientific basis"
+          ],
+          "knowledge": [
+            "physiological mechanisms",
+            "evidence-based processes"
+          ],
+          "skills": [
+            "applying scientific principles"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "scientific foundation for practice"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.2",
+      "B.2 -> B.4",
+      "A.11 -> A.12"
+    ],
+    "prerequisites": [
+      "basic biochemistry knowledge",
+      "physiology fundamentals",
+      "endocrinology basics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "understanding physiological mechanisms"
+          ],
+          "knowledge": [
+            "molecular processes of digestion",
+            "macronutrient metabolism",
+            "hormonal regulation",
+            "neural control of digestion"
+          ],
+          "skills": [
+            "interpreting physiological processes"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "understanding nutritional physiology"
+          ],
+          "knowledge": [
+            "macronutrient basics",
+            "digestive processes",
+            "food breakdown mechanisms"
+          ],
+          "skills": [
+            "applying nutritional science"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 225
+  }
+}

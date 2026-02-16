@@ -1,0 +1,188 @@
+{
+  "doc_id": "Roux-en-Y Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Bariatric surgical procedures can be classified into 3 main categories based on their functions: restrictive, combined (restrictive and malabsorptive), and primarily malabsorptive. These procedures aim to achieve weight loss through different mechanisms. Restrictive procedures include laparoscopic adjustable gastric banding, vertical banded gastroplasty (no longer performed due to high complications), and sleeve gastrectomy. Malabsorptive procedures include jejunoileal bypass, which is no longer performed due to considerable mortality related to starvation and organ failure. Combined restrictive and malabsorptive procedures include RYGB and biliopancreatic diversion with a duodenal switch.\n\nRYGB was first introduced in 1966 by Mason, and after significant evolution, it is now accepted as a reliable bariatric surgery method with long-term results. Developments in laparoscopy across all fields of abdominal surgery have led to laparoscopic bariatric procedures being accepted as the standard of care. The low morbidity and mortality associated with laparoscopic procedures have led to the introduction of day-case surgery for bypass and gastrectomy procedures, establishing bariatrics as a cost-effective intervention. Currently, sleeve gastrectomy and RYGB are the bariatric procedures most commonly performed worldwide.",
+  "section": "Surgical Procedures",
+  "topics": [
+    "bariatric surgery types",
+    "RYGB history",
+    "surgical evolution"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic understanding of obesity treatment"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical procedure types",
+            "historical development",
+            "current standard procedures"
+          ],
+          "knowledge": [
+            "classification of bariatric procedures",
+            "mechanism of action",
+            "evolution of surgical techniques",
+            "safety and efficacy"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "procedure selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching",
+            "case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Remember",
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "bariatric surgery referral and follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "historical complications",
+            "procedure-specific risks"
+          ],
+          "knowledge": [
+            "complications of different procedures",
+            "discontinued procedures due to complications"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": [
+            "Analyze",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "post-surgical monitoring and management"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence-based procedure selection"
+          ],
+          "knowledge": [
+            "historical development of procedures",
+            "current standard of care"
+          ],
+          "skills": [
+            "evaluating surgical evidence"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "evidence-based surgical decision making"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> B.10",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "basic surgical knowledge",
+      "understanding of obesity pathophysiology",
+      "knowledge of surgical risk assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "matching",
+          "case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Remember",
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "surgical procedure types",
+            "historical development",
+            "current standard procedures"
+          ],
+          "knowledge": [
+            "classification of bariatric procedures",
+            "mechanism of action",
+            "evolution of surgical techniques",
+            "safety and efficacy"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "procedure selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": [
+          "Analyze",
+          "Evaluate"
+        ],
+        "focus": {
+          "steps": [
+            "historical complications",
+            "procedure-specific risks"
+          ],
+          "knowledge": [
+            "complications of different procedures",
+            "discontinued procedures due to complications"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "doc_id": "Dietary Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Issues of Concern\nMortality from cardiovascular causes has gone down with advances in science and technology in modern medical science. The rate of decline in cardiovascular mortality has unfortunately stagnated, but recently, rates are going up in 35-46-year-old males and females in the United States. This stagnation is primarily linked to rising obesity rates and unhealthy lifestyles, including unhealthy diets, lack of physical activity, chronic psychosocial stress, and poor sleep quality.\n\nWestern diet is typically rich in refined carbohydrates (mainly from refined grains), sugar, salt, animal fats, processed meats, food additives, and preservatives. It is also characterized by a lack of fibers, vitamins, antioxidants, and micronutrients, likely because of inadequate intake of fruits and vegetables. This dietary pattern accounts for high-caloric intake, which results in insulin resistance and weight gain. Western diet has been associated with elevated serum markers of inflammation. Americans do not consume enough variety and amounts of fruits and vegetables, with less than 10% meeting recommended intake levels.",
+  "section": "Issues of Concern",
+  "topics": [
+    "cardiovascular mortality",
+    "western diet",
+    "dietary patterns"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "cardiovascular mortality trends",
+            "obesity-related cardiovascular risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "preventive cardiology, primary care"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify lifestyle factors"
+          ],
+          "knowledge": [
+            "dietary patterns",
+            "physical inactivity",
+            "psychosocial stress",
+            "sleep quality"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity medicine practice"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.95,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess dietary patterns",
+            "identify nutritional deficiencies"
+          ],
+          "knowledge": [
+            "Western diet composition",
+            "refined carbohydrates",
+            "dietary fiber",
+            "fruit and vegetable intake",
+            "micronutrient status"
+          ],
+          "skills": [
+            "dietary assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "nutrition counseling"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "middle-aged (35-46 years)"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.2",
+      "A.11 -> B.2",
+      "A.10 -> A.11"
+    ],
+    "prerequisites": [
+      "understanding of cardiovascular pathophysiology",
+      "knowledge of nutritional science",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "cardiovascular mortality trends",
+            "obesity-related cardiovascular risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify lifestyle factors"
+          ],
+          "knowledge": [
+            "dietary patterns",
+            "physical inactivity",
+            "psychosocial stress",
+            "sleep quality"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "assess dietary patterns",
+            "identify nutritional deficiencies"
+          ],
+          "knowledge": [
+            "Western diet composition",
+            "refined carbohydrates",
+            "dietary fiber",
+            "fruit and vegetable intake",
+            "micronutrient status"
+          ],
+          "skills": [
+            "dietary assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

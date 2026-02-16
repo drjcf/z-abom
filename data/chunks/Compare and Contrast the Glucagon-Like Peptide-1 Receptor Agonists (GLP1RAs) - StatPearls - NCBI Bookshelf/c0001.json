@@ -1,0 +1,169 @@
+{
+  "doc_id": "Compare and Contrast the Glucagon-Like Peptide-1 Receptor Agonists (GLP1RAs) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "FDA-approved GLP-1 receptor agonists for glycemic control include:\n- Dulaglutide (subcutaneous-SC)\n- Exenatide injectable solution subcutaneous\n- Exenatide injectable suspension SC\n- Liraglutide SC\n- Liraglutide/insulin degludec\n- Lixisenatide/insulin glargine\n- Semaglutide (oral, SC)\n- Tirzepatide (dual GIP/GLP-1 receptor agonist)\n\nFDA-approved GLP-1 agonists for weight loss include:\n- Semaglutide SC\n- Liraglutide SC\n\nThe FDA approved the first GLP-1RA exenatide in 2005. The oral semaglutide tablet was approved by the FDA in 2019. According to ADA, the combination of basal insulin and GLP-1RA demonstrates potent glucose-lowering effects while minimizing weight gain and reducing the risk of hypoglycemia compared to intensified insulin regimens. The American Diabetes Association guidelines state metformin is the initial first-line therapy for patients diagnosed with type 2 diabetes. If a patient is intolerant to metformin or metformin is contraindicated, a GLP-1RA should be introduced as part of their medication regimen.",
+  "section": "FDA Approvals and Indications",
+  "topics": [
+    "FDA approved medications",
+    "treatment guidelines"
+  ],
+  "boundary_type": "section_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "FDA approval status",
+            "administration routes"
+          ],
+          "knowledge": [
+            "GLP-1 receptor agonists",
+            "FDA approval timeline",
+            "medication combinations",
+            "first-line therapy guidelines"
+          ],
+          "skills": [
+            "medication prescribing",
+            "guideline interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "outpatient medical weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.9",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "diabetes management",
+            "medication selection for comorbidities"
+          ],
+          "knowledge": [
+            "diabetes treatment guidelines",
+            "combination therapy approaches"
+          ],
+          "skills": [
+            "comorbidity management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based vignettes",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "management of obesity with type 2 diabetes"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "guideline implementation"
+          ],
+          "knowledge": [
+            "ADA guidelines",
+            "FDA approval process"
+          ],
+          "skills": [
+            "evidence-based practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "clinical decision-making"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> C.5",
+      "B.9 -> C.5"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "diabetes management principles",
+      "clinical guideline interpretation"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "matching",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "FDA approval status",
+            "administration routes"
+          ],
+          "knowledge": [
+            "GLP-1 receptor agonists",
+            "FDA approval timeline",
+            "medication combinations",
+            "first-line therapy guidelines"
+          ],
+          "skills": [
+            "medication prescribing",
+            "guideline interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "case-based vignettes",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diabetes management",
+            "medication selection for comorbidities"
+          ],
+          "knowledge": [
+            "diabetes treatment guidelines",
+            "combination therapy approaches"
+          ],
+          "skills": [
+            "comorbidity management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

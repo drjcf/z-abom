@@ -1,0 +1,185 @@
+{
+  "doc_id": "Sleeve Gastrectomy - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Indications and Contraindications\nThe indications for sleeve gastrectomy are mainly for bariatric procedures. The classic criteria for a patient to be a candidate for any bariatric surgery are:\n1) BMI greater than or equal to 40 or BMI greater than or equal to 35 with at least one obesity-related comorbid conditions (hypertension, diabetes mellitus, or severely limiting musculoskeletal issues)\n2) Unsuccessful nonoperative weight loss attempts\n3) Mental health clearance\n4) No medical contraindication to surgery\n\nRecent updates have included patients with a BMI of 30-35 with uncontrollable type 2 diabetes or metabolic syndrome as an indication for a laparoscopic sleeve gastrectomy.\n\nAbsolute contraindications include the inability to tolerate general anesthesia, uncontrollable coagulopathy, and a severe psychiatric illness.\nRelative contraindications are Barrett esophagus and severe gastroesophageal reflux disease.\n\nEquipment\nThe basic laparoscopic equipment required includes:\n- Insufflation with CO2 gas\n- Surgical drapes\n- Monitors\n- Laparoscopic instruments\n- Electrocautery\n- Longer trocars and instruments for thicker abdominal walls\n- Three 5 mm trocars and one 15 mm trocar\n- Liver retractor\n- 5 mm 30-degree angled laparoscope\n- Endoscopic linear stapler\n- 32-40 French bougie\n- Flexible endoscope\n- Laparoscopic energy device",
+  "section": "Indications, Contraindications, and Equipment",
+  "topics": [
+    "surgical criteria",
+    "equipment needs",
+    "contraindications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "patient selection",
+            "contraindications",
+            "technical requirements"
+          ],
+          "knowledge": [
+            "BMI criteria",
+            "comorbidity requirements",
+            "absolute/relative contraindications",
+            "surgical equipment needs"
+          ],
+          "skills": [
+            "surgical planning",
+            "patient selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "severity assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds",
+            "obesity-related comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "diabetes",
+            "hypertension",
+            "musculoskeletal issues"
+          ],
+          "skills": [
+            "medical clearance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pre-surgical screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> A.10",
+      "B.7 -> A.12",
+      "A.10 -> A.12"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity-related comorbidities",
+      "surgical principles",
+      "medical contraindications assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "patient selection",
+            "contraindications",
+            "technical requirements"
+          ],
+          "knowledge": [
+            "BMI criteria",
+            "comorbidity requirements",
+            "absolute/relative contraindications",
+            "surgical equipment needs"
+          ],
+          "skills": [
+            "surgical planning",
+            "patient selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "severity assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds",
+            "obesity-related comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "diabetes",
+            "hypertension",
+            "musculoskeletal issues"
+          ],
+          "skills": [
+            "medical clearance"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

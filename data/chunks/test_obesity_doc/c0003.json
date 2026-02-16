@@ -1,0 +1,200 @@
+{
+  "doc_id": "test_obesity_doc",
+  "chunk_index": 3,
+  "content": "Bariatric Surgery\nRoux-en-Y gastric bypass\nSleeve gastrectomy\nAdjustable gastric banding",
+  "section": "Bariatric Surgery",
+  "topics": [
+    "surgical interventions",
+    "weight loss surgery"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 1.0,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "patient selection",
+            "referral process"
+          ],
+          "knowledge": [
+            "Roux-en-Y gastric bypass procedure",
+            "sleeve gastrectomy technique",
+            "adjustable gastric banding principles",
+            "surgical indications and contraindications"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "patient education",
+            "referral management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette",
+            "surgical selection scenarios"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "bariatric surgery centers, surgical consultation"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "post-surgical complications",
+            "management strategies"
+          ],
+          "knowledge": [
+            "surgical complications",
+            "nutritional deficiencies",
+            "dumping syndrome"
+          ],
+          "skills": [
+            "complication recognition",
+            "post-surgical monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "complication management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical follow-up care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "surgical candidacy assessment"
+          ],
+          "knowledge": [
+            "BMI criteria for surgery",
+            "comorbidity assessment"
+          ],
+          "skills": [
+            "risk stratification",
+            "surgical eligibility determination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "patient selection vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent (select cases)"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "A.10 -> B.7",
+      "B.2 -> B.7",
+      "B.4 -> B.7"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "obesity pathophysiology understanding",
+      "basic surgical principles",
+      "nutritional assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette",
+          "surgical selection scenarios"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "patient selection",
+            "referral process"
+          ],
+          "knowledge": [
+            "Roux-en-Y gastric bypass procedure",
+            "sleeve gastrectomy technique",
+            "adjustable gastric banding principles",
+            "surgical indications and contraindications"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "patient education",
+            "referral management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "complication management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "post-surgical complications",
+            "management strategies"
+          ],
+          "knowledge": [
+            "surgical complications",
+            "nutritional deficiencies",
+            "dumping syndrome"
+          ],
+          "skills": [
+            "complication recognition",
+            "post-surgical monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "patient selection vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "surgical candidacy assessment"
+          ],
+          "knowledge": [
+            "BMI criteria for surgery",
+            "comorbidity assessment"
+          ],
+          "skills": [
+            "risk stratification",
+            "surgical eligibility determination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 35
+  }
+}

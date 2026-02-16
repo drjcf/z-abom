@@ -1,0 +1,187 @@
+{
+  "doc_id": "Bariatric Surgery Preoperative Assessment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function\nBody mass index (BMI) is a widely used screening tool to assess weight status. Obesity in adults is typically defined as a BMI \u226530. It is further categorized into different classes based on increasing intervals of BMI: class 1 obesity ranges from 30 to 34.9, class 2 obesity ranges from 35 to 39.9, and class 3 obesity, or severe obesity, is defined as a BMI \u226540. Obesity in children is defined as a sex-specific BMI \u226595th percentile and severe obesity >120th percentile.\n\nObesity is a multifactorial disease process; genetics and environment play a role in the development of obesity. Medications, diet, thyroid function, mood disorders, lifestyle, genetics, and socioeconomic status or ethnicity can influence obesity. Weight gain results from an excess of consumed calories compared to energy expended. For some individuals, creating a negative energy balance is sufficient for weight loss and maintaining a healthy BMI.\n\nThe body invokes compensatory measures when placed in a negative expenditure state, either by increasing the drive for food or altering the utilization of resources. Weight loss surgery can be considered a viable therapeutic option when dietary and lifestyle modifications alone are insufficient to manage obesity or in cases where patients have metabolic disorders.\n\nWeight loss procedures have traditionally been classified as either malabsorptive or restrictive procedures. However, this mindset is evolving along with the understanding of the physiologic mechanisms of weight loss and how weight loss procedures influence these mechanisms. According to a global survey conducted in 2014, sleeve gastrectomy emerged as the most frequently performed weight loss surgery procedure, followed by the Roux-en-Y gastric bypass and the adjustable gastric band.",
+  "section": "Function",
+  "topics": [
+    "BMI classification",
+    "obesity pathophysiology",
+    "surgical procedures"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI thresholds",
+            "obesity classification systems",
+            "pediatric vs adult criteria"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "screening and diagnosis"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "energy balance concept",
+            "genetic factors",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical options overview"
+          ],
+          "knowledge": [
+            "types of bariatric procedures",
+            "surgical indications",
+            "procedure classification"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "surgical intervention"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.11",
+      "A.11 -> B.7",
+      "A.4 -> B.7"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology",
+      "understanding of energy metabolism",
+      "surgical principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI thresholds",
+            "obesity classification systems",
+            "pediatric vs adult criteria"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "multifactorial etiology",
+            "energy balance concept",
+            "genetic factors",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "matching"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "surgical options overview"
+          ],
+          "knowledge": [
+            "types of bariatric procedures",
+            "surgical indications",
+            "procedure classification"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

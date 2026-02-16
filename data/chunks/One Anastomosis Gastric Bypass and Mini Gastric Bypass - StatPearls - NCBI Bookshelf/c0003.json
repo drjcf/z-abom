@@ -1,0 +1,183 @@
+{
+  "doc_id": "One Anastomosis Gastric Bypass and Mini Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Anatomy and Physiology\nAnatomy of the Stomach\nLocated in the upper abdomen, below the diaphragm, and to the left of the midline, the stomach is positioned between the esophagus and the duodenum of the small intestine and comprises 5 regions:\n\nThe cardia is the entry point for food from the esophagus into the stomach, lying just distal to the gastroesophageal junction.\nThe fundus is a dome-shaped region above and to the left of the cardia.\nThe body is the largest portion of the stomach that connects to the fundus; the body of the stomach lies below the fundus and abuts the left diaphragm.\nThe antrum is the lower part of the stomach connecting to the stomach body which holds partially digested food until it is ready to move into the small intestine.\nThe pylorus is the funnel-shaped region connecting the stomach to the duodenum. The pyloric antrum connects to the stomach's body, leading to the narrower pyloric canal, which further connects to the duodenum. The smooth muscle pyloric sphincter regulates stomach emptying.\n\nThe stomach's lesser curvature lies beneath the medial segments of the liver and includes the incisura angularis, or angular incisure, which is identified as the junction of the vertical and horizontal axes of the lesser curvature; this marks the transition of the body to antrum. The greater curvature is the long left lateral border of the stomach from the fundus to the pylorus, which is connected to the greater omentum. The left border of the intraabdominal esophagus and the fundus meet at an acute angle termed the \"angle of His.\" Posterior to the stomach lies the lesser sac, which is a potential space anterior to the pancreas and bordered by the splenic artery, spleen, left kidney, and transverse mesocolon.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "stomach anatomy",
+    "anatomical landmarks"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "anatomical considerations for surgery"
+          ],
+          "knowledge": [
+            "gastric anatomy",
+            "anatomical landmarks",
+            "stomach regions",
+            "surrounding structures"
+          ],
+          "skills": [
+            "surgical anatomy interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "anatomical diagrams",
+            "surgical vignettes"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "bariatric surgery planning and complications"
+      },
+      {
+        "task_id": "B.6",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "anatomical considerations for endoscopic procedures"
+          ],
+          "knowledge": [
+            "gastric anatomy for device placement",
+            "anatomical landmarks for endoscopic procedures"
+          ],
+          "skills": [
+            "endoscopic anatomy interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "procedure-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "endoscopic obesity interventions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "anatomical basis of complications"
+          ],
+          "knowledge": [
+            "anatomical relationships",
+            "potential spaces",
+            "adjacent organ relationships"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical vignettes",
+            "complication scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "post-procedure complications"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.6 -> B.8",
+      "B.7 -> B.6"
+    ],
+    "prerequisites": [
+      "basic anatomy knowledge",
+      "surgical principles",
+      "endoscopic procedure principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "anatomical diagrams",
+          "surgical vignettes"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "steps": [
+            "anatomical considerations for surgery"
+          ],
+          "knowledge": [
+            "gastric anatomy",
+            "anatomical landmarks",
+            "stomach regions",
+            "surrounding structures"
+          ],
+          "skills": [
+            "surgical anatomy interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ",
+          "procedure-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "anatomical considerations for endoscopic procedures"
+          ],
+          "knowledge": [
+            "gastric anatomy for device placement",
+            "anatomical landmarks for endoscopic procedures"
+          ],
+          "skills": [
+            "endoscopic anatomy interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "clinical vignettes",
+          "complication scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "anatomical basis of complications"
+          ],
+          "knowledge": [
+            "anatomical relationships",
+            "potential spaces",
+            "adjacent organ relationships"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

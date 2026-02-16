@@ -1,0 +1,180 @@
+{
+  "doc_id": "Physiology, Appetite And Weight Regulation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Organ Systems Involved\nThe nervous and endocrine systems are the most important regulators of body weight. Their actions influence food-seeking behavior, physical activity, digestion, and nutrient metabolism.\n\nCortico-Limbic System\nThe cortico-limbic system houses the reward centers. This region is an important target in the pharmacologic treatment of obesity.\n\nFrontal and Prefrontal Cortex\nThe frontal and prefrontal cortical regions regulate eating control and food choices. These areas modulate food-seeking behavior aided by the sensory, limbic, and autonomic nervous systems. Evidence also links the right prefrontal cortex with spontaneous physical activity. Conversely, physical activity can increase the size of this area. The right prefrontal cortex is vital in long-term decision-making and judgment. Injuries in this region may explain poor food choices and non-adherence to weight control interventions. Stress signals from this region also activate the hypothalamus-pituitary-adrenal axis, causing hypersecretion of cortisol that contributes to obesity. Rodent studies implicate the prefrontal cortex as the site of leptin's effect on appetite.\n\nFrontal and prefrontal injuries cause appetite disturbances including:\n- Overactivity of the right frontal lobe in right frontal lobe epilepsy leads to anorexia\n- Gourmand syndrome from right frontal cortical damage\n- Right frontal atrophy linked to hyperphagia and weight gain\n- Left frontal atrophy associated with weight loss\n- Klein-Levin syndrome with hypoperfusion of the right frontal lobe",
+  "section": "Organ Systems and Cortico-Limbic System",
+  "topics": [
+    "neural control",
+    "appetite regulation",
+    "brain anatomy"
+  ],
+  "boundary_type": "anatomical_system",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding neurological basis",
+            "evaluating endocrine factors"
+          ],
+          "knowledge": [
+            "cortico-limbic system role",
+            "frontal/prefrontal cortex function",
+            "neurological causes of weight dysregulation"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "neurological assessment in obesity"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying neurological complications"
+          ],
+          "knowledge": [
+            "frontal lobe syndromes",
+            "neurological complications",
+            "stress-related cortisol effects"
+          ],
+          "skills": [
+            "recognizing neurological complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty referral decision-making"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding medication targets"
+          ],
+          "knowledge": [
+            "cortico-limbic system as drug target",
+            "leptin mechanisms"
+          ],
+          "skills": [
+            "pharmacotherapy selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "medication selection"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> B.5",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic neuroanatomy knowledge",
+      "understanding of endocrine system",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "understanding neurological basis",
+            "evaluating endocrine factors"
+          ],
+          "knowledge": [
+            "cortico-limbic system role",
+            "frontal/prefrontal cortex function",
+            "neurological causes of weight dysregulation"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying neurological complications"
+          ],
+          "knowledge": [
+            "frontal lobe syndromes",
+            "neurological complications",
+            "stress-related cortisol effects"
+          ],
+          "skills": [
+            "recognizing neurological complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "understanding medication targets"
+          ],
+          "knowledge": [
+            "cortico-limbic system as drug target",
+            "leptin mechanisms"
+          ],
+          "skills": [
+            "pharmacotherapy selection"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

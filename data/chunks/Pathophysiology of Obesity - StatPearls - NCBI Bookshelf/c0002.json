@@ -1,0 +1,186 @@
+{
+  "doc_id": "Pathophysiology of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Issues of Concern\nObesity: An Immune Disease?\nObesity is a state of malnutrition by excess that leads to defective immune function. Excess body fat is associated with changes in leukocyte count, such as monocyte, lymphocyte, and neutrophil counts, but lower B- and T-cell mitogen-induced proliferation. Based on current research, it is too early to say that an altered immune system underlies the onset of obesity. Most of the studies showed that immune dysfunction involves obesity-associated alterations like inflammation and insulin resistance. Macrophage aggregates grew larger with increasing degrees of obesity, similar to those observed in other inflammatory conditions, leading to the idea that macrophage aggregate could explain the obesity-related inflammatory state to a certain extent. There are 2 types of phenotypic macrophages described that have been related to obesity: M1 (classically activated) acts as a pro-inflammatory, and M2 (alternatively activated) acts as an anti-inflammatory. In obesity, there is a switch from M2 to M1 phenotype, which is pro-inflammatory. Furthermore, most of the research findings showed the lack of M2 phenotype correlated to obesity and inflammation.",
+  "section": "Obesity as an Immune Disease",
+  "topics": [
+    "immune system",
+    "inflammation",
+    "macrophages"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic understanding of immune system"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "immune system involvement"
+          ],
+          "knowledge": [
+            "immune dysfunction in obesity",
+            "macrophage phenotypes",
+            "inflammatory mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "understanding obesity pathophysiology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "inflammation assessment"
+          ],
+          "knowledge": [
+            "inflammatory markers",
+            "immune system alterations",
+            "relationship to insulin resistance"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "evaluation of obesity complications"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "immune markers assessment"
+          ],
+          "knowledge": [
+            "leukocyte count changes",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic immunology knowledge",
+      "understanding of inflammatory processes",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "immune system involvement"
+          ],
+          "knowledge": [
+            "immune dysfunction in obesity",
+            "macrophage phenotypes",
+            "inflammatory mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "inflammation assessment"
+          ],
+          "knowledge": [
+            "inflammatory markers",
+            "immune system alterations",
+            "relationship to insulin resistance"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "immune markers assessment"
+          ],
+          "knowledge": [
+            "leukocyte count changes",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

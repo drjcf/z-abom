@@ -1,0 +1,194 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part05",
+  "chunk_index": 4,
+  "content": "Anti-Obesity Drugs in Development:\n\n1. Oral GLP-1 Receptor Agonists\n- Oral semaglutide approved for type 2 diabetes\n- New formulations like Orforglipron\n\n2. GIP Receptor Agonists\n- Incretin-based therapy\n- Combined with other incretin targets\n- Example: tirzepatide (GIP/GLP-1 RA)\n\n3. Oxyntomodulin Agents\n- Dual GLP-1 RA and glucagon receptor agonists\n- Effects on hunger, satiety, metabolism\n\n4. GOAT Inhibitors\n- Ghrelin antagonism\n- Being evaluated for Prader-Willi syndrome\n\n5. Advanced Therapeutic Approaches:\n- Activin Type II Receptor Antagonists\n- Gallic Acid derivatives\n- Fibroblast growth factor-21 analogues\n- Various tissue-specific targeting agents",
+  "section": "Investigational Therapies",
+  "topics": [
+    "drug development",
+    "new therapeutic agents"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.95,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "drug selection",
+            "mechanism understanding"
+          ],
+          "knowledge": [
+            "emerging pharmacotherapy options",
+            "drug mechanisms of action",
+            "incretin-based therapies",
+            "novel therapeutic targets"
+          ],
+          "skills": [
+            "evaluating new medication options",
+            "understanding drug development pipeline"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "mechanism-based questions",
+            "drug comparison vignettes"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "outpatient obesity management"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "evaluating new evidence",
+            "applying research findings"
+          ],
+          "knowledge": [
+            "drug development pipeline",
+            "emerging therapeutic approaches"
+          ],
+          "skills": [
+            "critical evaluation of new treatments",
+            "staying current with research"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "research interpretation questions"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.9",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection for complex cases"
+          ],
+          "knowledge": [
+            "special population considerations",
+            "complex obesity management"
+          ],
+          "skills": [
+            "treatment selection",
+            "risk-benefit assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "complex case vignettes",
+            "treatment selection scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "complex obesity cases"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "patients with type 2 diabetes",
+      "Prader-Willi syndrome patients"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> C.5",
+      "B.9 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pharmacology knowledge",
+      "understanding of incretin biology",
+      "knowledge of current anti-obesity medications",
+      "research interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "mechanism-based questions",
+          "drug comparison vignettes"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "drug selection",
+            "mechanism understanding"
+          ],
+          "knowledge": [
+            "emerging pharmacotherapy options",
+            "drug mechanisms of action",
+            "incretin-based therapies",
+            "novel therapeutic targets"
+          ],
+          "skills": [
+            "evaluating new medication options",
+            "understanding drug development pipeline"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "research interpretation questions"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "evaluating new evidence",
+            "applying research findings"
+          ],
+          "knowledge": [
+            "drug development pipeline",
+            "emerging therapeutic approaches"
+          ],
+          "skills": [
+            "critical evaluation of new treatments",
+            "staying current with research"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "complex case vignettes",
+          "treatment selection scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection for complex cases"
+          ],
+          "knowledge": [
+            "special population considerations",
+            "complex obesity management"
+          ],
+          "skills": [
+            "treatment selection",
+            "risk-benefit assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

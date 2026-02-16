@@ -1,0 +1,190 @@
+{
+  "doc_id": "Physiology, Body Mass Index - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Issues of Concern:\nBMI has several limitations in its utility as a measure of body composition and health risk:\n- Does not directly calculate body fat percentage\n- Overestimates body fat in those with lean body mass\n- Underestimates excess body fat in some populations\n- Cannot account for abdominal (visceral) obesity\n- Limited value in evaluating people of short stature\n- Does not account for gender differences\n- Poor sensitivity in identifying obesity (49% for women and 36% for men)\n- Different implications for elderly populations where being overweight may not increase mortality risk\n- Not useful for critically ill populations due to weight fluctuations\n- Requires modified cutoff points for Asian populations due to different body composition and cardiovascular risk factors at lower BMI values",
+  "section": "Issues of Concern",
+  "topics": [
+    "BMI limitations",
+    "special populations",
+    "measurement accuracy"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "BMI definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "measurement interpretation",
+            "limitations assessment"
+          ],
+          "knowledge": [
+            "BMI calculation methods",
+            "BMI limitations",
+            "population-specific considerations",
+            "anthropometric measurement validity"
+          ],
+          "skills": [
+            "critical evaluation of anthropometric measures",
+            "population-specific adjustment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.5",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "body fat distribution",
+            "lean mass considerations",
+            "visceral obesity assessment"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "interpretation questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty clinics, research settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity severity markers",
+            "population-specific risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical vignettes"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "risk assessment settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "Asian populations",
+      "critically ill",
+      "athletes/high muscle mass individuals"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.5",
+      "A.4 -> A.10",
+      "A.5 -> A.10"
+    ],
+    "prerequisites": [
+      "basic anthropometric measurement knowledge",
+      "understanding of body composition principles",
+      "population-specific health risk factors"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "measurement interpretation",
+            "limitations assessment"
+          ],
+          "knowledge": [
+            "BMI calculation methods",
+            "BMI limitations",
+            "population-specific considerations",
+            "anthropometric measurement validity"
+          ],
+          "skills": [
+            "critical evaluation of anthropometric measures",
+            "population-specific adjustment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "interpretation questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "body fat distribution",
+            "lean mass considerations",
+            "visceral obesity assessment"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "clinical vignettes"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity severity markers",
+            "population-specific risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

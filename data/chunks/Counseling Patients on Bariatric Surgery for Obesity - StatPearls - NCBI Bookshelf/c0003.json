@@ -1,0 +1,239 @@
+{
+  "doc_id": "Counseling Patients on Bariatric Surgery for Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "CLINICAL OUTCOMES AND SIGNIFICANCE:\nOver 250,000 bariatric surgeries occur annually in the USA, showing improved outcomes versus medical treatment alone. Notable impacts include:\n\n1. Type 2 Diabetes Management:\n- Potential resolution in 78.1% of patients\n- Sustained improvement unlike temporary LCD results\n- Average 55% excess weight loss\n\n2. Safety Profile:\n- Low hospital mortality (0.07%)\n- 3.1% morbidity rate\n- Common complications: postoperative vomiting, atelectasis/pneumonia, fever/infection, electrolyte imbalance\n\n3. Condition Improvements:\n- Cardiovascular disease reduction\n- Dyslipidemia improvement\n- OSA resolution\n- Psychological health benefits\n\nBariatric surgery demonstrates significant benefits for obesity-related conditions while maintaining acceptable safety profiles. Long-term success requires ongoing monitoring, lifestyle modification, and proper patient selection.",
+  "section": "Clinical Significance",
+  "topics": [
+    "outcomes",
+    "mortality rates",
+    "complication rates",
+    "disease improvement"
+  ],
+  "boundary_type": "clinical_outcomes",
+  "context_needed": [
+    "surgical procedures",
+    "patient selection criteria"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "outcomes assessment",
+            "complication monitoring"
+          ],
+          "knowledge": [
+            "bariatric surgery outcomes",
+            "mortality rates",
+            "complication rates",
+            "weight loss expectations"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment",
+            "outcome monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "surgical referral and follow-up"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "complication identification",
+            "management"
+          ],
+          "knowledge": [
+            "post-operative complications",
+            "vomiting",
+            "electrolyte imbalance",
+            "infection risks"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "diabetes outcomes",
+            "cardiovascular impact",
+            "OSA resolution"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "comorbidity management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "long-term monitoring"
+          ],
+          "knowledge": [
+            "follow-up requirements",
+            "lifestyle modification needs"
+          ],
+          "skills": [
+            "monitoring protocols"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term follow-up care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> B.10",
+      "A.10 -> B.7"
+    ],
+    "prerequisites": [
+      "surgical principles understanding",
+      "complication management skills",
+      "patient selection criteria knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "outcomes assessment",
+            "complication monitoring"
+          ],
+          "knowledge": [
+            "bariatric surgery outcomes",
+            "mortality rates",
+            "complication rates",
+            "weight loss expectations"
+          ],
+          "skills": [
+            "patient selection",
+            "risk assessment",
+            "outcome monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication identification",
+            "management"
+          ],
+          "knowledge": [
+            "post-operative complications",
+            "vomiting",
+            "electrolyte imbalance",
+            "infection risks"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "diabetes outcomes",
+            "cardiovascular impact",
+            "OSA resolution"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "long-term monitoring"
+          ],
+          "knowledge": [
+            "follow-up requirements",
+            "lifestyle modification needs"
+          ],
+          "skills": [
+            "monitoring protocols"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

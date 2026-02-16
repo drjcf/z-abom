@@ -1,0 +1,183 @@
+{
+  "doc_id": "Bariatric Surgery Cardiac Outcomes - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Clinical Significance\nBariatric surgery demonstrates significant reduction in cardiovascular risk factors, with evidence showing superior long-term weight loss compared to nonsurgical options. With over 250,000 procedures performed annually in the United States, its impact on cardiovascular health is substantial.\n\nHeart Failure\nThe significant weight loss after bariatric surgery positively impacts cardiac metabolism, workload, performance, and structure. Benefits include decreased left ventricular end-diastolic volume, left ventricular mass, left atrium diameter, and increased left ventricular ejection fraction. Patients may experience improved diastolic and systolic function and heart tissue structure.\n\nElectrocardiographic and Echocardiographic Changes\nWeight loss from bariatric surgery can cause decrease in resting heart rate and shortened corrected QT interval. ECGs show rightward axis shift, fewer signs of hypertrophy, lower QRS voltage, and less T wave flattening. Echocardiographic assessments at 6 months post-surgery indicate significant reduction in left ventricular dimensions and mass with increased E/A ratio.",
+  "section": "Clinical Outcomes",
+  "topics": [
+    "cardiovascular benefits",
+    "cardiac function",
+    "ECG changes"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "interpret ECG changes",
+            "interpret echocardiogram findings"
+          ],
+          "knowledge": [
+            "cardiac structural changes post-bariatric surgery",
+            "ECG pattern changes in obesity",
+            "echocardiographic parameters"
+          ],
+          "skills": [
+            "ECG interpretation",
+            "echocardiogram interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "cardiology assessment in bariatric patients"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "cardiovascular risk factors",
+            "cardiac structural changes in obesity"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complications assessment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.85,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understand outcomes of bariatric surgery"
+          ],
+          "knowledge": [
+            "cardiovascular benefits of bariatric surgery",
+            "post-surgical cardiac changes",
+            "procedure volumes and impact"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "evidence-based vignette"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "bariatric surgery referral and follow-up"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.7 -> A.10",
+      "A.10 -> B.7",
+      "B.7 -> B.8"
+    ],
+    "prerequisites": [
+      "basic cardiology knowledge",
+      "ECG interpretation skills",
+      "understanding of cardiac imaging"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "interpret ECG changes",
+            "interpret echocardiogram findings"
+          ],
+          "knowledge": [
+            "cardiac structural changes post-bariatric surgery",
+            "ECG pattern changes in obesity",
+            "echocardiographic parameters"
+          ],
+          "skills": [
+            "ECG interpretation",
+            "echocardiogram interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "cardiovascular risk factors",
+            "cardiac structural changes in obesity"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "evidence-based vignette"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "understand outcomes of bariatric surgery"
+          ],
+          "knowledge": [
+            "cardiovascular benefits of bariatric surgery",
+            "post-surgical cardiac changes",
+            "procedure volumes and impact"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

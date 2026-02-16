@@ -1,0 +1,237 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part03",
+  "chunk_index": 0,
+  "content": "Abbreviations\nADHD = Attention de\ufb01cit hyperactivity disorder\nALT = alanine aminotransferase\nBMI = body mass index\nCHO = carbohydrate\nCV = cardiovascular\nFH = Familial Hypercholesterolemia\nKD = ketogenic diet\nLDL = low density lipoprotein\nLGI = low glycemic index\nMASLD = Metabolic dysfunction-associated steatotic liver disease\nMUFA = Monounsaturated fatty acids\nNNS = nonnutritive sweeteners\nPUFA = Polyunsaturated fatty acids\nRCT = randomized control trial\nREE = resting energy expenditure\nSGA = Second generation antipsychotics",
+  "section": "Abbreviations",
+  "topics": [
+    "medical terminology",
+    "definitions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "liver function tests (ALT)",
+            "lipid panels (LDL)"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "laboratory medicine"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "ketogenic diet",
+            "low glycemic index",
+            "MUFA",
+            "PUFA",
+            "carbohydrates",
+            "nonnutritive sweeteners"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "nutrition counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "BMI calculation and interpretation"
+          ],
+          "skills": [
+            "anthropometric measurement"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "general clinical assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ADHD",
+            "FH",
+            "MASLD",
+            "SGA-related conditions"
+          ],
+          "skills": [
+            "diagnosis of comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignettes"
+          ],
+          "cognitive_level": "Analyze, Evaluate"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "B.2 -> B.4",
+      "A.4 -> A.10"
+    ],
+    "prerequisites": [
+      "basic medical terminology",
+      "understanding of metabolic processes",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "steps": [
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "liver function tests (ALT)",
+            "lipid panels (LDL)"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "BMI calculation and interpretation"
+          ],
+          "skills": [
+            "anthropometric measurement"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "ketogenic diet",
+            "low glycemic index",
+            "MUFA",
+            "PUFA",
+            "carbohydrates",
+            "nonnutritive sweeteners"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical vignettes"
+        ],
+        "cognitive_level": "Analyze, Evaluate",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ADHD",
+            "FH",
+            "MASLD",
+            "SGA-related conditions"
+          ],
+          "skills": [
+            "diagnosis of comorbidities"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

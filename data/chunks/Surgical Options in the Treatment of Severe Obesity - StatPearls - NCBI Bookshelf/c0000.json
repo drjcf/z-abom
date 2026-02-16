@@ -1,0 +1,175 @@
+{
+  "doc_id": "Surgical Options in the Treatment of Severe Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nSurgical Options in the Treatment of Severe Obesity\nAuthors\nKaitlyn Crossan ; Amy J. Sheer.\nAffiliations\nMcLaren Greater Lansing\nUniversity of FLorida\nLast Update: February 9, 2023.\n\nContinuing Education Activity\nObesity is a worldwide pandemic, resulting in comorbidities, socioeconomic costs, and reduced quality of life. Severe obesity, those with a BMI over 40 kg/m2, is an indication for a patient to undergo bariatric surgery. Main surgical procedures performed have elements of restriction, malabsorption, or a combination of both mechanisms. This activity reviews the evaluation and surgical treatment of severe obesity and highlights the role of the interprofessional team in evaluating and treating this condition.\n\nObjectives:\nIdentify the requirements for a patient to undergo bariatric surgery.\nEvaluate the bariatric surgeries indicated for severe obesity endorsed by the American Society of Metabolic and Bariatric Surgeons.\nAssess the risks and benefits of bariatric surgery.\nAccess free multiple choice questions on this topic.",
+  "section": "Document Header and Objectives",
+  "topics": [
+    "document metadata",
+    "learning objectives",
+    "overview"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "patient selection",
+            "surgical options evaluation"
+          ],
+          "knowledge": [
+            "BMI criteria for surgery",
+            "bariatric surgery types",
+            "mechanisms of action (restriction/malabsorption)"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "surgical referral setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI assessment",
+            "severity classification"
+          ],
+          "knowledge": [
+            "severe obesity criteria (BMI >40)",
+            "obesity-related comorbidities"
+          ],
+          "skills": [
+            "severity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity evaluation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "role of interprofessional team in bariatric care"
+          ],
+          "skills": [
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "bariatric care team setting"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of BMI classification",
+      "basic surgical principles",
+      "knowledge of obesity complications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "patient selection",
+            "surgical options evaluation"
+          ],
+          "knowledge": [
+            "BMI criteria for surgery",
+            "bariatric surgery types",
+            "mechanisms of action (restriction/malabsorption)"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI assessment",
+            "severity classification"
+          ],
+          "knowledge": [
+            "severe obesity criteria (BMI >40)",
+            "obesity-related comorbidities"
+          ],
+          "skills": [
+            "severity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "role of interprofessional team in bariatric care"
+          ],
+          "skills": [
+            "team coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

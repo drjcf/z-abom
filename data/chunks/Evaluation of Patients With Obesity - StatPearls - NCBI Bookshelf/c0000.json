@@ -1,0 +1,247 @@
+{
+  "doc_id": "Evaluation of Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nEvaluation of Patients With Obesity\n\nContinuing Education Activity\nObesity is a significant health concern worldwide because it is a risk factor for many diseases like diabetes, hypertension, cardiovascular disease, and cancers. A complex interplay of genetic changes, environmental influence, biological and behavioral factors precede obesity. Therefore, the management involves a multidisciplinary approach in which lifestyle modification plays a considerable role.\n\nObjectives:\n- Review the risk factors for developing obesity.\n- Explain the common physical exam findings associated with obesity.\n- Describe the pathophysiology of hypertension in obesity.\n- Identify the indications for bariatric surgery.",
+  "section": "Front Matter and Objectives",
+  "topics": [
+    "course overview",
+    "learning objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify risk factors",
+            "understand pathophysiology"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "environmental factors",
+            "biological factors",
+            "behavioral factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "general obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "assess comorbidities"
+          ],
+          "knowledge": [
+            "hypertension pathophysiology",
+            "diabetes",
+            "cardiovascular disease",
+            "cancer risks"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical examination"
+          ],
+          "knowledge": [
+            "common physical findings in obesity"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient assessment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify surgical candidates"
+          ],
+          "knowledge": [
+            "bariatric surgery indications"
+          ],
+          "skills": [
+            "patient selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical referral"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "multidisciplinary approach"
+          ],
+          "knowledge": [
+            "team-based care principles"
+          ],
+          "skills": [
+            "collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "comprehensive care delivery"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.7",
+      "A.3 -> A.12"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "physical examination skills",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify risk factors",
+            "understand pathophysiology"
+          ],
+          "knowledge": [
+            "genetic factors",
+            "environmental factors",
+            "biological factors",
+            "behavioral factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical examination"
+          ],
+          "knowledge": [
+            "common physical findings in obesity"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "assess comorbidities"
+          ],
+          "knowledge": [
+            "hypertension pathophysiology",
+            "diabetes",
+            "cardiovascular disease",
+            "cancer risks"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify surgical candidates"
+          ],
+          "knowledge": [
+            "bariatric surgery indications"
+          ],
+          "skills": [
+            "patient selection"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

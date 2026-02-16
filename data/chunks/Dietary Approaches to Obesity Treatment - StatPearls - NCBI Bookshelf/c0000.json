@@ -1,0 +1,166 @@
+{
+  "doc_id": "Dietary Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nDietary Approaches to Obesity Treatment\n\nContinuing Education Activity\nObesity is an emerging epidemic in the modern world, and lifestyle modification remains the first line of therapy for weight management. Dietary intervention is an essential part of lifestyle modification. More than a dozen diets propagated for weight loss, and no single diet can be universally applied to every patient. Diet has to be tailored according to affordability, comorbidities, food preferences, and cultural factors.\n\nObjectives:\nIdentify factors for why diet is the main focus of obesity treatment.\nOutline different diets for weight loss.\nSummarize differences in weight loss achieved with different types of diet.\nExplain additional benefits of each diet apart from weight loss.",
+  "section": "Introduction",
+  "topics": [
+    "course overview",
+    "learning objectives"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diet selection",
+            "diet customization"
+          ],
+          "knowledge": [
+            "various diet types",
+            "diet effectiveness",
+            "personalization factors",
+            "cultural considerations"
+          ],
+          "skills": [
+            "diet counseling",
+            "patient-specific diet selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient engagement"
+          ],
+          "knowledge": [
+            "lifestyle modification principles",
+            "patient-centered approach"
+          ],
+          "skills": [
+            "shared decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial obesity consultation"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "lifestyle modification"
+          ],
+          "knowledge": [
+            "behavioral aspects of diet adherence"
+          ],
+          "skills": [
+            "lifestyle counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "ongoing obesity management"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.4",
+      "B.1 -> B.2",
+      "B.2 -> B.10"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "counseling skills",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "Case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "diet selection",
+            "diet customization"
+          ],
+          "knowledge": [
+            "various diet types",
+            "diet effectiveness",
+            "personalization factors",
+            "cultural considerations"
+          ],
+          "skills": [
+            "diet counseling",
+            "patient-specific diet selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient engagement"
+          ],
+          "knowledge": [
+            "lifestyle modification principles",
+            "patient-centered approach"
+          ],
+          "skills": [
+            "shared decision making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

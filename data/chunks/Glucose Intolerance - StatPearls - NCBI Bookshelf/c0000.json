@@ -1,0 +1,186 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nGlucose Intolerance\n\nContinuing Education Activity\nGlucose intolerance (GI) is a metabolic condition that results from hyperglycemia. It can be defined as dysglycemia that includes both prediabetes and diabetes. This activity illustrates the evaluation and management of glucose intolerance and explains the role of the interprofessional team in improving care for patients with this condition.\n\nObjectives:\nReview the epidemiology of glucose intolerance.\nDescribe the pathophysiology of glucose intolerance.\nOutline the use of fasting plasma glucose, two-hour oral glucose tolerance test and the glycated hemoglobin in the evaluation of glucose intolerance.\nExplain the importance of collaboration and communication among the interprofessional team members to educate the patients on lifestyle modifications and adherence to medication to improve outcomes for those with glucose intolerance.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "definition",
+    "educational objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ordering glucose tests",
+            "interpreting glycemic parameters"
+          ],
+          "knowledge": [
+            "fasting plasma glucose",
+            "oral glucose tolerance test",
+            "glycated hemoglobin",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "lab test interpretation",
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "metabolic assessment, diabetes screening"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosing metabolic conditions"
+          ],
+          "knowledge": [
+            "glucose intolerance",
+            "prediabetes",
+            "diabetes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "condition recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "metabolic complications"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care coordination"
+          ],
+          "skills": [
+            "communication",
+            "team-based care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "collaborative care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> B.8",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "metabolic physiology understanding",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "ordering glucose tests",
+            "interpreting glycemic parameters"
+          ],
+          "knowledge": [
+            "fasting plasma glucose",
+            "oral glucose tolerance test",
+            "glycated hemoglobin",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "lab test interpretation",
+            "diagnostic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosing metabolic conditions"
+          ],
+          "knowledge": [
+            "glucose intolerance",
+            "prediabetes",
+            "diabetes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "condition recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care coordination"
+          ],
+          "skills": [
+            "communication",
+            "team-based care"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

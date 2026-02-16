@@ -1,0 +1,242 @@
+{
+  "doc_id": "Obesity-Hypoventilation Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nObesity-Hypoventilation Syndrome\n\nContinuing Education Activity\nObesity-hypoventilation syndrome (OHS), also known as Pickwickian syndrome, is defined as the presence of alveolar hypoventilation during wakefulness. OHS is characterized by daytime hypercapnia (arterial PaCO2 >45 mmHg [5.9 kPa]). This condition is attributed to impaired ventilatory drive and altered respiratory mechanics due to excess weight (BMI >30 kg/m2) and is frequently associated with obstructive sleep apnea (OSA), in the absence of an alternative respiratory, neuromuscular, or metabolic cause. Early diagnosis of OHS is crucial, as it is a complex condition that significantly overlaps with OSA yet is distinct in its underlying pathophysiology. Diagnosis relies on clinical suspicion in individuals with obesity presenting with dyspnea, hypersomnolence, or hypoxemia.",
+  "section": "Introduction",
+  "topics": [
+    "definition",
+    "diagnostic criteria",
+    "clinical presentation"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess respiratory complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "obesity-hypoventilation syndrome",
+            "hypercapnia criteria",
+            "BMI thresholds"
+          ],
+          "skills": [
+            "recognition of respiratory complications",
+            "assessment of severity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty care, pulmonology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnose comorbidities",
+            "identify OSA overlap",
+            "assess respiratory status"
+          ],
+          "knowledge": [
+            "OHS diagnostic criteria",
+            "OSA relationship",
+            "exclusion criteria"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "interpretation of blood gases"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case vignette"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "specialty care, sleep medicine"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "recognize respiratory complications",
+            "manage OHS"
+          ],
+          "knowledge": [
+            "OHS pathophysiology",
+            "management approaches"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "acute and chronic care settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "order arterial blood gases",
+            "interpret PaCO2"
+          ],
+          "knowledge": [
+            "normal blood gas values",
+            "hypercapnia thresholds"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "laboratory interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "inpatient and outpatient settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "severely obese (BMI >30)"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.6 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of respiratory physiology",
+      "knowledge of blood gas interpretation",
+      "familiarity with sleep disorders"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess respiratory complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "obesity-hypoventilation syndrome",
+            "hypercapnia criteria",
+            "BMI thresholds"
+          ],
+          "skills": [
+            "recognition of respiratory complications",
+            "assessment of severity"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case vignette"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "diagnose comorbidities",
+            "identify OSA overlap",
+            "assess respiratory status"
+          ],
+          "knowledge": [
+            "OHS diagnostic criteria",
+            "OSA relationship",
+            "exclusion criteria"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "interpretation of blood gases"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "laboratory interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "order arterial blood gases",
+            "interpret PaCO2"
+          ],
+          "knowledge": [
+            "normal blood gas values",
+            "hypercapnia thresholds"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based MCQ",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "recognize respiratory complications",
+            "manage OHS"
+          ],
+          "knowledge": [
+            "OHS pathophysiology",
+            "management approaches"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

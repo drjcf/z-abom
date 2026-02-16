@@ -1,0 +1,233 @@
+{
+  "doc_id": "Polycystic Ovarian Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nPolycystic ovarian syndrome (PCOS) is the most common endocrine pathology in females of reproductive age worldwide. Stein and Leventhal initially described the problem in 1935. The prevalence ranges between 5% and 26%, depending on the diagnostic criteria applied. Basing the clinical diagnosis of PCOS on the presence of at least 2 of the following 3 criteria is widely accepted among specialty society guidelines: chronic anovulation, hyperandrogenism (clinical or biochemical), and polycystic ovaries. PCOS is a diagnosis of exclusion, and disorders that mimic the clinical features of PCOS must be excluded. Multiple comorbidities that are associated with PCOS include infertility, metabolic syndrome, obesity, impaired glucose tolerance, type 2 diabetes mellitus, cardiovascular disease, depression, obstructive sleep apnea (OSA), endometrial cancer, and metabolic dysfunction-associated steatotic liver disease (MASLD). Despite being a lifelong chronic metabolic condition, the response to lifestyle changes and weight loss as low as 5% has been noted to be beneficial, with the resolution of clinical symptoms and improvement in fertility outcomes.",
+  "section": "Introduction",
+  "topics": [
+    "diagnostic criteria",
+    "prevalence",
+    "comorbidities",
+    "treatment response"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "differential diagnosis",
+            "endocrine causes"
+          ],
+          "knowledge": [
+            "PCOS pathophysiology",
+            "diagnostic criteria",
+            "exclusion criteria"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "criteria application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "endocrine/reproductive medicine"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "assess complications"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "type 2 diabetes",
+            "cardiovascular disease",
+            "sleep apnea",
+            "endometrial cancer",
+            "MASLD"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multisystem evaluation"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "weight management impact"
+          ],
+          "knowledge": [
+            "5% weight loss benefits",
+            "symptom improvement"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical scenario MCQs"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "weight management outcomes"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "hyperandrogenism evaluation"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "lab interpretation scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "endocrine workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "reproductive age females",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "endocrine physiology knowledge",
+      "laboratory interpretation skills",
+      "differential diagnosis skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "differential diagnosis",
+            "endocrine causes"
+          ],
+          "knowledge": [
+            "PCOS pathophysiology",
+            "diagnostic criteria",
+            "exclusion criteria"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "criteria application"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "assess complications"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "type 2 diabetes",
+            "cardiovascular disease",
+            "sleep apnea",
+            "endometrial cancer",
+            "MASLD"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "lab interpretation scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "hyperandrogenism evaluation"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "clinical scenario MCQs"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "weight management impact"
+          ],
+          "knowledge": [
+            "5% weight loss benefits",
+            "symptom improvement"
+          ],
+          "skills": [
+            "outcome assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

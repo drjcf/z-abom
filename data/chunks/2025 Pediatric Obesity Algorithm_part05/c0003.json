@@ -1,0 +1,186 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part05",
+  "chunk_index": 3,
+  "content": "Edmonton Obesity Staging System for Pediatrics\n\nStage 1:\n\u2022 Metabolic: No metabolic abnormalities\n\u2022 Mechanical: No functional limitations\n\u2022 Mental: No psychopathology\n\u2022 Milieu: No parental, familial, or social environment concern\n\nStage 2:\n\u2022 Metabolic: Mild metabolic abnormalities (IGT, pre-hypertension, mild lipid abnormalities, mild fatty liver)\n\u2022 Mechanical: Mild bio-mechanical complications (OSA not requiring PAP, mild MSK pain, GERD)\n\u2022 Mental: Mild psychopathology, ADHD, LD, mild body image issues, occasional emotional eating, bullying\n\u2022 Milieu: Minor problems in relationships, minor limitations in caregivers support",
+  "section": "Staging System",
+  "topics": [
+    "obesity staging",
+    "clinical assessment"
+  ],
+  "boundary_type": "clinical_classification",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "staging",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "mechanical complications",
+            "mental health impacts",
+            "social/environmental factors"
+          ],
+          "skills": [
+            "staging classification",
+            "comprehensive assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette",
+            "classification exercises"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication identification"
+          ],
+          "knowledge": [
+            "IGT",
+            "fatty liver",
+            "OSA",
+            "ADHD",
+            "psychosocial complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric specialty care"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "pediatric assessment"
+          ],
+          "knowledge": [
+            "age-specific complications"
+          ],
+          "skills": [
+            "developmental assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "developmental cases"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric longitudinal care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.9",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "pediatric development knowledge",
+      "basic medical assessment skills",
+      "staging system familiarity"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette",
+          "classification exercises"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "staging",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "mechanical complications",
+            "mental health impacts",
+            "social/environmental factors"
+          ],
+          "skills": [
+            "staging classification",
+            "comprehensive assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication identification"
+          ],
+          "knowledge": [
+            "IGT",
+            "fatty liver",
+            "OSA",
+            "ADHD",
+            "psychosocial complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "developmental cases"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "pediatric assessment"
+          ],
+          "knowledge": [
+            "age-specific complications"
+          ],
+          "skills": [
+            "developmental assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

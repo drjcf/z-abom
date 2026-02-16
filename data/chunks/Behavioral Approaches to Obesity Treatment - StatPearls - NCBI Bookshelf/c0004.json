@@ -1,0 +1,154 @@
+{
+  "doc_id": "Behavioral Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Rolling With Resistance and Managing Ambivalence\nWhen we provide education, it may be met with resistance and reluctance. Patients may have internalized weight bias and feel that the clinician is judgmental and authoritative. Rolling with resistance is encouraged, where the clinician avoids arguments by reflection, reframing, shifting focus, and siding with the negative. Examples include therapeutic paradox, siding with the negative, shifting focus, and reframing. Ambivalence is defined as the uncertainty in the desire for change. Developing discrepancy involves drawing out from the patient the perception of how current behaviors match with core values or desired behaviors. This clarity guides the patient to target the maladaptive behavior and build motivation to change it. Evidence supports the efficacy of 3 constructs of motivational interviewing: Patient experience of discrepancy, change talk leads to better outcomes, and MI-inconsistent behavior is linked to worse outcomes.",
+  "section": "MI Techniques",
+  "topics": [
+    "resistance management",
+    "ambivalence",
+    "discrepancy development"
+  ],
+  "boundary_type": "clinical_technique",
+  "context_needed": [
+    "MI principles"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "motivational interviewing techniques",
+            "resistance management",
+            "ambivalence resolution"
+          ],
+          "knowledge": [
+            "resistance patterns",
+            "motivational interviewing principles",
+            "ambivalence management",
+            "evidence-based MI outcomes"
+          ],
+          "skills": [
+            "rolling with resistance",
+            "developing discrepancy",
+            "managing ambivalence",
+            "therapeutic reframing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "behavioral counseling sessions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient engagement",
+            "therapeutic alliance building"
+          ],
+          "knowledge": [
+            "patient resistance patterns",
+            "weight bias impact"
+          ],
+          "skills": [
+            "therapeutic communication",
+            "rapport building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "situation judgment"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient consultation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "B.4 -> B.2",
+      "B.4 -> B.3",
+      "B.1 -> B.4"
+    ],
+    "prerequisites": [
+      "basic counseling skills",
+      "understanding of behavioral change theories",
+      "motivational interviewing training"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "motivational interviewing techniques",
+            "resistance management",
+            "ambivalence resolution"
+          ],
+          "knowledge": [
+            "resistance patterns",
+            "motivational interviewing principles",
+            "ambivalence management",
+            "evidence-based MI outcomes"
+          ],
+          "skills": [
+            "rolling with resistance",
+            "developing discrepancy",
+            "managing ambivalence",
+            "therapeutic reframing"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "situation judgment"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient engagement",
+            "therapeutic alliance building"
+          ],
+          "knowledge": [
+            "patient resistance patterns",
+            "weight bias impact"
+          ],
+          "skills": [
+            "therapeutic communication",
+            "rapport building"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part06",
+  "chunk_index": 2,
+  "content": "BARIATRIC SURGERY: EARLY COMPLICATIONS (First 30 Days)\n\nGeneral Post-Operative Complications:\n\u2022 Nausea/vomiting\n\u2022 Dehydration\n\u2022 Wound infection\n\u2022 Cardiac dysrhythmias\n\u2022 Deep vein thrombosis/pulmonary embolism\n\u2022 Atelectasis and pneumonia\n\u2022 Pain\n\nBleeding at Surgical Site:\n\u2022 Usually within 72 hours post-op\n\u2022 Symptoms: tachycardia, hypotension, drop in hemoglobin/hematocrit, oliguria, hematochezia\n\u2022 Later bleeding (3-7 days) from erosions/ulcerations at anastomoses or staple lines\n\nLeak or Perforation:\n\u2022 Can lead to acute peritonitis\n\u2022 Technical failure within first 72 hours (ischemia up to 14 days post-op)\n\u2022 Symptoms: acute severe abdominal pain, fever, tachycardia, leukocytosis\n\u2022 Requires urgent surgical consultation even with negative imaging\n\u2022 Management: surgical exploration or endoscopic stent/drain\n\u2022 Imaging: water soluble contrast preferred",
+  "section": "Early Complications",
+  "topics": [
+    "post-operative complications",
+    "bleeding",
+    "leaks",
+    "perforations"
+  ],
+  "boundary_type": "complication_timing",
+  "context_needed": [
+    "surgery types",
+    "normal post-op course"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "early post-operative complications",
+            "surgical complication timeframes",
+            "complication warning signs"
+          ],
+          "skills": [
+            "post-surgical monitoring",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "post-bariatric surgery care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "surgical site bleeding",
+            "anastomotic leaks",
+            "general post-op complications",
+            "diagnostic criteria",
+            "management approaches"
+          ],
+          "skills": [
+            "complication assessment",
+            "emergency recognition",
+            "appropriate referral timing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "acute post-surgical care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "imaging for surgical complications",
+            "contrast study interpretation"
+          ],
+          "skills": [
+            "appropriate imaging selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image interpretation"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "diagnostic workup"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "surgical team coordination",
+            "emergency referral protocols"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.8 -> A.7",
+      "B.8 -> C.1"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "basic post-operative care principles",
+      "emergency medicine fundamentals",
+      "radiologic interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "early post-operative complications",
+            "surgical complication timeframes",
+            "complication warning signs"
+          ],
+          "skills": [
+            "post-surgical monitoring",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case vignette",
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze",
+          "Evaluate"
+        ],
+        "focus": {
+          "knowledge": [
+            "surgical site bleeding",
+            "anastomotic leaks",
+            "general post-op complications",
+            "diagnostic criteria",
+            "management approaches"
+          ],
+          "skills": [
+            "complication assessment",
+            "emergency recognition",
+            "appropriate referral timing"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "image interpretation"
+        ],
+        "cognitive_level": [
+          "Apply"
+        ],
+        "focus": {
+          "knowledge": [
+            "imaging for surgical complications",
+            "contrast study interpretation"
+          ],
+          "skills": [
+            "appropriate imaging selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Apply"
+        ],
+        "focus": {
+          "knowledge": [
+            "surgical team coordination",
+            "emergency referral protocols"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

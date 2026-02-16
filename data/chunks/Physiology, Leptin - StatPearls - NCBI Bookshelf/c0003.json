@@ -1,0 +1,191 @@
+{
+  "doc_id": "Physiology, Leptin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Clinical Significance and Pathophysiology\nLeptin deficiency or resistance is associated with dysregulation of cytokine production, increased susceptibility to infections, autoimmune disorders, malnutrition, and inflammatory responses.\n\nHypoleptinemia: Complete leptin deficiency results in the clinical phenotypes of severe obesity, impaired satiety, intensive hyperphagia, constant food-seeking behavior, recurrent bacterial infections, hyperinsulinemia, liver steatosis, dyslipidemia, and hypogonadotropic hypogonadism. These phenotypes highlight the variety of roles leptin has in the body, many not well understood and still actively under investigation. Congenital forms of hypoleptinemia result from mutations in LEP or the LR gene and are known as congenital leptin deficiencies (CLD). Acquired hypoleptinemias share some of these same phenotypes and are usually due to conditions that cause a low body weight.\n\nHyperleptinemia: Hyperleptinemia is associated with leptin resistance - specifically resistance to the anorectic and body weight-reducing effects of leptin. Hyperleptinemia and leptin resistance are components of common obesity. Evidence for this association is a direct correlation between serum leptin concentrations and body fat percentage where obese individuals had higher leptin serum levels and adipocyte LEP mRNA content compared with normal-weight individuals. Also, leptin serum levels and adipocyte LEP mRNA content fall with weight reduction.",
+  "section": "Clinical Significance",
+  "topics": [
+    "pathophysiology",
+    "clinical conditions",
+    "obesity"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "normal function"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identifying genetic causes",
+            "understanding pathophysiology"
+          ],
+          "knowledge": [
+            "leptin deficiency mechanisms",
+            "leptin resistance",
+            "congenital vs acquired causes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialty endocrine/obesity clinic"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identifying complications",
+            "understanding associations"
+          ],
+          "knowledge": [
+            "infection susceptibility",
+            "autoimmune associations",
+            "metabolic complications",
+            "endocrine disruptions"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity specialist consultation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "leptin level interpretation",
+            "relationship to body fat"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "endocrine workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.11 -> B.5"
+    ],
+    "prerequisites": [
+      "endocrine physiology knowledge",
+      "laboratory medicine principles",
+      "genetic disease concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "identifying genetic causes",
+            "understanding pathophysiology"
+          ],
+          "knowledge": [
+            "leptin deficiency mechanisms",
+            "leptin resistance",
+            "congenital vs acquired causes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identifying complications",
+            "understanding associations"
+          ],
+          "knowledge": [
+            "infection susceptibility",
+            "autoimmune associations",
+            "metabolic complications",
+            "endocrine disruptions"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "leptin level interpretation",
+            "relationship to body fat"
+          ],
+          "skills": [
+            "lab result interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "doc_id": "The Emerging Role of Bariatric Surgery in the Management of Nonalcoholic Fatty Liver Disease - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "The key histological feature of hepatosteatosis (NAFL) is macrovesicular hepatic steatosis. Macrovesicular hepatosteatosis is not unique to NAFLD and is seen in liver injury due to alcohol use and chronic infection with the hepatitis C virus. The liver biopsies of patients with NASH are characterized by hepatocyte ballooning and necrosis, Mallory hyaline bodies (eosinophilic intracytoplasmic inclusions), and neutrophilic inflammation. A mixed inflammatory infiltrate, predominantly in a lobular pattern, composed of CD4 and CD8 lymphocytes with aggregates of scattered Kupffer cells, eosinophils, and lipogranulomas may also be seen. As the disease progresses, fibrosis appears in the centrilobular region. Eventually, the hepatic acinus may be affected. The distribution of fibrosis may become irregular.",
+  "section": "Histopathology",
+  "topics": [
+    "histological features",
+    "disease progression",
+    "tissue changes"
+  ],
+  "boundary_type": "histological_features",
+  "context_needed": [
+    "NAFLD definition",
+    "NASH definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess liver complications",
+            "evaluate disease progression"
+          ],
+          "knowledge": [
+            "hepatosteatosis pathology",
+            "NAFLD/NASH features",
+            "liver fibrosis progression"
+          ],
+          "skills": [
+            "interpretation of liver histology",
+            "disease staging"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Image-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty care, hepatology consultation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diagnose liver disease",
+            "differentiate causes"
+          ],
+          "knowledge": [
+            "NAFLD vs alcoholic liver disease",
+            "hepatitis C coexistence",
+            "progressive liver disease"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "histological interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "Case-based MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "obesity specialty care, hepatology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "interpret liver biopsy findings"
+          ],
+          "knowledge": [
+            "histological markers",
+            "inflammatory patterns",
+            "fibrosis staging"
+          ],
+          "skills": [
+            "laboratory result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "Laboratory interpretation MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty diagnostic setting"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.6 -> A.10",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pathology knowledge",
+      "liver disease fundamentals",
+      "histology interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "Image-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess liver complications",
+            "evaluate disease progression"
+          ],
+          "knowledge": [
+            "hepatosteatosis pathology",
+            "NAFLD/NASH features",
+            "liver fibrosis progression"
+          ],
+          "skills": [
+            "interpretation of liver histology",
+            "disease staging"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "Case-based MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "diagnose liver disease",
+            "differentiate causes"
+          ],
+          "knowledge": [
+            "NAFLD vs alcoholic liver disease",
+            "hepatitis C coexistence",
+            "progressive liver disease"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "histological interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "Laboratory interpretation MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interpret liver biopsy findings"
+          ],
+          "knowledge": [
+            "histological markers",
+            "inflammatory patterns",
+            "fibrosis staging"
+          ],
+          "skills": [
+            "laboratory result interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

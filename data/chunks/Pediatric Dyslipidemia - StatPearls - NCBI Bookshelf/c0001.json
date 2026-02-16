@@ -1,0 +1,199 @@
+{
+  "doc_id": "Pediatric Dyslipidemia - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Dyslipidemias are defined as a group of lipoprotein abnormalities that can result in any of the following lipid abnormalities:\n- Elevated total cholesterol (TC)\n- Elevated low-density lipoprotein-cholesterol (LDL-C)\n- Elevated non-high-density lipoprotein cholesterol (HDL-C)\n- Elevated triglycerides (TG)\n- Decreased HDL-C\n\nLipid Panel: A lipid panel should ideally be done after fasting for 8-9 hours. A complete lipid panel includes direct measurement of TC, HDL-C, and TG. LDL-C is calculated in the lipid profile using the Friedewald formula (LDL-C = Total cholesterol - (Triglyceride / 5) - HDL-C). The Friedewald formula can only be used if the TG levels are lower than 400 mg/dl. If the TG levels are higher than 400 mg/dl, LDL-C must be measured directly (Direct LDL-C). Non-HDL-C is calculated by subtracting HDL cholesterol from total cholesterol and includes all atherogenic particles, including LDL-C, VLDL-C, IDL-C, and lipoprotein(a).\n\nScreening for Dyslipidemia\nUniversal Screening: Current guidelines recommend universal screening in the pediatric age group between ages 9 and 11 years and between 17 and 21 years, as per National Lipid Association and the National Heart, Lung, and Blood Institute (NHLBI) Expert Panel. During puberty, LDL cholesterol levels may drop physiologically. Hence screening is recommended in this age group. Universal screening is important because family history may not be reliable, and early diagnosis can make a substantial difference.\n\nSelective screening: This is done for children with risk factors. Screening is recommended in younger children (over two years of age) in the presence of the following: family history of hypercholesteremia or premature coronary heart disease (myocardial infarction, coronary bypass surgery in men under 55 years and women under 65 years), or presence of risk factors such as obesity, diabetes, and hypertension.",
+  "section": "Definitions and Screening",
+  "topics": [
+    "dyslipidemia definition",
+    "lipid panel",
+    "screening guidelines"
+  ],
+  "boundary_type": "concept_definition_and_procedures",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "lipid panel ordering",
+            "interpretation of results"
+          ],
+          "knowledge": [
+            "components of lipid panel",
+            "fasting requirements",
+            "calculation methods",
+            "normal/abnormal values",
+            "Friedewald formula"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "recognition of dyslipidemia patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Analyze/Apply"
+        },
+        "clinical_context": "both screening and diagnostic settings"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of dyslipidemia",
+            "screening protocols"
+          ],
+          "knowledge": [
+            "types of dyslipidemias",
+            "screening recommendations",
+            "risk factors"
+          ],
+          "skills": [
+            "risk assessment",
+            "screening decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "preventive care and obesity complications management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific screening"
+          ],
+          "knowledge": [
+            "pediatric screening guidelines",
+            "age-specific considerations",
+            "pubertal changes in lipids"
+          ],
+          "skills": [
+            "age-appropriate screening implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "pediatric obesity care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> A.13",
+      "A.6 -> B.8",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "understanding of cardiovascular risk factors",
+      "pediatric growth and development knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Analyze/Apply",
+        "focus": {
+          "steps": [
+            "lipid panel ordering",
+            "interpretation of results"
+          ],
+          "knowledge": [
+            "components of lipid panel",
+            "fasting requirements",
+            "calculation methods",
+            "normal/abnormal values",
+            "Friedewald formula"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "recognition of dyslipidemia patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of dyslipidemia",
+            "screening protocols"
+          ],
+          "knowledge": [
+            "types of dyslipidemias",
+            "screening recommendations",
+            "risk factors"
+          ],
+          "skills": [
+            "risk assessment",
+            "screening decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "clinical scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "age-specific screening"
+          ],
+          "knowledge": [
+            "pediatric screening guidelines",
+            "age-specific considerations",
+            "pubertal changes in lipids"
+          ],
+          "skills": [
+            "age-appropriate screening implementation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

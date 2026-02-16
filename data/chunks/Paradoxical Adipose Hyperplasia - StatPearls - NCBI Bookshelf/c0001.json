@@ -1,0 +1,234 @@
+{
+  "doc_id": "Paradoxical Adipose Hyperplasia - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Objectives:\nIdentify the key clinical features and risk factors associated with paradoxical adipose hyperplasia following cryolipolysis to ensure accurate diagnosis.\nImplement effective patient counseling strategies before cryolipolysis about the risks of paradoxical adipose hyperplasia, including its potential aesthetic and psychological impacts.\nSelect appropriate diagnostic tools, such as imaging studies, to evaluate the extent of paradoxical adipose hyperplasia and guide treatment decisions.\nCollaborate with interprofessional healthcare team members to develop comprehensive diagnostic and therapeutic plans for paradoxical adipose hyperplasia.\n\nIntroduction\nParadoxical adipose hyperplasia (PAH), also known as paradoxical hyperplasia, is a rare but aesthetically unappealing complication of cryolipolysis. PAH manifests several weeks to months after cryolipolysis, presenting as a painless, firm, and well-demarcated enlargement of adipose tissue confined to the treatment area. The development of PAH can cause significant emotional distress for those affected. Public awareness of PAH has increased in recent years, notably after former supermodel Linda Evangelista publicly shared her struggle with the condition and its impact on her self-esteem and career.",
+  "section": "Objectives and Introduction",
+  "topics": [
+    "learning objectives",
+    "clinical overview",
+    "public awareness"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "initial PAH definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "paradoxical adipose hyperplasia",
+            "cryolipolysis complications"
+          ],
+          "skills": [
+            "clinical assessment",
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity treatment complications"
+      },
+      {
+        "task_id": "B.6",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "device therapy counseling",
+            "complication management"
+          ],
+          "knowledge": [
+            "cryolipolysis risks",
+            "PAH development"
+          ],
+          "skills": [
+            "patient education",
+            "risk communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "counseling scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "device therapy consultation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "order imaging studies",
+            "interpret results"
+          ],
+          "knowledge": [
+            "diagnostic imaging for PAH"
+          ],
+          "skills": [
+            "imaging selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative planning",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "team scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.6",
+      "A.7 -> A.10",
+      "B.6 -> C.1"
+    ],
+    "prerequisites": [
+      "basic clinical assessment skills",
+      "imaging interpretation knowledge",
+      "patient communication skills",
+      "understanding of adipose tissue biology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "paradoxical adipose hyperplasia",
+            "cryolipolysis complications"
+          ],
+          "skills": [
+            "clinical assessment",
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "image interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "order imaging studies",
+            "interpret results"
+          ],
+          "knowledge": [
+            "diagnostic imaging for PAH"
+          ],
+          "skills": [
+            "imaging selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ",
+          "counseling scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "device therapy counseling",
+            "complication management"
+          ],
+          "knowledge": [
+            "cryolipolysis risks",
+            "PAH development"
+          ],
+          "skills": [
+            "patient education",
+            "risk communication"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "team scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care approaches"
+          ],
+          "skills": [
+            "collaborative planning",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

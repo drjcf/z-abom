@@ -1,0 +1,241 @@
+{
+  "doc_id": "Binge Eating Disorder - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "History and Physical\nClinical Assessment\nBecause binge eating disorder is characterized by episodes of uncontrolled consumption of large amounts of food to various degrees of severity, clinicians must inquire about clinical factors associated with eating disorders. Furthermore, clinicians should evaluate clinical features specific to binge eating disorder. If binge eating disorder is suspected, the clinician should assess the following clinical features to assist with diagnosis:\n- Frequency of binge eating episodes\n- Triggers for binge eating episodes\n- Duration of episodes\n- Amount of food consumed during episodes and level of hunger related to an episode\n- Feelings associated with the binge, such as loss of control and negative emotions before or after\n- Speed of eating\n- Age of onset of binge eating behavior\n- Compensatory behaviors, such as purging, exercise, and restriction\n- Comorbidities, such as psychiatric and somatic\n- Substance abuse\n- Family history of psychiatric and somatic conditions\n\nIn addition, the patient's nutritional status should be assessed, including:\n- Dieting and lifetime weight history\n- Physical activity and exercise\n- Current eating pattern and dietary choices\n- Types of overeating, such as overeating at meals, night eating, snacking, and grazing\n\nPhysical examination should include monitoring body weight and identifying potential obesity complications, such as metabolic syndrome, through waist circumference, body mass index, blood pressure, and other clinical indicators.",
+  "section": "Clinical Assessment",
+  "topics": [
+    "patient evaluation",
+    "clinical features",
+    "physical examination"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "diagnostic criteria"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "eating patterns",
+            "behavioral assessment",
+            "psychological factors"
+          ],
+          "knowledge": [
+            "binge eating disorder criteria",
+            "eating behaviors",
+            "psychological triggers",
+            "substance abuse assessment"
+          ],
+          "skills": [
+            "history taking",
+            "eating disorder assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment",
+            "psychiatric evaluation"
+          ],
+          "knowledge": [
+            "psychiatric comorbidities",
+            "somatic conditions",
+            "family history significance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "comprehensive obesity assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication assessment",
+            "metabolic evaluation"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "obesity complications"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity complications screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical examination",
+            "anthropometric measurement"
+          ],
+          "knowledge": [
+            "obesity complications",
+            "metabolic syndrome indicators"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> A.12",
+      "A.3 -> A.10",
+      "A.2 -> B.4"
+    ],
+    "prerequisites": [
+      "psychiatric assessment skills",
+      "physical examination competency",
+      "eating disorder knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "eating patterns",
+            "behavioral assessment",
+            "psychological factors"
+          ],
+          "knowledge": [
+            "binge eating disorder criteria",
+            "eating behaviors",
+            "psychological triggers",
+            "substance abuse assessment"
+          ],
+          "skills": [
+            "history taking",
+            "eating disorder assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "comorbidity assessment",
+            "psychiatric evaluation"
+          ],
+          "knowledge": [
+            "psychiatric comorbidities",
+            "somatic conditions",
+            "family history significance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical examination",
+            "anthropometric measurement"
+          ],
+          "knowledge": [
+            "obesity complications",
+            "metabolic syndrome indicators"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "case-based",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "complication assessment",
+            "metabolic evaluation"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "obesity complications"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

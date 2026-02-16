@@ -1,0 +1,179 @@
+{
+  "doc_id": "Binge Eating Disorder - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nBinge Eating Disorder\nAuthors\nJonathan A. Mars; Aqsa Iqbal; Anis Rehman.\nAffiliations\nUniversity of Illinois at Chicago\nDistrict Endocrine/Sentara Northern Virginia Medical Center\nLast Update: August 11, 2024.\n\nContinuing Education Activity\nBinge eating disorder is a psychological condition characterized by episodes of uncontrolled consumption of large amounts of food in a short period, typically <2 hours. According to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), binge eating disorder involves consuming more food compared to what is typical in similar circumstances at least once a week for 3 months without compensatory behaviors such as purging or excessive exercise. The disorder is also associated with at least 3 of the following behaviors\u2014eating rapidly, eating until uncomfortably full, eating large amounts when not hungry, eating alone due to embarrassment, and feeling disgusted, depressed, or guilty afterward.\n\nBinge eating disorder is associated with significant distress and impairment in daily life, and its severity ranges from mild, defined as 1 to 3 episodes per week, to extreme with >14 episodes per week. Management involves assessing binge frequency, triggers, and associated emotions and implementing effective treatments, including cognitive behavioral therapy, interpersonal psychotherapy, and dialectical behavioral therapy.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "definition",
+    "diagnostic criteria",
+    "severity classification"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnostic criteria",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "DSM-5-TR criteria",
+            "binge eating frequency patterns"
+          ],
+          "skills": [
+            "psychiatric diagnosis",
+            "eating disorder assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "therapeutic options"
+          ],
+          "knowledge": [
+            "CBT",
+            "interpersonal psychotherapy",
+            "dialectical behavioral therapy"
+          ],
+          "skills": [
+            "treatment selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "treatment selection vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention planning"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "eating behavior assessment"
+          ],
+          "knowledge": [
+            "binge eating patterns",
+            "emotional triggers"
+          ],
+          "skills": [
+            "history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "initial patient assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.4",
+      "A.2 -> A.12"
+    ],
+    "prerequisites": [
+      "psychiatric assessment skills",
+      "DSM-5-TR knowledge",
+      "behavioral therapy principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "diagnostic criteria",
+            "severity assessment"
+          ],
+          "knowledge": [
+            "DSM-5-TR criteria",
+            "binge eating frequency patterns"
+          ],
+          "skills": [
+            "psychiatric diagnosis",
+            "eating disorder assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "treatment selection vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "therapeutic options"
+          ],
+          "knowledge": [
+            "CBT",
+            "interpersonal psychotherapy",
+            "dialectical behavioral therapy"
+          ],
+          "skills": [
+            "treatment selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "eating behavior assessment"
+          ],
+          "knowledge": [
+            "binge eating patterns",
+            "emotional triggers"
+          ],
+          "skills": [
+            "history taking"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

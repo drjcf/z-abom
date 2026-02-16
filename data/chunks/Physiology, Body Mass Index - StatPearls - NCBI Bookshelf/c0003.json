@@ -1,0 +1,173 @@
+{
+  "doc_id": "Physiology, Body Mass Index - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Organ Systems Impact:\nIncreased BMI affects multiple organ systems:\n\nCardiovascular:\n- Increased risk of hypertension, hyperlipidemia, diabetes\n- Higher risk of coronary heart disease\n\nRespiratory:\n- Obesity hypoventilation syndrome (OHS)\n- Obstructive sleep apnea (OSA)\n- Increased risk of atelectasis\n\nGastrointestinal:\n- Increased risk of gallbladder disease and colon cancer\n- Higher incidence of GERD\n- Non-alcoholic steatohepatitis (NASH)\n\nEndocrine:\n- Adipose tissue hypertrophy leading to endocrine dysregulation\n- Insulin resistance\n- Increased triglycerides and serum glucose\n- Higher risk of type 2 diabetes mellitus",
+  "section": "Organ Systems Involved",
+  "topics": [
+    "system effects",
+    "disease associations",
+    "clinical implications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "BMI definition",
+    "obesity classification"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "organ system complications",
+            "metabolic consequences"
+          ],
+          "skills": [
+            "identifying complications",
+            "assessing severity of comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comprehensive obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "knowledge": [
+            "cardiovascular complications",
+            "respiratory complications",
+            "endocrine complications",
+            "gastrointestinal complications"
+          ],
+          "skills": [
+            "diagnosing comorbid conditions",
+            "recognizing system interactions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "specialty care setting"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "organ-specific complications",
+            "disease progression patterns"
+          ],
+          "skills": [
+            "complication management",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.9",
+      "A.6 -> A.12"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "clinical assessment skills",
+      "understanding of obesity's systemic effects"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "organ system complications",
+            "metabolic consequences"
+          ],
+          "skills": [
+            "identifying complications",
+            "assessing severity of comorbidities"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "knowledge": [
+            "cardiovascular complications",
+            "respiratory complications",
+            "endocrine complications",
+            "gastrointestinal complications"
+          ],
+          "skills": [
+            "diagnosing comorbid conditions",
+            "recognizing system interactions"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "organ-specific complications",
+            "disease progression patterns"
+          ],
+          "skills": [
+            "complication management",
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

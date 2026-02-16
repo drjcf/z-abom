@@ -1,0 +1,187 @@
+{
+  "doc_id": "Bariatric Surgery Cardiac Outcomes - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nBariatric surgery, or metabolic and weight loss surgery, has become a widely accepted and effective therapeutic modality for individuals with severe obesity and its associated comorbidities. The indications for bariatric surgery are typically based on body mass index (BMI). Typically, a BMI of >40 or a BMI of >35 with the presence of one or more obesity-related comorbidities such as type 2 diabetes, hypertension, and obstructive sleep apnea meet the criteria for surgical intervention.\n\nThe primary objective of bariatric surgery is to restrict food intake by reducing stomach capacity, thereby promoting weight loss. Several types of bariatric surgery are performed in current clinical practice:\n\n1. The Roux-en-Y gastric bypass (RYGB)\n2. Sleeve gastrectomy\n3. Adjustable silicone gastric banding (ASGB)\n4. Biliopancreatic diversion with duodenal switch (BPD-DS)\n5. Intragastric balloon (IGB) placement\n\nDetailed descriptions of each procedure including their mechanisms of action and specific surgical approaches.",
+  "section": "Introduction and Surgical Procedures",
+  "topics": [
+    "surgical indications",
+    "procedure types",
+    "BMI criteria"
+  ],
+  "boundary_type": "section_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "indications"
+          ],
+          "knowledge": [
+            "types of bariatric surgery",
+            "BMI criteria",
+            "comorbidity requirements"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "patient selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette",
+            "surgical option comparison"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "surgical referral setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "BMI severity classification"
+          ],
+          "skills": [
+            "risk assessment",
+            "comorbidity evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for surgery"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "calculation questions",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "severe obesity patients",
+      "patients with comorbidities"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10 -> B.7",
+      "B.7 -> B.8 (complications)",
+      "B.7 -> B.10 (follow-up)"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "knowledge of obesity classifications",
+      "basic surgical principles",
+      "comorbidity assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette",
+          "surgical option comparison"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "indications"
+          ],
+          "knowledge": [
+            "types of bariatric surgery",
+            "BMI criteria",
+            "comorbidity requirements"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "patient selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "BMI severity classification"
+          ],
+          "skills": [
+            "risk assessment",
+            "comorbidity evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "calculation questions",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for surgery"
+          ],
+          "skills": [
+            "anthropometric measurement interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

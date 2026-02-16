@@ -1,0 +1,228 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part02",
+  "chunk_index": 3,
+  "content": "Obesity Causes Heart Disease: Body Fat Distribution and Epicardial Fat\n\nPathway:\n1. Unhealthful nutrition, positive caloric balance, physical inactivity, sleep dysregulation, chronic mental stress\n2. Inadequate adipocyte proliferation and differentiation in peripheral subcutaneous adipose tissue\n3. Energy overflow, adipocyte hypertrophy, and adiposopathy\n4. Increased pericardial (paracardial and epicardial) fat, intracardial fat, visceral fat, and increased hepatic and skeletal muscle fat\n\nKey Points:\n\u2022 Visceral and epicardial fat share the same mesodermal embryonic origin (pericardial and subcutaneous fat share ectodermal origin.)\n\u2022 Increased visceral and epicardial fat both increase the risk of atherosclerotic cardiovascular disease.\n\u2022 Visceral and epicardial fat are highly correlated and both are associated with increased coronary artery calcification.\n\nEpicardial Fat Accumulation Effects:\n\u2022 Increased fat mass surrounding heart ('fat mass disease')\n\u2022 Pathogenic paracrine and vasocrine signaling ('sick fat disease')\n\u2022 Increased inflammatory macrophages\n\u2022 Increased T-lymphocytes and mast cells\n\u2022 Increased adiposopathic adipokines\n\u2022 Reduced vasculoprotective adipokines\n\nResults in:\n- Heart Failure (HF), especially HF with Preserved Ejection Fraction (HFpEF)\n- ASCVD\n- Dysrhythmias\n- Fatty Infiltration of the Myocardium\n- Increased Coronary Calcium",
+  "section": "Pathophysiology",
+  "topics": [
+    "fat distribution",
+    "disease mechanisms",
+    "epicardial fat"
+  ],
+  "boundary_type": "process_description",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessing cardiovascular complications"
+          ],
+          "knowledge": [
+            "epicardial fat pathophysiology",
+            "cardiovascular complications of obesity",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "cardiovascular risk assessment"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic mechanisms"
+          ],
+          "knowledge": [
+            "adipose tissue dysfunction",
+            "energy overflow mechanisms",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity pathophysiology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular comorbidity assessment"
+          ],
+          "knowledge": [
+            "heart failure types",
+            "ASCVD risk",
+            "cardiac complications"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "cardiovascular comorbidity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular assessment"
+          ],
+          "knowledge": [
+            "coronary calcium assessment",
+            "cardiac imaging considerations"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "image-based MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "cardiac imaging"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.7 -> A.10",
+      "A.11 -> A.10"
+    ],
+    "prerequisites": [
+      "cardiovascular physiology knowledge",
+      "basic imaging interpretation skills",
+      "pathophysiology fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessing cardiovascular complications"
+          ],
+          "knowledge": [
+            "epicardial fat pathophysiology",
+            "cardiovascular complications of obesity",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "pathophysiologic mechanisms"
+          ],
+          "knowledge": [
+            "adipose tissue dysfunction",
+            "energy overflow mechanisms",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "image-based MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "cardiovascular assessment"
+          ],
+          "knowledge": [
+            "coronary calcium assessment",
+            "cardiac imaging considerations"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "cardiovascular comorbidity assessment"
+          ],
+          "knowledge": [
+            "heart failure types",
+            "ASCVD risk",
+            "cardiac complications"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "doc_id": "Environmental Factors and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Social and Economic Factors\nThe effect of globalization and economic changes over the past decade has generated a decreased cost and growing prevalence of fast food as well as a decrease in physical activity. On the other hand, food accessibility is also a major factor. Especially in the United States, access to affordable healthy food varies by ethnic, racial, and socioeconomic status. In minority predominant and lower-income neighborhoods, there are approximately 30% fewer supermarkets.\n\nIn developing countries, there is a relationship between higher socioeconomic status and a higher likelihood of having obesity. However, there is an inverse relationship between socioeconomic status and BMI in developed countries. It is possible that in developing countries, the ability to afford food, cultural values, and less physical labor favors a larger body size, whereas developed nations can afford more nutritious food and favor high-energy exercise.\n\nCommunity resources and neighborhood characteristics have also been shown to play a role. In Nigeria, a study revealed that even controlled for socioeconomic status, specific factors such as poor neighborhood aesthetics, safety in the area, and distance to commercial facilities were associated with higher weights. Similar findings were seen in Missouri in the United States as well.\n\nRacial and ethnic variations of prevalence also exist. Non-Hispanic black and Hispanic women have a larger rate of obesity than non-Hispanic white women. This trend is seen similarly in men, although there is not a large difference between races. Asians have lower obesity rates than others. However, they have a higher body fat percentage.",
+  "section": "Social and Economic Factors",
+  "topics": [
+    "socioeconomic status",
+    "food accessibility",
+    "racial disparities",
+    "neighborhood effects"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "social determinants",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "socioeconomic influences",
+            "racial/ethnic variations",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis consideration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "population health, primary care"
+      },
+      {
+        "task_id": "A.2",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "social history",
+            "environmental assessment"
+          ],
+          "knowledge": [
+            "neighborhood effects",
+            "food accessibility",
+            "socioeconomic factors"
+          ],
+          "skills": [
+            "social history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "health disparities awareness"
+          ],
+          "knowledge": [
+            "food desert impacts",
+            "racial/ethnic disparities",
+            "socioeconomic barriers"
+          ],
+          "skills": [
+            "advocacy planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "public health advocacy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "racial/ethnic minorities",
+      "socioeconomically disadvantaged"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.2",
+      "A.2 -> C.2",
+      "A.11 -> B.1"
+    ],
+    "prerequisites": [
+      "understanding of social determinants of health",
+      "cultural competency",
+      "basic epidemiology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "social determinants",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "socioeconomic influences",
+            "racial/ethnic variations",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis consideration"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "social history",
+            "environmental assessment"
+          ],
+          "knowledge": [
+            "neighborhood effects",
+            "food accessibility",
+            "socioeconomic factors"
+          ],
+          "skills": [
+            "social history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "health disparities awareness"
+          ],
+          "knowledge": [
+            "food desert impacts",
+            "racial/ethnic disparities",
+            "socioeconomic barriers"
+          ],
+          "skills": [
+            "advocacy planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

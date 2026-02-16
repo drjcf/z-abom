@@ -1,0 +1,178 @@
+{
+  "doc_id": "Physiology, Appetite And Weight Regulation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nPhysiology, Appetite And Weight Regulation\nAuthors\nRasik M. Parmar ; Ahmet S. Can.\nAffiliations\n Wellstar Paulding medical center\n Lake Erie College of Osteopathic Medicine (LECOM)\nLast Update: November 13, 2023.\n\nIntroduction\nBody weight changes result from caloric excess or deficit. Weight gain results from a state of persistent energy excess. Weight loss occurs when energy expenditure surpasses caloric intake for a significant period. Physiologic processes and external factors like culture, illness, and environmental exposures impact body weight. The human body has a high tolerance for gradual changes either way. However, chronic energy imbalance produces systemic complications that, over time, can become fatal.\n\nIssues of Concern\nResearch has elucidated the central and peripheral mechanisms regulating weight and appetite. These systems work synergistically to produce short- and long-term regulatory effects. Mechanisms that favor weight gain are survival-promoting evolutionary modifications. However, such mechanisms are exaggerated in the modern world, where culture and technology contribute to a life of caloric excess and sedentariness. Weight management currently rests on controlling various intrinsic and extrinsic obesogenic factors. Being underweight also remains a worldwide problem. Anorexia or loss of appetite is one cause of a persistently negative energy balance, and it may be due to food insufficiency, severe illness, and psychological causes. Hypermetabolic states from medical conditions like hyperthyroidism, cancer, and severe burns may also lead to severe weight loss.",
+  "section": "Introduction and Issues of Concern",
+  "topics": [
+    "weight regulation",
+    "energy balance",
+    "appetite basics"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding physiologic mechanisms",
+            "identifying contributing factors"
+          ],
+          "knowledge": [
+            "energy balance principles",
+            "central and peripheral weight regulation",
+            "evolutionary factors",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "general obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "hypermetabolic states",
+            "medical conditions causing weight loss",
+            "psychological factors"
+          ],
+          "skills": [
+            "condition recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medical comorbidity management"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding complications"
+          ],
+          "knowledge": [
+            "systemic complications of energy imbalance"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "risk stratification"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> A.10",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "understanding of energy balance",
+      "medical condition knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "understanding physiologic mechanisms",
+            "identifying contributing factors"
+          ],
+          "knowledge": [
+            "energy balance principles",
+            "central and peripheral weight regulation",
+            "evolutionary factors",
+            "environmental influences"
+          ],
+          "skills": [
+            "differential diagnosis reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "hypermetabolic states",
+            "medical conditions causing weight loss",
+            "psychological factors"
+          ],
+          "skills": [
+            "condition recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understanding complications"
+          ],
+          "knowledge": [
+            "systemic complications of energy imbalance"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "doc_id": "Laparoscopic Gastric Band Placement - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nLaparoscopic Gastric Band Placement\nAuthors\nKevin Seeras ; Robert J. Acho ; Shivana Prakash.\nAffiliations\n Henry Ford Hospital\n Henry Ford Macomb Hospital\nLast Update: January 19, 2023.\nContinuing Education Activity\nExtreme obesity is a worldwide epidemic. It is the second most common cause of preventable death in the United States, second only to smoking. Bariatric surgery, the surgical management of obesity, has demonstrated a substantial reduction in overall mortality in extremely obese individuals, according to multiple long-term studies. Bariatric surgery was first conducted in the 1960s as the jejunoileal bypass procedure. This procedure showed good weight loss results but involved numerous complications, particularly issues about malabsorption. This activity describes the technique, indications, and complications of laparoscopic band surgery and highlights the role of the interprofessional team in the management of obese patients.",
+  "section": "Document Header and Introduction",
+  "topics": [
+    "document metadata",
+    "overview",
+    "obesity introduction"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "historical context",
+            "indications"
+          ],
+          "knowledge": [
+            "laparoscopic band technique",
+            "historical development of bariatric surgery",
+            "mortality benefits"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Knowledge, Application"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "mortality risk assessment"
+          ],
+          "knowledge": [
+            "obesity as preventable cause of death"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Comprehension"
+        },
+        "clinical_context": "obesity risk assessment"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.4,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care in bariatric surgery"
+          ],
+          "skills": [
+            "coordination of care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical care team coordination"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8 (surgical complications)",
+      "A.10 -> B.7 (risk assessment leading to surgical decision)",
+      "C.1 -> B.7 (team coordination for surgical care)"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "basic surgical principles",
+      "knowledge of bariatric surgery indications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Knowledge, Application",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "historical context",
+            "indications"
+          ],
+          "knowledge": [
+            "laparoscopic band technique",
+            "historical development of bariatric surgery",
+            "mortality benefits"
+          ],
+          "skills": [
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Comprehension",
+        "focus": {
+          "steps": [
+            "mortality risk assessment"
+          ],
+          "knowledge": [
+            "obesity as preventable cause of death"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

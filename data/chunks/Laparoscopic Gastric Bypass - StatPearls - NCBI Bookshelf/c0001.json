@@ -1,0 +1,200 @@
+{
+  "doc_id": "Laparoscopic Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nGastric Bypass is a common operation for weight loss in patients with severe obesity. The procedure was developed in the 1960s by Drs. Mason and Ito who observed significant weight loss in a patient undergoing partial gastrectomy for peptic ulcer disease. This surgery was traditionally done with the open approach, and as with any open surgery, there were incidences as high as 20% of an incisional hernia and wound complications as high as 8%. This led to the advent of the laparoscopic approach to improve postoperative outcomes in bariatric patients. The first case series of laparoscopic Roux-en-Y gastric bypass (RYGB) was presented in 1994 by Drs. Wittgrove and Clark, and the largest trial was reported by Nguyen and colleagues in 2001. Much data has proven that the laparoscopic approach to RYGB results in decreases in hospital stay, intraoperative blood loss, postoperative pain, pulmonary complications, and wound infections. Studies have shown a steep learning curve for the laparoscopic gastric bypass, and a possible increased rate of postoperative internal hernia (a surgical emergency.) Despite this, it is now considered safer and more cost-effective than traditional, open RYGB.\n\nToday over 90% of gastric bypasses performed for weight loss are done laparoscopically. Despite being one of the most challenging, minimally invasive operations, it has become the most common foregut surgery performed in the United States. Of the many ways to perform this surgery, the fundamentals of each technique remain the same.",
+  "section": "Introduction",
+  "topics": [
+    "historical development",
+    "surgical evolution",
+    "current practice"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "surgical technique selection",
+            "historical development",
+            "comparative outcomes"
+          ],
+          "knowledge": [
+            "RYGB surgical history",
+            "laparoscopic vs open approach",
+            "complication rates",
+            "learning curve considerations"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "surgical approach selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical comparison vignettes",
+            "complication rate interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "surgical complications identification",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "incisional hernia rates",
+            "wound complications",
+            "internal hernia risk",
+            "postoperative outcomes"
+          ],
+          "skills": [
+            "complication risk assessment",
+            "surgical outcome evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "complication management vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence evaluation",
+            "outcome analysis"
+          ],
+          "knowledge": [
+            "surgical trial results",
+            "comparative effectiveness data"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "surgical literature evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "study interpretation"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "evidence-based surgical decision making"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> C.5",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "basic surgical anatomy knowledge",
+      "understanding of bariatric surgery principles",
+      "clinical research interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical comparison vignettes",
+          "complication rate interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "surgical technique selection",
+            "historical development",
+            "comparative outcomes"
+          ],
+          "knowledge": [
+            "RYGB surgical history",
+            "laparoscopic vs open approach",
+            "complication rates",
+            "learning curve considerations"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "surgical approach selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "complication management vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "surgical complications identification",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "incisional hernia rates",
+            "wound complications",
+            "internal hernia risk",
+            "postoperative outcomes"
+          ],
+          "skills": [
+            "complication risk assessment",
+            "surgical outcome evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "study interpretation"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "evidence evaluation",
+            "outcome analysis"
+          ],
+          "knowledge": [
+            "surgical trial results",
+            "comparative effectiveness data"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "surgical literature evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "doc_id": "Tirzepatide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Administration\nAvailable Dosage Forms and Strengths\nTirzepatide is administered via the SQ route and is not yet available in an oral form. Tirzepatide dosages are available in strengths of 2.5 mg/0.5 mL, 5 mg/0.5 mL, 7.5 mg/0.5 mL, 10 mg/0.5 mL, 12.5 mg/0.5 mL, and 15 mg/0.5 mL.\n\nAdult Dosage\nStandard dosing is once weekly; prescribed doses can be increased on follow-up visits based on efficacy, as defined by HbA1c levels, body weight, and adverse effects. The patient's ability to tolerate adverse effects plays a significant role in dosing titration.\n\nThe initial dosage of tirzepatide for treatment initiation is 2.5 mg administered SQ once weekly, with the primary goal of initiation rather than glycemic control. After 4 weeks, increase to 5 mg SQ once weekly. For additional glycemic control, escalate the dosage by 2.5 mg after at least 4 weeks on the current dose. The maximum tirzepatide dosage is 15 mg SQ once weekly. If a tirzepatide dose is missed, it should be administered within 4 days (96 hours) if feasible; otherwise, skip the missed dose and return to the regular once-weekly schedule.\n\nSpecific Patient Population\nHepatic impairment: According to the manufacturer's product information, no dosage adjustment of tirzepatide is suggested for patients with hepatic impairment.\n\nRenal impairment: No dosage adjustment of tirzepatide is suggested for patients with hepatic impairment. However, tirzepatide is associated with gastrointestinal adverse drug reactions, including nausea, vomiting, and diarrhea, leading to dehydration, which may cause acute kidney injury. Use with caution in patients prone to dehydration.",
+  "section": "Administration and Dosing",
+  "topics": [
+    "dosage forms",
+    "adult dosing",
+    "special populations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication dosing",
+            "titration protocols",
+            "administration routes",
+            "special population considerations"
+          ],
+          "knowledge": [
+            "tirzepatide formulations",
+            "dosing schedules",
+            "dose adjustments",
+            "missed dose management"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose titration",
+            "patient monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient medication management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.9",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication management in renal impairment",
+            "medication management in hepatic impairment"
+          ],
+          "knowledge": [
+            "dosing in organ dysfunction",
+            "risk assessment",
+            "adverse effects"
+          ],
+          "skills": [
+            "clinical decision making",
+            "risk-benefit analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "clinical decision making"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "complex medical conditions"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "follow-up scheduling",
+            "dose adjustment protocols"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "follow-up intervals"
+          ],
+          "skills": [
+            "therapeutic monitoring",
+            "dose optimization"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "patients with renal impairment",
+      "patients with hepatic impairment"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> B.10",
+      "B.9 -> B.10"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "clinical assessment skills",
+      "medication management principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "medication dosing",
+            "titration protocols",
+            "administration routes",
+            "special population considerations"
+          ],
+          "knowledge": [
+            "tirzepatide formulations",
+            "dosing schedules",
+            "dose adjustments",
+            "missed dose management"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose titration",
+            "patient monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "case-based scenarios",
+          "clinical decision making"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "medication management in renal impairment",
+            "medication management in hepatic impairment"
+          ],
+          "knowledge": [
+            "dosing in organ dysfunction",
+            "risk assessment",
+            "adverse effects"
+          ],
+          "skills": [
+            "clinical decision making",
+            "risk-benefit analysis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "follow-up scheduling",
+            "dose adjustment protocols"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "follow-up intervals"
+          ],
+          "skills": [
+            "therapeutic monitoring",
+            "dose optimization"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 310
+  }
+}

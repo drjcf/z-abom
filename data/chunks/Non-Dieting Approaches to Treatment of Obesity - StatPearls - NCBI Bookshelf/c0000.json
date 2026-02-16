@@ -1,0 +1,265 @@
+{
+  "doc_id": "Non-Dieting Approaches to Treatment of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nNon-Dieting Approaches to Treatment of Obesity\n\nContinuing Education Activity\nObesity is a serious global pandemic that requires prompt interventions to avoid the development of complications. While diet and exercise interventions are always discussed first, drug therapy, bariatric surgery, and new gastrointestinal devices can aid patients in achieving weight loss to improve cardiometabolic outcomes. This activity describes in detail the available therapies, beyond dieting, to treat obesity and helps the interprofessional team initiate early treatment, taking into account their patient's preferences.\n\nObjectives:\n- Identify the neurochemicals, hormones, and signals involved in the homeostatic and hedonistic pathways\n- Review the drug therapies that are currently FDA approved\n- Describe the gastrointestinal devices approved by the FDA\n- Summarize the available bariatric surgery techniques",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "document overview",
+    "learning objectives"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "FDA approved medications",
+            "drug therapy selection"
+          ],
+          "knowledge": [
+            "anti-obesity medications",
+            "FDA approvals"
+          ],
+          "skills": [
+            "medication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient medical management"
+      },
+      {
+        "task_id": "B.6",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "device selection",
+            "FDA approved devices"
+          ],
+          "knowledge": [
+            "gastrointestinal devices",
+            "device indications"
+          ],
+          "skills": [
+            "device therapy management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "interventional management"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "surgical techniques",
+            "patient selection"
+          ],
+          "knowledge": [
+            "bariatric surgery options",
+            "surgical indications"
+          ],
+          "skills": [
+            "surgical management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "understanding neurochemical pathways"
+          ],
+          "knowledge": [
+            "homeostatic pathways",
+            "hedonistic pathways",
+            "hormonal signals"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pathophysiology foundation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care"
+          ],
+          "skills": [
+            "collaborative practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.6 -> B.7 (treatment escalation)",
+      "A.11 -> B.5 (pathophysiology informing treatment)",
+      "C.1 -> B.5,B.6,B.7 (team coordination)"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "pharmacology principles",
+      "surgical principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understanding neurochemical pathways"
+          ],
+          "knowledge": [
+            "homeostatic pathways",
+            "hedonistic pathways",
+            "hormonal signals"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "FDA approved medications",
+            "drug therapy selection"
+          ],
+          "knowledge": [
+            "anti-obesity medications",
+            "FDA approvals"
+          ],
+          "skills": [
+            "medication management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "device selection",
+            "FDA approved devices"
+          ],
+          "knowledge": [
+            "gastrointestinal devices",
+            "device indications"
+          ],
+          "skills": [
+            "device therapy management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "surgical techniques",
+            "patient selection"
+          ],
+          "knowledge": [
+            "bariatric surgery options",
+            "surgical indications"
+          ],
+          "skills": [
+            "surgical management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care"
+          ],
+          "skills": [
+            "collaborative practice"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

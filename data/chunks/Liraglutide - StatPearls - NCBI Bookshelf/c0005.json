@@ -1,0 +1,197 @@
+{
+  "doc_id": "Liraglutide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Specific Patient Populations\nPatient with hepatic impairment: The safety and efficacy of liraglutide in patients with hepatic impairment have not been established. Patients should be closely monitored.\n\nPatient with renal impairment: The safety and efficacy of liraglutide have not been established in patients with renal impairment. However, postmarketing surveillance has shown that acute renal failure and worsening of chronic renal failure have been reported in patients taking liraglutide. Patients with renal impairment should be closely monitored while taking liraglutide.\n\nPregnancy: Liraglutide (for glycemic control) should be used with caution during pregnancy. Animal studies have shown that liraglutide is associated with an increased risk of fetal death and fetal abnormalities. However, poorly controlled diabetes increases the morbidity and mortality of both the mother and the fetus during pregnancy. Clinicians should administer liraglutide based on the patient's glycemic control. According to the American Diabetes Association, alternate medicines are preferred over liraglutide for patients who are pregnant. Liraglutide should never be used for weight loss during pregnancy.\n\nBreastfeeding: Liraglutide is safe for breastfeeding mothers. In clinical studies, liraglutide was not detected in human milk.",
+  "section": "Special Populations",
+  "topics": [
+    "hepatic impairment",
+    "renal impairment",
+    "pregnancy",
+    "breastfeeding"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "safety monitoring",
+            "contraindications"
+          ],
+          "knowledge": [
+            "liraglutide use in special populations",
+            "safety considerations",
+            "monitoring requirements"
+          ],
+          "skills": [
+            "medication management",
+            "risk assessment",
+            "patient monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "medication management in complex patients"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment",
+            "treatment modification"
+          ],
+          "knowledge": [
+            "obesity treatment in hepatic impairment",
+            "obesity treatment in renal impairment",
+            "pregnancy considerations"
+          ],
+          "skills": [
+            "risk-benefit assessment",
+            "treatment adaptation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "complex medical conditions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.11",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "pregnancy management",
+            "breastfeeding considerations"
+          ],
+          "skills": [
+            "lifecycle-specific treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "reproductive health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pregnant women",
+      "breastfeeding mothers",
+      "patients with hepatic impairment",
+      "patients with renal impairment"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9",
+      "B.5 -> B.11",
+      "B.9 -> B.11"
+    ],
+    "prerequisites": [
+      "understanding of pharmacology",
+      "knowledge of organ system physiology",
+      "risk assessment skills",
+      "patient monitoring competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "safety monitoring",
+            "contraindications"
+          ],
+          "knowledge": [
+            "liraglutide use in special populations",
+            "safety considerations",
+            "monitoring requirements"
+          ],
+          "skills": [
+            "medication management",
+            "risk assessment",
+            "patient monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "case vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "comorbidity assessment",
+            "treatment modification"
+          ],
+          "knowledge": [
+            "obesity treatment in hepatic impairment",
+            "obesity treatment in renal impairment",
+            "pregnancy considerations"
+          ],
+          "skills": [
+            "risk-benefit assessment",
+            "treatment adaptation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "pregnancy management",
+            "breastfeeding considerations"
+          ],
+          "skills": [
+            "lifecycle-specific treatment planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

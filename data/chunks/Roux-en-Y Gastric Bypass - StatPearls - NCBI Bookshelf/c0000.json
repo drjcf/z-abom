@@ -1,0 +1,235 @@
+{
+  "doc_id": "Roux-en-Y Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nRoux-en-Y Gastric Bypass\nAuthors\nBenjamin G. Mitchell ; Sara A. Collier ; Nishant Gupta.\nAffiliations\n Portsmouth Hospitals NHS Trust\n Oklahoma Dept of Corrections\n Columbia University at Bassett Medical Center, NY, USA\nLast Update: November 9, 2024.\n\nContinuing Education Activity\nRoux-en-Y gastric bypass (RYGB) is a surgical procedure for weight loss that involves creating a stomach pouch and rerouting the small intestine to this pouch, bypassing a significant portion of the stomach and duodenum. This reduces food intake and nutrient absorption, promoting substantial weight loss. Patients typically experience 60% to 70% excess body weight loss and significant improvement in obesity-related comorbidities, including type 2 diabetes, hypertension, and hyperlipidemia. Results from long-term studies show sustained weight loss and high remission rates for these comorbidities, making RYGB an effective intervention for obesity.\n\nObjectives:\nIdentify candidates suitable for Roux-en-Y gastric bypass surgery based on medical history and obesity-related comorbidities.\nImplement preoperative and postoperative care protocols to optimize patient outcomes and reduce complications.\nScreen patients for potential contraindications and nutritional deficiencies prior to Roux-en-Y gastric bypass surgery.\nCollaborate with a multidisciplinary team, including nutritionists, psychologists, and physical therapists, to provide comprehensive care for Roux-en-Y gastric bypass patients.",
+  "section": "Overview and Objectives",
+  "topics": [
+    "RYGB introduction",
+    "educational objectives",
+    "procedure overview"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "patient selection",
+            "procedure details",
+            "outcomes",
+            "complications"
+          ],
+          "knowledge": [
+            "RYGB mechanism",
+            "expected weight loss",
+            "comorbidity improvement"
+          ],
+          "skills": [
+            "surgical referral criteria",
+            "outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary care roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric care team"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "type 2 diabetes",
+            "hypertension",
+            "hyperlipidemia"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "postoperative monitoring",
+            "follow-up care"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "complications"
+          ],
+          "skills": [
+            "patient monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case management"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> A.10",
+      "B.7 -> B.10",
+      "B.7 -> C.1",
+      "A.10 -> B.7"
+    ],
+    "prerequisites": [
+      "surgical knowledge",
+      "obesity pathophysiology",
+      "nutritional assessment",
+      "team-based care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "patient selection",
+            "procedure details",
+            "outcomes",
+            "complications"
+          ],
+          "knowledge": [
+            "RYGB mechanism",
+            "expected weight loss",
+            "comorbidity improvement"
+          ],
+          "skills": [
+            "surgical referral criteria",
+            "outcome assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "type 2 diabetes",
+            "hypertension",
+            "hyperlipidemia"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary care roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "case management"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "postoperative monitoring",
+            "follow-up care"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "complications"
+          ],
+          "skills": [
+            "patient monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

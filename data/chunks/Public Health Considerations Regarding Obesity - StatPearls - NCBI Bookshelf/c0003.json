@@ -1,0 +1,173 @@
+{
+  "doc_id": "Public Health Considerations Regarding Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Prevalence of obesity-associated diseases: Individuals who are obese in childhood tend to remain obese in adulthood and are prone to OR-NCDs at a younger age. These include type 2 diabetes, coronary artery disease, stroke, cancer, asthma, and chronic obstructive pulmonary disease, which have increased worldwide along with the prevalence of obesity. These conditions are the primary targets of the World Health Organization (WHO) global disease prevention. Compared with their healthy-weight peers, individuals with class 2 obesity lose about 8 disease-free years of life, and those with class 1 obesity lose about 4 disease-free years.\n\nEmployment: Obesity is one of the leading reasons for discrimination in the hiring process, more among women than men. Obesity can lead to underemployment and an increase in self-reported work limitations compared to healthy-weight individuals.\n\nEconomic impact: Obesity and its complications account for greater than 20% of annual healthcare expenditures in the United States. Medical costs are 30% to 40% higher among individuals with obesity than their healthy-weight peers, double the increase attributable to smoking. The direct costs of obesity include spending on diagnosing and treating obesity and obesity-related chronic comorbid conditions, eg, cardiovascular disease and type 2 diabetes. Indirect costs arise from lost wages due to illness and premature death, higher expenses for disability and insurance claims, and reduced productivity at work.",
+  "section": "Issues of Concern",
+  "topics": [
+    "associated diseases",
+    "employment impact",
+    "economic burden"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "definition of obesity classes"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity-associated diseases",
+            "disease-free life years lost",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "assessing obesity severity impact",
+            "recognizing comorbidity patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "chronic disease management"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "common comorbidities",
+            "disease associations",
+            "age-related onset patterns"
+          ],
+          "skills": [
+            "identifying complications",
+            "assessing comorbidity risk"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multimorbidity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "economic impact",
+            "healthcare costs",
+            "employment discrimination",
+            "societal burden"
+          ],
+          "skills": [
+            "advocacy planning",
+            "cost analysis interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "healthcare policy and advocacy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "A.10 -> B.9"
+    ],
+    "prerequisites": [
+      "understanding of chronic disease epidemiology",
+      "basic health economics knowledge",
+      "clinical risk assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "obesity-associated diseases",
+            "disease-free life years lost",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "assessing obesity severity impact",
+            "recognizing comorbidity patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "common comorbidities",
+            "disease associations",
+            "age-related onset patterns"
+          ],
+          "skills": [
+            "identifying complications",
+            "assessing comorbidity risk"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "economic impact",
+            "healthcare costs",
+            "employment discrimination",
+            "societal burden"
+          ],
+          "skills": [
+            "advocacy planning",
+            "cost analysis interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 240
+  }
+}

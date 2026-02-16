@@ -1,0 +1,230 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part05",
+  "chunk_index": 4,
+  "content": "Edmonton Obesity Staging System for Pediatrics (continued)\n\nStage 3:\n\u2022 Metabolic: Moderate complications requiring medication (T2DM, Hypertension, PCOS, moderate-severe fatty liver)\n\u2022 Mechanical: Moderate complications (OSA requiring PAP, limiting MSK pain, moderate ADL limitations)\n\u2022 Mental: Moderate mental health issues (depression, anxiety, frequent binging, body image disturbance)\n\u2022 Milieu: Moderate relationship problems, significant bullying, significant caregiver limitations\n\nStage 4:\n\u2022 Metabolic: Uncontrolled complications (T2DM with complications, uncontrolled hypertension, FSGS, liver dysfunction)\n\u2022 Mechanical: OSA requiring PAP + oxygen, limited mobility, breathing difficulties\n\u2022 Mental: Uncontrolled psychopathology, school refusal, daily binge eating, severe body image issues\n\u2022 Milieu: Severe relationship problems, inadequate caregiver support, dangerous environment",
+  "section": "Staging System",
+  "topics": [
+    "obesity staging",
+    "severe complications"
+  ],
+  "boundary_type": "clinical_classification",
+  "context_needed": [
+    "Stage 1-2 definitions"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "staging severity",
+            "identifying complications"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "mechanical complications",
+            "mental health complications",
+            "social/environmental factors"
+          ],
+          "skills": [
+            "staging assessment",
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "pediatric specialty care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diagnose comorbidities"
+          ],
+          "knowledge": [
+            "T2DM",
+            "hypertension",
+            "PCOS",
+            "fatty liver",
+            "OSA",
+            "mental health conditions"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric endocrinology/specialty care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify severity of complications"
+          ],
+          "knowledge": [
+            "progression of obesity complications"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "pediatric multidisciplinary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "coordinate care"
+          ],
+          "knowledge": [
+            "multidisciplinary needs"
+          ],
+          "skills": [
+            "team-based care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric healthcare teams"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "B.8 -> C.1"
+    ],
+    "prerequisites": [
+      "pediatric growth and development knowledge",
+      "basic medical assessment skills",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "staging severity",
+            "identifying complications"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "mechanical complications",
+            "mental health complications",
+            "social/environmental factors"
+          ],
+          "skills": [
+            "staging assessment",
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnose comorbidities"
+          ],
+          "knowledge": [
+            "T2DM",
+            "hypertension",
+            "PCOS",
+            "fatty liver",
+            "OSA",
+            "mental health conditions"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identify severity of complications"
+          ],
+          "knowledge": [
+            "progression of obesity complications"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "coordinate care"
+          ],
+          "knowledge": [
+            "multidisciplinary needs"
+          ],
+          "skills": [
+            "team-based care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

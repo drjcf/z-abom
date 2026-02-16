@@ -1,0 +1,198 @@
+{
+  "doc_id": "Exercise and Fitness Effect on Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Issues of Concern\nOverweight and obese people can partake in the same exercise prescriptions as individuals with normal weight. Special considerations are essential, accounting for prevalent obesity-related comorbidities like orthopedic risks (eg, arthritis) and pulmonary and cardiac conditions. However, this should not deter individuals from participating in exercise programs, as exercise is essential for overall health.\n\nGeneral recommendations for individuals living with obesity:\nA. Patients must be cleared by their healthcare provider for any comorbid conditions by history and physical examination to maximize patient safety. Examples include the Physical Activity Readiness Questionnaire (PAR-Q) and the Health/Fitness Facility Preparticipation Screening Questionnaire.\n\nB. A minimum of 150 to 300 minutes of moderate physical activity per week or 75 to 150 minutes of vigorous physical activity weekly is essential to prevent weight regain, increase weight loss, and improve fitness. However, for individuals who wish to lose weight, at least 200 to 300 minutes of moderate to vigorous physical activity each week is recommended to encourage long-term weight loss.",
+  "section": "Issues of Concern",
+  "topics": [
+    "exercise safety",
+    "activity guidelines",
+    "screening"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "obesity definition",
+    "exercise types"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "prescribing exercise",
+            "safety screening",
+            "specific duration recommendations"
+          ],
+          "knowledge": [
+            "exercise guidelines for obesity",
+            "exercise safety considerations",
+            "exercise duration requirements",
+            "physical activity intensity levels"
+          ],
+          "skills": [
+            "exercise prescription",
+            "risk assessment",
+            "activity modification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient exercise counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "fitness screening",
+            "pre-exercise assessment"
+          ],
+          "knowledge": [
+            "PAR-Q usage",
+            "preparticipation screening"
+          ],
+          "skills": [
+            "fitness assessment",
+            "screening tool implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-exercise evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "orthopedic complications",
+            "cardiopulmonary considerations"
+          ],
+          "skills": [
+            "risk factor identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "individuals with mobility limitations",
+      "individuals with comorbidities"
+    ],
+    "cross_task_relationships": [
+      "B.3 -> A.8",
+      "A.12 -> B.3",
+      "A.8 -> A.12"
+    ],
+    "prerequisites": [
+      "understanding of exercise physiology",
+      "knowledge of obesity-related comorbidities",
+      "risk assessment skills",
+      "physical examination competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "prescribing exercise",
+            "safety screening",
+            "specific duration recommendations"
+          ],
+          "knowledge": [
+            "exercise guidelines for obesity",
+            "exercise safety considerations",
+            "exercise duration requirements",
+            "physical activity intensity levels"
+          ],
+          "skills": [
+            "exercise prescription",
+            "risk assessment",
+            "activity modification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "fitness screening",
+            "pre-exercise assessment"
+          ],
+          "knowledge": [
+            "PAR-Q usage",
+            "preparticipation screening"
+          ],
+          "skills": [
+            "fitness assessment",
+            "screening tool implementation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "orthopedic complications",
+            "cardiopulmonary considerations"
+          ],
+          "skills": [
+            "risk factor identification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "doc_id": "Pediatric Dyslipidemia - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Familial Combined Hyperlipidemia (FCHL): FCHL is the most common genetic dyslipidemia with a prevalence of 1:100. It is present in 40% of myocardial infarction survivors. It is an autosomal dominant condition with variable penetrance. FCHL presents with elevated TG, LDL-C, and apo-B levels and is believed to be from an overproduction of apo-B 100 levels. FCHL characteristically has a strong family history of dyslipidemia, and the presentation can be either isolated high LDL and non-HDL-C or isolated hypertriglyceridemia or a combination of hypercholesterolemia and hypertriglyceridemia. Apo-B 100 levels are typically over 120 mg/dl. Phenotypic expression is generally triggered by a secondary factor such as obesity, puberty, medications, or diabetes.\n\nCombined Dyslipidemia (CD): CD is now the most common form of dyslipidemia seen in childhood and is characterized by moderate to a severe elevation of TG and non-HCL cholesterol levels and reduced HDL levels. 30 to 60% of youth with obesity have CD. It is associated with visceral adiposity, insulin resistance, and nonalcoholic fatty liver disease. CD is responsive to weight loss, diet, and lifestyle changes.\n\nFamilial Chylomicronemia: Familial Chlymicronemia is autosomal recessive and caused by loss of function mutation in lipoprotein lipase (LPL) or LPL gene regulators. Lack of LPL activity leads to reduced or absent hydrolysis of chylomicrons and increased serum TG levels. It is characterized by markedly elevated TG levels (above 1000 mg/dl) and recurrent pancreatitis along with the characteristic lipemic-looking serum. Other findings such as hepatosplenomegaly, lipemia retinalis along with tuberoeruptive xanthomas can be seen. Management includes keeping patient NPO, and plasmapheresis may be needed.",
+  "section": "Primary Dyslipidemias Part 2",
+  "topics": [
+    "familial combined hyperlipidemia",
+    "combined dyslipidemia",
+    "familial chylomicronemia"
+  ],
+  "boundary_type": "disease_classification",
+  "context_needed": [
+    "previous discussion of primary dyslipidemias"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "lab interpretation"
+          ],
+          "knowledge": [
+            "lipid profiles",
+            "apo-B levels",
+            "triglyceride levels",
+            "LDL-C levels",
+            "HDL-C levels"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "endocrinology, cardiology, primary care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnosis",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "genetic dyslipidemias",
+            "obesity-related dyslipidemia",
+            "cardiovascular complications",
+            "pancreatitis risk"
+          ],
+          "skills": [
+            "condition recognition",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "specialty care, obesity medicine"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "obesity-related dyslipidemia",
+            "cardiovascular risk management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> B.8",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic laboratory interpretation",
+      "lipid metabolism understanding",
+      "genetic disorder knowledge",
+      "cardiovascular risk assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "lab interpretation"
+          ],
+          "knowledge": [
+            "lipid profiles",
+            "apo-B levels",
+            "triglyceride levels",
+            "LDL-C levels",
+            "HDL-C levels"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "diagnosis",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "genetic dyslipidemias",
+            "obesity-related dyslipidemia",
+            "cardiovascular complications",
+            "pancreatitis risk"
+          ],
+          "skills": [
+            "condition recognition",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "obesity-related dyslipidemia",
+            "cardiovascular risk management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "doc_id": "Psychiatric Complications of Bariatric Surgery - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology\nPsychiatric complications from bariatric surgery can be attributed to various factors.\n\nPreexisting Psychiatric Conditions and Their Impact\nThe most likely risk factor for developing psychiatric complications following bariatric surgery is the presence of one or more psychiatric disorders before the operation. Common psychiatric conditions observed in bariatric surgery candidates include depression, anxiety, substance use disorders, and binge-eating disorder. Untreated eating disorders, psychotic symptoms, severe depression, or active substance use disorders are considered relative contraindications for bariatric surgery.\n\nBariatric surgery constitutes a significant, life-altering event that has the potential to spur mental illness de novo. The likely explanations include drastic dietary changes in the postoperative period, including consuming smaller portions and adjusting to new food types. Behavioral restrictions, such as eating slowly or only during certain times, also contribute to this transition. Complications such as dumping syndrome may induce anxiety, while excess skin resulting from significant weight loss has the potential to alter body image perception.\n\nPreoperative psychiatric comorbidities significantly influence outcomes post-bariatric surgery. Research indicates that patients with depression who undergo bariatric procedures tend to experience less weight loss compared to those without depression. Similarly, a history of binge-eating disorder can affect weight loss outcomes post-surgery. Moreover, individuals with alcohol use disorder exhibit higher rates of alcohol consumption beyond the initial 2-year postoperative period.",
+  "section": "Etiology",
+  "topics": [
+    "psychiatric risk factors",
+    "preexisting conditions",
+    "postoperative outcomes"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "identifying psychiatric comorbidities",
+            "assessing impact on outcomes"
+          ],
+          "knowledge": [
+            "common psychiatric conditions",
+            "contraindications",
+            "impact on outcomes"
+          ],
+          "skills": [
+            "psychiatric assessment",
+            "risk evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pre-surgical evaluation, post-surgical monitoring"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "screening for psychiatric contraindications",
+            "predicting outcomes"
+          ],
+          "knowledge": [
+            "psychiatric complications",
+            "post-surgical adaptation",
+            "risk factors"
+          ],
+          "skills": [
+            "risk assessment",
+            "outcome prediction"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric surgery referral and follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identifying post-surgical complications",
+            "managing psychiatric issues"
+          ],
+          "knowledge": [
+            "post-surgical psychiatric complications",
+            "dumping syndrome"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "Case-based MCQ",
+            "Management scenario"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.7",
+      "B.7 -> B.8",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "psychiatric assessment skills",
+      "understanding of bariatric surgery procedures",
+      "knowledge of psychiatric disorders"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying psychiatric comorbidities",
+            "assessing impact on outcomes"
+          ],
+          "knowledge": [
+            "common psychiatric conditions",
+            "contraindications",
+            "impact on outcomes"
+          ],
+          "skills": [
+            "psychiatric assessment",
+            "risk evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "Clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "screening for psychiatric contraindications",
+            "predicting outcomes"
+          ],
+          "knowledge": [
+            "psychiatric complications",
+            "post-surgical adaptation",
+            "risk factors"
+          ],
+          "skills": [
+            "risk assessment",
+            "outcome prediction"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "Case-based MCQ",
+          "Management scenario"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identifying post-surgical complications",
+            "managing psychiatric issues"
+          ],
+          "knowledge": [
+            "post-surgical psychiatric complications",
+            "dumping syndrome"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

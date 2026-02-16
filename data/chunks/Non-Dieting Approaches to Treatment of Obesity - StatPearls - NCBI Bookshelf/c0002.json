@@ -1,0 +1,184 @@
+{
+  "doc_id": "Non-Dieting Approaches to Treatment of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "It is well known that obesity is associated with a shortened life span and increased incidence of obstructive sleep apnea, osteoarthritis, gout, polycystic ovarian syndrome, metabolic syndrome, prediabetes, hypertension, stroke, non-alcoholic fatty liver disease, heart failure, and cancers of the colon, breast, endometrium, and gallbladder. Thus the treatment of obesity is essential, along with early identification of complications.\n\nFunction\nObesity is a disease of prolonged positive energy balance. The body actively defends adiposity as an adaptive survival mechanism; attempts to lose weight must be at least partially uncoupled from counter-regulatory or compensatory mechanisms to increase food intake. This can be achieved via medications and cognitive behavioral therapy. The hypothalamus is the center of the homeostatic pathways and functions as a master energy sensor. Additionally, hedonistic counterregulatory/compensatory mechanisms involve the senses and specific areas of the brain, which are significantly different in their level of functioning between obese and lean people.",
+  "section": "Complications and Function",
+  "topics": [
+    "obesity complications",
+    "physiological mechanisms"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identifying complications",
+            "assessing severity"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "major health complications",
+            "mortality risk factors"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "outpatient assessment"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology understanding"
+          ],
+          "knowledge": [
+            "energy balance mechanisms",
+            "hypothalamic regulation",
+            "compensatory mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pathophysiology assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "cardiovascular complications",
+            "endocrine disorders"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comprehensive assessment"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.11 -> B.4",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "clinical assessment skills",
+      "understanding of metabolic processes"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "identifying complications",
+            "assessing severity"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "major health complications",
+            "mortality risk factors"
+          ],
+          "skills": [
+            "complication assessment",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "pathophysiology understanding"
+          ],
+          "knowledge": [
+            "energy balance mechanisms",
+            "hypothalamic regulation",
+            "compensatory mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "cardiovascular complications",
+            "endocrine disorders"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "doc_id": "Physical Activity and Weight Loss Maintenance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Key protective factors for weight loss maintenance include adherence to high levels of PA, low calorie and low-fat diets, and self-monitoring of weight, diet, and exercise. Poor adherence to PA and dietary programs predicts failure to maintain weight loss. Research limitations include reliance on self-reporting and poor adherence to prescribed PA programs.\n\nPhysical activity alone can be effective for weight loss maintenance but requires high volume and intensity levels that many patients find difficult to maintain. Patients seeking weight loss without dietary changes need 225-400 minutes of exercise weekly, with >250 minutes recommended for maintenance. Even with these levels, success isn't guaranteed, especially with high caloric intake.\n\nLower activity levels (150 minutes/week) still provide cardiovascular benefits and reduced mortality risk, even without weight loss. This should inform patient counseling based on their specific goals - whether weight loss, maintenance, or general health improvement.\n\nThe Midwest Exercise Trials (MET 1 and 2) demonstrated supervised PA alone could achieve weight loss, though with strict adherence requirements. Studies with lower PA levels or unsupervised exercise showed less success. Successful outcomes consistently correlate with program adherence, dietary control, and self-monitoring practices.",
+  "section": "Clinical Implementation",
+  "topics": [
+    "success factors",
+    "practical recommendations",
+    "evidence synthesis"
+  ],
+  "boundary_type": "conceptual_completion",
+  "context_needed": [
+    "PA definitions",
+    "basic obesity concepts"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "prescribing PA",
+            "setting PA goals",
+            "monitoring adherence"
+          ],
+          "knowledge": [
+            "PA requirements for weight loss",
+            "PA intensity levels",
+            "exercise volume recommendations",
+            "evidence from clinical trials"
+          ],
+          "skills": [
+            "exercise prescription",
+            "adherence assessment",
+            "outcome monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "self-monitoring strategies",
+            "adherence counseling"
+          ],
+          "knowledge": [
+            "behavioral factors in weight maintenance",
+            "self-monitoring techniques",
+            "adherence predictors"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "adherence support"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "behavioral scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term weight management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring progress",
+            "adjusting interventions"
+          ],
+          "knowledge": [
+            "weight maintenance factors",
+            "follow-up assessment",
+            "program modification"
+          ],
+          "skills": [
+            "progress evaluation",
+            "intervention adjustment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "follow-up care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.3 -> B.4",
+      "B.4 -> B.10",
+      "B.3 -> B.2"
+    ],
+    "prerequisites": [
+      "understanding of exercise physiology",
+      "behavioral modification principles",
+      "clinical monitoring skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "prescribing PA",
+            "setting PA goals",
+            "monitoring adherence"
+          ],
+          "knowledge": [
+            "PA requirements for weight loss",
+            "PA intensity levels",
+            "exercise volume recommendations",
+            "evidence from clinical trials"
+          ],
+          "skills": [
+            "exercise prescription",
+            "adherence assessment",
+            "outcome monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "behavioral scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "self-monitoring strategies",
+            "adherence counseling"
+          ],
+          "knowledge": [
+            "behavioral factors in weight maintenance",
+            "self-monitoring techniques",
+            "adherence predictors"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "adherence support"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "monitoring progress",
+            "adjusting interventions"
+          ],
+          "knowledge": [
+            "weight maintenance factors",
+            "follow-up assessment",
+            "program modification"
+          ],
+          "skills": [
+            "progress evaluation",
+            "intervention adjustment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 230
+  }
+}

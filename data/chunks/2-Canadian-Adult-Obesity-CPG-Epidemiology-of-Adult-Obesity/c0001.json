@@ -1,0 +1,227 @@
+{
+  "doc_id": "2-Canadian-Adult-Obesity-CPG-Epidemiology-of-Adult-Obesity",
+  "chunk_index": 1,
+  "content": "\u2022 Overweight, defined as a BMI between 25 and 29.9 kg/m2, affected an additional 34% of adults in Canada (10.6 million individuals).\n\u2022 Over the same 30-year time period, measures of abdominal obesity increased significantly, are more pronounced and are associated with significant increases in health risk.\n\u2022 As or more concerning: the increase in childhood obesity mirrors this adult trend.\n\u2022 One in three children and/or youths between six to 17 years have overweight or obesity, an increase from one in four in 1978/79.\n\u2022 The prevalence of obesity among boys, in particular adolescent boys 12\u201317 years, is significantly higher than for adolescent girls (16.2% versus 9.3%).\n\u2022 The causes of and contributors to obesity are complex and extend well beyond an individual's choice over calories in and out. Established contributors to obesity include socioeconomic status, sex, ethnicity, access to healthcare, genetics, regional food and built environments.",
+  "section": "Key Messages",
+  "topics": [
+    "overweight definition",
+    "childhood obesity",
+    "obesity contributors"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous obesity statistics"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "population trends"
+          ],
+          "knowledge": [
+            "BMI categories",
+            "prevalence statistics"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "population health screening"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "socioeconomic factors",
+            "environmental contributors",
+            "genetic factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic evaluation"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific assessment"
+          ],
+          "knowledge": [
+            "childhood obesity trends",
+            "adolescent patterns"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric and adolescent care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "abdominal obesity risks",
+            "demographic patterns"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "risk assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.11 -> A.13",
+      "A.10 -> A.11"
+    ],
+    "prerequisites": [
+      "epidemiology fundamentals",
+      "basic anthropometric measurement skills",
+      "understanding of social determinants of health"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "population trends"
+          ],
+          "knowledge": [
+            "BMI categories",
+            "prevalence statistics"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "abdominal obesity risks",
+            "demographic patterns"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify contributing factors"
+          ],
+          "knowledge": [
+            "socioeconomic factors",
+            "environmental contributors",
+            "genetic factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-specific assessment"
+          ],
+          "knowledge": [
+            "childhood obesity trends",
+            "adolescent patterns"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 2,
+  "content": "Routine Preventive Medical Care\nIndividuals with obesity often do not receive the same preventive standards of care as those without obesity. Examples of preventive medical care (depending upon gender and age) may include:\n\u2022 Breast cancer screening\n\u2022 Gynecological exam with pap smear (which may include assessment of human papilloma virus)\n\u2022 Prostate cancer screening\n\u2022 Colorectal cancer screening\n\u2022 Immunizations\n\u2022 Osteoporosis screening\n\u2022 Tobacco, alcohol, and unhealthy drug use screening\n\u2022 Other standard preventive health screening",
+  "section": "History and Physical Exam",
+  "topics": [
+    "preventive care",
+    "screening",
+    "health maintenance"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "screening",
+            "preventive care",
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "cancer screening guidelines",
+            "preventive care standards",
+            "screening intervals",
+            "obesity-related health risks"
+          ],
+          "skills": [
+            "preventive care planning",
+            "risk assessment",
+            "screening implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "primary care, preventive medicine"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-appropriate screening",
+            "gender-specific care"
+          ],
+          "knowledge": [
+            "life-course preventive care needs",
+            "gender-specific screening requirements"
+          ],
+          "skills": [
+            "age-appropriate care planning",
+            "preventive care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "monitoring health status",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "screening intervals",
+            "follow-up protocols"
+          ],
+          "skills": [
+            "care coordination",
+            "preventive care scheduling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "ongoing care management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "gender-specific (male/female)"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> A.13",
+      "A.13 -> B.10",
+      "A.12 -> B.10"
+    ],
+    "prerequisites": [
+      "knowledge of preventive care guidelines",
+      "understanding of screening protocols",
+      "familiarity with gender-specific health needs"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "screening",
+            "preventive care",
+            "comorbidity assessment"
+          ],
+          "knowledge": [
+            "cancer screening guidelines",
+            "preventive care standards",
+            "screening intervals",
+            "obesity-related health risks"
+          ],
+          "skills": [
+            "preventive care planning",
+            "risk assessment",
+            "screening implementation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-appropriate screening",
+            "gender-specific care"
+          ],
+          "knowledge": [
+            "life-course preventive care needs",
+            "gender-specific screening requirements"
+          ],
+          "skills": [
+            "age-appropriate care planning",
+            "preventive care coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring health status",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "screening intervals",
+            "follow-up protocols"
+          ],
+          "skills": [
+            "care coordination",
+            "preventive care scheduling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 120
+  }
+}

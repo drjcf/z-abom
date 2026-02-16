@@ -1,0 +1,220 @@
+{
+  "doc_id": "COPD and Sleep Apnea Overlap - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nCOPD and Sleep Apnea Overlap\n\nContinuing Education Activity\nOverlap syndrome, a condition characterized by the concurrent presence of chronic obstructive pulmonary disease and obstructive sleep apnea within an individual, is a challenging diagnosis, given the overlapping symptoms of the 2 illnesses and the lack of established guidelines for screening chronic obstructive pulmonary disease patients for obstructive sleep apnea. Profound nocturnal oxygen desaturations cause an overall worse quality of life and a significant increase in pulmonary hypertension, atrial fibrillation, and right heart failure in patients with overlap syndrome.\n\nObjectives:\n- Identify key clinical features indicative of overlap syndrome.\n- Implement standardized diagnostic protocols\n- Apply evidence-based interventions\n- Coordinate interdisciplinary care",
+  "section": "Introduction and Overview",
+  "topics": [
+    "overlap syndrome",
+    "education objectives",
+    "clinical significance"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "assess interactions"
+          ],
+          "knowledge": [
+            "COPD pathophysiology",
+            "sleep apnea mechanisms",
+            "overlap syndrome"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "condition recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pulmonary/sleep medicine"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess complications"
+          ],
+          "knowledge": [
+            "cardiovascular complications",
+            "pulmonary hypertension"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "cardiopulmonary complications"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "manage complications"
+          ],
+          "knowledge": [
+            "oxygen desaturation",
+            "heart failure management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complex comorbidity management"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "coordinate care"
+          ],
+          "knowledge": [
+            "interdisciplinary management"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> A.10",
+      "A.10 -> B.8",
+      "B.8 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of respiratory physiology",
+      "knowledge of sleep disorders",
+      "cardiopulmonary assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "assess interactions"
+          ],
+          "knowledge": [
+            "COPD pathophysiology",
+            "sleep apnea mechanisms",
+            "overlap syndrome"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "condition recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "assess complications"
+          ],
+          "knowledge": [
+            "cardiovascular complications",
+            "pulmonary hypertension"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "manage complications"
+          ],
+          "knowledge": [
+            "oxygen desaturation",
+            "heart failure management"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "coordinate care"
+          ],
+          "knowledge": [
+            "interdisciplinary management"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "doc_id": "Obesity Surgery Indications and Contraindications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Anatomy and Physiology\nUnderstanding the anatomical alterations the gastrointestinal tract undergoes, is the key to grasping the mechanism of action of weight loss surgery. Laparoscopic sleeve gastrectomy (LSG) and laparoscopic Roux-en-Y gastric bypass (LRYGB) are the 2 main types of surgeries that are current standards of care in weight loss surgery.\n\nWith LSG the less complex; the lower portion of the stomach is divided and removed from the patient. The new smaller stomach or \"sleeve,\" forces the patient to eat smaller portions, and consume fewer calories. Patients become full after smaller portions than they could previously tolerate because the stomach is a fraction of the size it was before surgery. In addition to this mechanical benefit from having a smaller stomach, researchers believe that there is a hormonal benefit. Several hormones that affect satiety and hunger are produced in the removed portion of the stomach.\n\nThe second type of surgery, LRYGB is a more involved procedure where the transit of food along the gastrointestinal (GI) tract is rerouted to achieve a change in the absorptive capacity for calories. The stomach is divided into a small pouch that connects to the small intestine further down the GI tract. This effectively creates a new path for food to travel in which the proximal portion of the small intestine is skipped or \"bypassed.\"\n\nOther proposed mechanisms of action that contribute to weight loss after RYGB are changed in the gut microbiota, bile acids, and energy expenditure. Although these have been observed in several animal models, it is unknown exactly how these changes lead to weight loss.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "surgical procedures",
+    "LSG",
+    "LRYGB",
+    "mechanism of action"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "anatomical changes in bariatric surgery",
+            "LSG mechanism of action",
+            "RYGB mechanism of action",
+            "physiological effects of bariatric surgery"
+          ],
+          "steps": [
+            "understanding surgical options",
+            "mechanism of action"
+          ],
+          "skills": [
+            "surgical anatomy interpretation",
+            "explaining surgical mechanisms to patients"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "anatomical diagram interpretation",
+            "mechanism explanation vignettes"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery consultation and follow-up"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "physiological mechanisms of weight regulation",
+            "gut hormone effects on appetite"
+          ],
+          "steps": [
+            "understanding physiological factors"
+          ],
+          "skills": [
+            "interpreting physiological mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ about physiological mechanisms"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity pathophysiology assessment"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.3,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "post-surgical anatomy",
+            "potential complications framework"
+          ],
+          "steps": [
+            "understanding anatomical changes"
+          ],
+          "skills": [
+            "anatomical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "anatomical complication scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> A.11",
+      "A.11 -> B.8"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "surgical principles understanding",
+      "endocrine system knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "anatomical diagram interpretation",
+          "mechanism explanation vignettes"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "anatomical changes in bariatric surgery",
+            "LSG mechanism of action",
+            "RYGB mechanism of action",
+            "physiological effects of bariatric surgery"
+          ],
+          "steps": [
+            "understanding surgical options",
+            "mechanism of action"
+          ],
+          "skills": [
+            "surgical anatomy interpretation",
+            "explaining surgical mechanisms to patients"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

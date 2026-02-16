@@ -1,0 +1,193 @@
+{
+  "doc_id": "Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology and Epidemiology\nObesity is the result of an imbalance between daily energy intake and energy expenditure, resulting in excessive weight gain. Obesity is a multifactorial disease caused by a myriad of genetic, cultural, and societal factors. Various genetic studies have shown that obesity is extremely heritable, with numerous genes identified with adiposity and weight gain. Other causes of obesity include reduced physical activity, insomnia, endocrine disorders, medications, the accessibility and consumption of excess carbohydrates and high-sugar foods, and decreased energy metabolism. The most common syndromes associated with obesity include Prader-Willi syndrome and MC4R syndromes, less commonly fragile X, Bardet-Beidl syndrome, Wilson Turner congenital leptin deficiency, and Alstrom syndrome.\n\nNearly one-third of adults and about 17% of adolescents in the United States are obese. According to the Centers for Disease Control and Prevention (CDC)'s 2011-2012 data, one out of five adolescents, one out of six elementary school-age children, and one out of 12 preschool-age children are obese. Obesity is more prevalent in African Americans, followed by Hispanics and Whites. Southern US states have the highest prevalence, followed by the Midwest, Northeast, and the West. Obesity rates are increasing at a staggering rate worldwide, affecting over 500 million adults.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "causes of obesity",
+    "prevalence",
+    "demographic patterns"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of obesity"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "identify genetic causes",
+            "identify environmental factors",
+            "assess metabolic factors"
+          ],
+          "knowledge": [
+            "genetic syndromes",
+            "environmental contributors",
+            "metabolic causes",
+            "medication effects",
+            "endocrine disorders"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causality assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care and specialty settings"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify age-specific considerations"
+          ],
+          "knowledge": [
+            "epidemiology across age groups",
+            "demographic patterns"
+          ],
+          "skills": [
+            "population health assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Statistics interpretation"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "public health and clinical practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "sleep disorders"
+          ],
+          "skills": [
+            "comorbidity recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multi-specialty care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.9",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "basic pathophysiology",
+      "genetics knowledge",
+      "epidemiology principles",
+      "statistical interpretation"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify genetic causes",
+            "identify environmental factors",
+            "assess metabolic factors"
+          ],
+          "knowledge": [
+            "genetic syndromes",
+            "environmental contributors",
+            "metabolic causes",
+            "medication effects",
+            "endocrine disorders"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causality assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "sleep disorders"
+          ],
+          "skills": [
+            "comorbidity recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "Statistics interpretation"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "identify age-specific considerations"
+          ],
+          "knowledge": [
+            "epidemiology across age groups",
+            "demographic patterns"
+          ],
+          "skills": [
+            "population health assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 500
+  }
+}

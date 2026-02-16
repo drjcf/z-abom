@@ -1,0 +1,277 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part01",
+  "chunk_index": 3,
+  "content": "Table of Contents Part 1:\nThe Disease of Obesity\nPhysiology and Pathophysiology of Energy Regulation\nEpigenetics\nShared Decision Making\nObesity-Focused Assessment\nSocial Consequences Affecting Children with Obesity\n- Adverse Childhood Experiences (ACEs)\n- Bullying\n- Obesity Stigma & Victimization\n- Health-Related Quality of Life\n- Gender Diversity & Obesity\n- Racism & Obesity\n- Food Insecurity\nDifferential Diagnosis\nReview of Systems\nPhysical Exam\nDiagnostic Work Up",
+  "section": "Contents",
+  "topics": [
+    "table of contents",
+    "document structure"
+  ],
+  "boundary_type": "section_list",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.1",
+        "relevance": 0.9,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity disease concepts",
+            "energy regulation"
+          ],
+          "skills": [
+            "comprehensive history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "foundational knowledge"
+      },
+      {
+        "task_id": "A.2",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "review of systems",
+            "social determinants",
+            "ACEs",
+            "food insecurity"
+          ],
+          "skills": [
+            "comprehensive history taking",
+            "social history assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.3",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "physical exam components",
+            "obesity-specific findings"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "differential diagnosis",
+            "pathophysiology"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic workup"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "shared decision making principles"
+          ],
+          "skills": [
+            "patient communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "treatment planning"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> A.11",
+      "A.3 -> A.11",
+      "A.11 -> B.1"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "clinical examination skills",
+      "communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity disease concepts",
+            "energy regulation"
+          ],
+          "skills": [
+            "comprehensive history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "review of systems",
+            "social determinants",
+            "ACEs",
+            "food insecurity"
+          ],
+          "skills": [
+            "comprehensive history taking",
+            "social history assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "physical exam components",
+            "obesity-specific findings"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "differential diagnosis",
+            "pathophysiology"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "MCQ",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "shared decision making principles"
+          ],
+          "skills": [
+            "patient communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

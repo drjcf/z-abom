@@ -1,0 +1,192 @@
+{
+  "doc_id": "Binge Eating Disorder - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Evaluation\nPsychiatric Screening for Binge Eating Disorder\nSeveral screening questionnaires are used to assess for various eating disorders. Questionnaires used to evaluate binge eating disorders include:\n- Binge eating scale\n- Three-factor eating questionnaire\n- Body shape questionnaire\n- Eating disorders examination\n- Structured clinical interview for the diagnosis of DSM disorders\n- Questionnaire of eating and weight patterns\n\nAdditional Evaluation\nIn patients with suspected binge eating disorder, further evaluation for potential comorbid conditions should also be performed. Medical status evaluation should notably include the following comorbidities associated with binge eating disorder.",
+  "section": "Evaluation",
+  "topics": [
+    "screening tools",
+    "psychiatric assessment",
+    "medical evaluation"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "clinical features",
+    "comorbidities"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "screening",
+            "assessment tools"
+          ],
+          "knowledge": [
+            "binge eating disorder screening tools",
+            "eating behavior questionnaires",
+            "psychiatric evaluation methods"
+          ],
+          "skills": [
+            "administering screening tools",
+            "interpreting questionnaire results"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient obesity clinic, psychiatric evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity assessment",
+            "medical status evaluation"
+          ],
+          "knowledge": [
+            "binge eating disorder comorbidities",
+            "medical complications"
+          ],
+          "skills": [
+            "identifying related conditions",
+            "comprehensive evaluation planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "comprehensive obesity evaluation"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "eating disorder diagnosis"
+          ],
+          "knowledge": [
+            "differential diagnosis of eating disorders",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "interpreting diagnostic tools"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> A.12",
+      "A.12 -> B.4",
+      "A.11 -> B.9"
+    ],
+    "prerequisites": [
+      "psychiatric assessment skills",
+      "understanding of eating disorders",
+      "knowledge of screening tools",
+      "medical evaluation competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "screening",
+            "assessment tools"
+          ],
+          "knowledge": [
+            "binge eating disorder screening tools",
+            "eating behavior questionnaires",
+            "psychiatric evaluation methods"
+          ],
+          "skills": [
+            "administering screening tools",
+            "interpreting questionnaire results"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "comorbidity assessment",
+            "medical status evaluation"
+          ],
+          "knowledge": [
+            "binge eating disorder comorbidities",
+            "medical complications"
+          ],
+          "skills": [
+            "identifying related conditions",
+            "comprehensive evaluation planning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "eating disorder diagnosis"
+          ],
+          "knowledge": [
+            "differential diagnosis of eating disorders",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "interpreting diagnostic tools"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part02",
+  "chunk_index": 2,
+  "content": "Heart Disease Definitions (continued)\n\nHFrEF: Heart failure with reduced ejection fraction, formerly known as 'systolic heart failure.' Patients have symptoms and signs of heart failure and LVEF < 50%. At least partially due to increased circulating mineralocorticoids among patients with abdominal obesity and adiposopathy, patients with HFrEF (and HFpEF) may disproportionately benefit with mineralocorticoid receptor antagonism (e.g., spironolactone).\n\nCoronary Artery Calcium: A radiologic measure of calcified plaque in the coronary arteries, as measured by computerized tomography (CT). Coronary artery calcium (CAC) correlates to the fat surrounding the heart (epicardial adipose tissue), as well as other 'ectopic' fat depots (visceral fat). A CAC score > 100 Agatston units may help identify patients at risk for atherosclerotic cardiovascular disease (ASCVD) events.\n\nPerivascular fat attenuation index (FAI): A measure of perivascular fat attenuation on coronary CT angiography (CTA), which may improve ASCVD risk prediction and re-stratification over coronary CT alone by providing a quantitative measure of coronary inflammation.",
+  "section": "Definitions",
+  "topics": [
+    "heart failure",
+    "coronary calcium",
+    "diagnostic measures"
+  ],
+  "boundary_type": "definition_list",
+  "context_needed": [
+    "previous HFpEF definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiac imaging interpretation"
+          ],
+          "knowledge": [
+            "coronary artery calcium scoring",
+            "perivascular fat assessment",
+            "CT angiography interpretation"
+          ],
+          "skills": [
+            "interpreting cardiac imaging studies",
+            "risk assessment using imaging markers"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "cardiovascular risk assessment in obesity"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular complications assessment"
+          ],
+          "knowledge": [
+            "heart failure types",
+            "obesity-related cardiac complications",
+            "cardiovascular risk markers"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complications management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "cardiac condition diagnosis"
+          ],
+          "knowledge": [
+            "HFrEF pathophysiology",
+            "obesity-related cardiac conditions"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "cardiac complications in obesity"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.7 -> A.10",
+      "A.10 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic cardiology knowledge",
+      "imaging interpretation skills",
+      "cardiovascular pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "image interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "cardiac imaging interpretation"
+          ],
+          "knowledge": [
+            "coronary artery calcium scoring",
+            "perivascular fat assessment",
+            "CT angiography interpretation"
+          ],
+          "skills": [
+            "interpreting cardiac imaging studies",
+            "risk assessment using imaging markers"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "cardiovascular complications assessment"
+          ],
+          "knowledge": [
+            "heart failure types",
+            "obesity-related cardiac complications",
+            "cardiovascular risk markers"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "cardiac condition diagnosis"
+          ],
+          "knowledge": [
+            "HFrEF pathophysiology",
+            "obesity-related cardiac conditions"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

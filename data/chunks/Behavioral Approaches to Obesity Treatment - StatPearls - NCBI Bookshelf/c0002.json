@@ -1,0 +1,174 @@
+{
+  "doc_id": "Behavioral Approaches to Obesity Treatment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Six stages in the transtheoretical model of change are worth reviewing:\n1. Pre-contemplation (I can't/won't)\n2. Contemplation (I might)\n3. Preparation/determination (I will)\n4. Action (I am doing)\n5. Maintenance (I am still doing)\n6. Relapse to the undesired behavior or, very rarely, termination with no desire to resume the behavior after an extended maintenance period.\n\nMI is a counseling approach with relational (principles) and technical (processes) components. The principles of motivational interviewing can be strategically applied to the patient's stage of change. They include expressing empathy, avoiding arguments or rolling with resistance, developing discrepancy, creating and resolving ambivalence, and supporting self-efficacy. MI processes include engaging, focusing, evoking, and planning.",
+  "section": "Stages of Change",
+  "topics": [
+    "transtheoretical model",
+    "motivational interviewing principles"
+  ],
+  "boundary_type": "conceptual_framework",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "stages of change model",
+            "motivational interviewing principles",
+            "behavioral counseling techniques",
+            "patient readiness assessment"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "stage-matched interventions",
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient behavioral counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "patient engagement techniques",
+            "shared decision-making principles"
+          ],
+          "skills": [
+            "empathetic communication",
+            "resistance management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient consultation"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "professional communication",
+            "patient-centered care principles"
+          ],
+          "skills": [
+            "ethical counseling approaches"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "adolescent",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.4 -> B.2",
+      "B.4 -> B.3",
+      "B.4 -> B.10",
+      "B.1 -> B.4"
+    ],
+    "prerequisites": [
+      "basic counseling skills",
+      "communication principles",
+      "behavioral psychology fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "stages of change model",
+            "motivational interviewing principles",
+            "behavioral counseling techniques",
+            "patient readiness assessment"
+          ],
+          "skills": [
+            "motivational interviewing",
+            "stage-matched interventions",
+            "behavioral counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "patient engagement techniques",
+            "shared decision-making principles"
+          ],
+          "skills": [
+            "empathetic communication",
+            "resistance management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

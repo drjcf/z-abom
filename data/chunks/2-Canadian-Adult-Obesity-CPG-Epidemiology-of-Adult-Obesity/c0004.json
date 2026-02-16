@@ -1,0 +1,239 @@
+{
+  "doc_id": "2-Canadian-Adult-Obesity-CPG-Epidemiology-of-Adult-Obesity",
+  "chunk_index": 4,
+  "content": "Obesity is a chronic disease characterized by the presence of excessive and/or dysfunctional adipose tissue that impairs health and wellbeing. Obesity is a complex disease in both its etiology and pathophysiology. In epidemiological research, obesity is often determined using the body mass index (BMI), calculated as weight in kilograms divided by height in metres squared (kg/m2). Obesity is defined as a BMI greater than or equal to 30 kg/m2 and further divided into subgroups: Class I: BMI 30\u201334.9 kg/m2, Class II: BMI 35\u201339.9 kg/m2 and Class III: BMI \u2265 40 kg/m2. The term severe obesity is used for individuals with a BMI \u2265 35 kg/m2.\n\nDue to its ease of measurement, BMI is often used to estimate the health risks associated with excess body weight. Increasing BMI is associated with increased health risks. Other anthropometric measures such as waist circumference, waist-to-hip ratio and skinfold measures are used as proxies of total or abdominal adiposity and to estimate how obesity and abdominal obesity impact. These measures also have limitations related to validity and reliability, and as with BMI do not directly measure total or regional body fat.",
+  "section": "Obesity Definition and Measurement",
+  "topics": [
+    "obesity definition",
+    "BMI classification",
+    "measurement methods"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "anthropometric measurements"
+          ],
+          "knowledge": [
+            "BMI classification system",
+            "waist circumference measurement",
+            "waist-to-hip ratio",
+            "skinfold measures"
+          ],
+          "skills": [
+            "anthropometric measurement techniques",
+            "BMI calculation",
+            "interpretation of measurements"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "obesity classification",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity definition",
+            "BMI classification system",
+            "health risk correlation"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment methods"
+          ],
+          "knowledge": [
+            "limitations of anthropometric measures",
+            "relationship to total/regional body fat"
+          ],
+          "skills": [
+            "interpretation of body composition measures"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty obesity care"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "disease characterization"
+          ],
+          "knowledge": [
+            "obesity as chronic disease",
+            "complex etiology",
+            "pathophysiology concepts"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "specialty obesity care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "applicable across all age groups"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.5",
+      "A.4 -> A.10",
+      "A.10 -> A.11",
+      "A.5 -> B.10"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "anthropometric measurement techniques",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "anthropometric measurements"
+          ],
+          "knowledge": [
+            "BMI classification system",
+            "waist circumference measurement",
+            "waist-to-hip ratio",
+            "skinfold measures"
+          ],
+          "skills": [
+            "anthropometric measurement techniques",
+            "BMI calculation",
+            "interpretation of measurements"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "body composition assessment methods"
+          ],
+          "knowledge": [
+            "limitations of anthropometric measures",
+            "relationship to total/regional body fat"
+          ],
+          "skills": [
+            "interpretation of body composition measures"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "obesity classification",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity definition",
+            "BMI classification system",
+            "health risk correlation"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "disease characterization"
+          ],
+          "knowledge": [
+            "obesity as chronic disease",
+            "complex etiology",
+            "pathophysiology concepts"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

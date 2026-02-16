@@ -1,0 +1,199 @@
+{
+  "doc_id": "Counseling Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Obesity is an increasing global challenge for healthcare providers. According to the World Health Organization, the worldwide prevalence of obesity has nearly tripled since 1975, with more than 1.9 billion adults overweight and 650 million with obesity in 2016. Obesity is associated with a lower life expectancy. It is a risk factor for several chronic diseases, such as hypertension, coronary heart disease, and diabetes, as well as a range of mental disorders. Many individuals with obesity experience discrimination and stigmatization. Global healthcare costs for patients with obesity are approximately 30% higher than for individuals without obesity.\n\nThe literature demonstrates the importance of the physician-patient relationship and frequent clinical interactions in improving patient outcomes in obesity, including adherence to medications, higher motivation, and uptake of preventative care activities. Therefore, healthcare practitioners must develop a framework and utilize proper tools to counsel their patients and improve their communication regarding weight management. Specific barriers exist within the medical community related to counseling patients with overweight or obesity. Many clinicians do not think counseling is feasible for various reasons, including time constraints and lack of appropriate training. Additionally, studies show that healthcare practitioners have negative attitudes toward patients with excess weight and often blame psychological and behavioral factors as the root causes of obesity.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "healthcare challenges",
+    "physician-patient relationship"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity complications",
+            "comorbidity patterns",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "general practice, chronic disease management"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "physician-patient relationship",
+            "communication barriers",
+            "counseling challenges"
+          ],
+          "skills": [
+            "patient engagement",
+            "therapeutic alliance building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "weight stigma",
+            "professional attitudes",
+            "ethical considerations"
+          ],
+          "skills": [
+            "professional behavior",
+            "bias recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiological trends",
+            "healthcare costs",
+            "evidence-based practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.1 -> C.4",
+      "A.10 -> B.1",
+      "C.4 -> C.5"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "communication skills",
+      "professional ethics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "obesity complications",
+            "comorbidity patterns",
+            "mortality risk"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "physician-patient relationship",
+            "communication barriers",
+            "counseling challenges"
+          ],
+          "skills": [
+            "patient engagement",
+            "therapeutic alliance building"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "weight stigma",
+            "professional attitudes",
+            "ethical considerations"
+          ],
+          "skills": [
+            "professional behavior",
+            "bias recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "epidemiological trends",
+            "healthcare costs",
+            "evidence-based practice"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "doc_id": "Laparoscopic Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Anatomy and Physiology\nTo perform a laparoscopic gastric bypass, the clinician must have a thorough understanding of the entire intraabdominal cavity. There are many different organs involved, but this operation intimately involves the stomach, small intestine, liver, spleen, transverse colon and its mesentery, and diaphragm.\n\nThe stomach is perhaps the most important organ to understand anatomically. It is a muscular tube that generally makes a \"reversed C\" contour when viewed from anterior to posterior. It begins at the lower esophageal sphincter and ends as it continues as the first portion of the duodenum. It is divided into the cardia (just distal to GE junction), fundus (abutting the left diaphragm), body, antrum, and pylorus (most distal portion entering the duodenum). The lesser curvature lies beneath the medial segments of the liver and is attached to it via the gastrohepatic ligament (the lesser omentum). The spleen lies in the left upper quadrant and is attached to the greater curvature of the stomach by the gastrosplenic ligament (containing the short gastric vessels).\n\nThe duodenum is divided into four portions. The second portion of the duodenum contains the duodenal papilla which is the opening on the medial portion of the duodenum that allows the common bile duct and pancreatic duct to drain into the alimentary tract. The fourth portion of the duodenum emerges from the retroperitoneum and traverses the transverse mesocolon at the ligament of Treitz to become the jejunum. The jejunum lies in the intraperitoneal cavity and transitions into the ileum, which leads to the large intestine at the ileocecal valve. The average small bowel length is approximately 500 cm but can range from as little as 200 cm to about 800 cm.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "surgical anatomy",
+    "gastrointestinal anatomy",
+    "anatomical relationships"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "surgical anatomy for gastric bypass",
+            "gastrointestinal tract anatomy",
+            "anatomical considerations for bariatric surgery"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying anatomical landmarks"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "anatomical diagram interpretation",
+            "surgical case vignettes"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery preparation and assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.5,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "anatomical basis of surgical complications",
+            "post-surgical anatomy changes"
+          ],
+          "skills": [
+            "identifying potential anatomical complications",
+            "understanding post-surgical changes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical complications vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "anatomical basis of GI complications",
+            "structural considerations in obesity"
+          ],
+          "skills": [
+            "anatomical reasoning",
+            "surgical risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic anatomy knowledge",
+      "surgical principles understanding",
+      "medical imaging interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "anatomical diagram interpretation",
+          "surgical case vignettes"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "surgical anatomy for gastric bypass",
+            "gastrointestinal tract anatomy",
+            "anatomical considerations for bariatric surgery"
+          ],
+          "skills": [
+            "understanding surgical anatomy",
+            "identifying anatomical landmarks"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 320
+  }
+}

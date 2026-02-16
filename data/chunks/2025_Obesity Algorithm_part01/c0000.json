@@ -1,0 +1,80 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part01",
+  "chunk_index": 0,
+  "content": "--- Page 1 ---\nObesity Algorithm\u00ae 2025\nOMA Obesity Algorithm IX - January 2025\n\u00a9Obesity Medicine Association. All rights reserved. Materials may not be reproduced, redistributed, or translated without the written permission from the Obesity Medicine Association.\nOBESITYMEDICINE.ORG",
+  "section": "Cover Page",
+  "topics": [
+    "document identification",
+    "copyright"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 1.0,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based clinical guidelines",
+            "standardized algorithms"
+          ],
+          "skills": [
+            "applying clinical algorithms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "general obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "C.5 -> all clinical tasks",
+      "C.5 -> B.1-B.11"
+    ],
+    "prerequisites": [
+      "understanding of clinical practice guidelines",
+      "basic medical knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evidence-based clinical guidelines",
+            "standardized algorithms"
+          ],
+          "skills": [
+            "applying clinical algorithms"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 75
+  }
+}

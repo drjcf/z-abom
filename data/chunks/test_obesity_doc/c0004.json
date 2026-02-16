@@ -1,0 +1,216 @@
+{
+  "doc_id": "test_obesity_doc",
+  "chunk_index": 4,
+  "content": "Follow-up and Monitoring\nRegular weight checks\nMetabolic panel monitoring\nAssessment of comorbidities\nTreatment selection should be individualized based on patient BMI, comorbidities, and preferences.",
+  "section": "Monitoring",
+  "topics": [
+    "follow-up care",
+    "patient monitoring",
+    "treatment selection"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "treatment options"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "regular monitoring",
+            "follow-up assessment"
+          ],
+          "knowledge": [
+            "weight tracking",
+            "metabolic monitoring",
+            "comorbidity assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "clinical assessment",
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "longitudinal care management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "metabolic panel monitoring"
+          ],
+          "knowledge": [
+            "laboratory test interpretation",
+            "metabolic parameters"
+          ],
+          "skills": [
+            "lab test ordering",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "ongoing patient monitoring"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessment of comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "clinical assessment",
+            "diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comprehensive care"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "treatment individualization"
+          ],
+          "knowledge": [
+            "patient-centered care",
+            "treatment selection criteria"
+          ],
+          "skills": [
+            "shared decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "treatment planning"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.10 -> A.6",
+      "B.10 -> A.12",
+      "B.1 -> B.10"
+    ],
+    "prerequisites": [
+      "understanding of metabolic parameters",
+      "clinical assessment skills",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "regular monitoring",
+            "follow-up assessment"
+          ],
+          "knowledge": [
+            "weight tracking",
+            "metabolic monitoring",
+            "comorbidity assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "clinical assessment",
+            "lab interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "metabolic panel monitoring"
+          ],
+          "knowledge": [
+            "laboratory test interpretation",
+            "metabolic parameters"
+          ],
+          "skills": [
+            "lab test ordering",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessment of comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "clinical assessment",
+            "diagnosis"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 60
+  }
+}

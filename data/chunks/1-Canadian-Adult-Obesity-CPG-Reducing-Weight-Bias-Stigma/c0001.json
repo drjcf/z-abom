@@ -1,0 +1,188 @@
+{
+  "doc_id": "1-Canadian-Adult-Obesity-CPG-Reducing-Weight-Bias-Stigma",
+  "chunk_index": 1,
+  "content": "Introduction\n\nPeople living with obesity frequently experience weight bias, stigma and discrimination. The role that these play in obesity management has, until recently, been poorly understood. This chapter provides an overview of these constructs, using the best available evidence to illustrate how they influence obesity development, diagnosis, management and prevention. This is the first time that weight bias, stigma and discrimination have been included in Canadian clinical practice guidelines for obesity, in recognition of emerging and compelling evidence that they represent a significant challenge to practice and policy. For questions related to lived experience of obesity and of clinical care, qualitative methods are the appropriate research approach.",
+  "section": "Introduction",
+  "topics": [
+    "weight bias",
+    "stigma",
+    "discrimination",
+    "guidelines overview"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychosocial assessment",
+            "barriers to care"
+          ],
+          "knowledge": [
+            "weight bias impact",
+            "stigma effects",
+            "discrimination patterns"
+          ],
+          "skills": [
+            "sensitive history taking",
+            "bias recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "ethical considerations",
+            "professional conduct"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "bias recognition",
+            "discrimination effects"
+          ],
+          "skills": [
+            "professional communication",
+            "ethical practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "ethical scenarios"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all healthcare settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "qualitative research methods",
+            "evidence interpretation"
+          ],
+          "skills": [
+            "research assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "research and clinical practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "all age groups"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> C.4",
+      "C.4 -> C.5",
+      "A.2 -> B.1"
+    ],
+    "prerequisites": [
+      "basic clinical ethics",
+      "research methodology understanding",
+      "professional communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "psychosocial assessment",
+            "barriers to care"
+          ],
+          "knowledge": [
+            "weight bias impact",
+            "stigma effects",
+            "discrimination patterns"
+          ],
+          "skills": [
+            "sensitive history taking",
+            "bias recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "ethical scenarios"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "ethical considerations",
+            "professional conduct"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "bias recognition",
+            "discrimination effects"
+          ],
+          "skills": [
+            "professional communication",
+            "ethical practice"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "qualitative research methods",
+            "evidence interpretation"
+          ],
+          "skills": [
+            "research assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 120
+  }
+}

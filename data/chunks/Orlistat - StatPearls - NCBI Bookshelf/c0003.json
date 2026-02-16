@@ -1,0 +1,202 @@
+{
+  "doc_id": "Orlistat - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Administration\nAvailable Dosage Forms and Strengths\nOrlistat is available in oral tablet formulations, with strengths of 60 mg (available over the counter) and 120 mg (prescription product).\n\nAdult Dosage\nThe recommended orlistat prescription dosage is 120 mg capsule orally thrice daily. The administration is during or within 1 hour after the fat-containing meal. The dosage of more than 120 mg/d has no additional benefit. The recommendation is that the patient adheres to a nutritionally balanced, low-calorie diet with less than 30% of calories from fat.\n\nIf the patient misses the meal, they can omit the orlistat dose. If the patient misses the dose of orlistat and it has been more than 2 hours past the fat-containing meal, then the patient can skip that dose since, by that time, most of the fat absorption has already occurred, and the medication would not work effectively. Since orlistat reduces the absorption of fat-soluble vitamins, patients should take multivitamin supplements (containing fat-soluble vitamins) daily. Administration of multivitamin supplements should be at a gap of more than 2 hours after the orlistat administration.\n\nSpecific Patient Populations\nRenal impairment: Orlistat is considered safe for use in patients with renal impairment.\nHepatic impairment: Caution is advised when prescribing orlistat to patients with obstructed bile ducts and abnormal liver function tests.\nPregnancy considerations: Orlistat is contraindicated during pregnancy, as it was previously classified as an FDA pregnancy category X drug. Patients undergoing orlistat therapy should receive counseling regarding the importance of contraception.\nBreastfeeding considerations: Orlistat is minimally absorbed in the body, with only a small amount detected in breast milk. However, orlistat inhibits the absorption of fat-soluble vitamins, so breastfeeding mothers should take a multivitamin supplement containing these vitamins.\nPediatric patients: Orlistat is FDA-approved for long-term treatment of obesity in children aged 12 and older.\nOlder patients: Studies have indicated the efficacy of orlistat in the older patient population. Orlistat is FDA-approved in older patients with obesity.",
+  "section": "Administration and Patient Populations",
+  "topics": [
+    "dosing",
+    "special populations",
+    "administration guidelines"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "previous safety considerations"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "medication dosing",
+            "administration timing",
+            "missed dose management",
+            "supplement considerations"
+          ],
+          "knowledge": [
+            "orlistat formulations",
+            "dosage guidelines",
+            "timing with meals",
+            "vitamin supplementation requirements"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient counseling",
+            "dosage adjustment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient medication management"
+      },
+      {
+        "task_id": "B.9",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication adjustments in special populations",
+            "contraindication assessment"
+          ],
+          "knowledge": [
+            "renal impairment considerations",
+            "hepatic impairment precautions",
+            "pregnancy/lactation management"
+          ],
+          "skills": [
+            "clinical decision making",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "complex patient management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.11",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific considerations"
+          ],
+          "knowledge": [
+            "pediatric use guidelines",
+            "geriatric considerations"
+          ],
+          "skills": [
+            "life-course appropriate prescribing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "age-specific care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric (\u226512 years)",
+      "adult",
+      "geriatric",
+      "pregnant/lactating women",
+      "renal impaired",
+      "hepatic impaired"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.9 (special populations)",
+      "B.5 -> B.11 (age-specific care)",
+      "B.9 -> B.2 (dietary considerations)"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "clinical assessment skills",
+      "nutritional knowledge",
+      "patient counseling skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication dosing",
+            "administration timing",
+            "missed dose management",
+            "supplement considerations"
+          ],
+          "knowledge": [
+            "orlistat formulations",
+            "dosage guidelines",
+            "timing with meals",
+            "vitamin supplementation requirements"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient counseling",
+            "dosage adjustment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.9",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "medication adjustments in special populations",
+            "contraindication assessment"
+          ],
+          "knowledge": [
+            "renal impairment considerations",
+            "hepatic impairment precautions",
+            "pregnancy/lactation management"
+          ],
+          "skills": [
+            "clinical decision making",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "age-specific considerations"
+          ],
+          "knowledge": [
+            "pediatric use guidelines",
+            "geriatric considerations"
+          ],
+          "skills": [
+            "life-course appropriate prescribing"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

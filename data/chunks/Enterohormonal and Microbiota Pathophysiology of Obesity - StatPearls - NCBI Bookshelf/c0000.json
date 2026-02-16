@@ -1,0 +1,206 @@
+{
+  "doc_id": "Enterohormonal and Microbiota Pathophysiology of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Introduction\nObesity has become a major public health crisis, with hundreds of millions of people classified as overweight in recent decades. A vast number of research studies are investigating methods to mitigate this threat to human health. Obesity is the excessive fat accumulation in body tissues, most commonly measured by body mass index (BMI). However, the causes of obesity are numerous and very complex. Many biomedical, socioeconomic, cultural, and other factors contribute to the onset of obesity. Characteristic Western lifestyle features, including energy-intense diets, high meat consumption, a sedentary lifestyle, and the consumption of ultra-processed foods contribute to this phenomenon. The impact of other factors is less well understood, such as a family history of obesity and stress. Therefore, practitioners must treat patients with obesity holistically and comprehensively.\n\nOne contributor to the pathophysiology of obesity that has garnered particular interest is the composition of gut microbiota, which may be defined as the microbes that live on us and within us. The microbiota genome may be referred to as the \"microbiome.\" Research into the role of gut microbiota affecting host metabolism and homeostasis and their effect on disease processes began with Metchnikoff in the early 1900s.",
+  "section": "Introduction",
+  "topics": [
+    "obesity overview",
+    "public health impact",
+    "gut microbiota introduction"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "multifactorial etiology of obesity",
+            "role of gut microbiota",
+            "lifestyle factors",
+            "genetic factors",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causation analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care and specialty settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "relationship between obesity and comorbidities",
+            "complex pathophysiology"
+          ],
+          "skills": [
+            "condition identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "research foundations",
+            "evidence-based approach to obesity"
+          ],
+          "skills": [
+            "scientific literature interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "research and clinical practice"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.4,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "BMI measurement and interpretation"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "screening and assessment"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.4 -> A.11",
+      "C.5 -> A.11"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "understanding of research methodology",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "multifactorial etiology of obesity",
+            "role of gut microbiota",
+            "lifestyle factors",
+            "genetic factors",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "causation analysis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "relationship between obesity and comorbidities",
+            "complex pathophysiology"
+          ],
+          "skills": [
+            "condition identification"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "research foundations",
+            "evidence-based approach to obesity"
+          ],
+          "skills": [
+            "scientific literature interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

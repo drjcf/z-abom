@@ -1,0 +1,223 @@
+{
+  "doc_id": "Obesity in Pediatric Patients - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nObesity in Pediatric Patients\n\nAuthors\nSharon F. Daley; Palanikumar Balasundaram.\nAffiliations\nCape Cod Hospital, Hyannis, MA\nUniversity of Illinois College Medicine of Rockford, & Javon Bea Hospital, Mercy Health System, IL\n\nContinuing Education Activity\nChildhood obesity is one of the most prevalent chronic conditions in pediatric populations and has escalated into a global epidemic. Genetic, physiological, environmental, and socioeconomic factors contribute to the development of this condition. Childhood obesity increases the likelihood of adult obesity and places affected individuals at risk for serious short- and long-term adverse health outcomes and comorbidities. In the U.S., childhood obesity rates have more than tripled since the 1960s, with prevalence increasing with age.\n\nObjectives:\n- Identify patient-specific factors contributing to obesity at a young age.\n- Select the appropriate evaluation tools to grade obesity and determine the onset of complications in pediatric patients.\n- Create a personalized approach to managing pediatric obesity and preventing its complications, noting patient-specific contributing factors and diagnostic results.\n- Collaborate with the interprofessional team to educate, treat, and monitor pediatric patients with obesity to prevent complications and improve health outcomes.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "document metadata",
+    "course objectives",
+    "obesity overview"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify genetic factors",
+            "assess environmental factors",
+            "evaluate physiological causes"
+          ],
+          "knowledge": [
+            "multifactorial etiology of pediatric obesity",
+            "risk factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity evaluation"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "short-term and long-term health outcomes",
+            "comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity complications"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "lifecycle considerations",
+            "age-specific management"
+          ],
+          "knowledge": [
+            "childhood to adult transition",
+            "age-related prevalence"
+          ],
+          "skills": [
+            "longitudinal management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifecycle management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care approaches"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "team-based care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.10",
+      "A.10 -> A.13",
+      "A.13 -> C.1"
+    ],
+    "prerequisites": [
+      "basic pediatric assessment skills",
+      "understanding of growth and development",
+      "knowledge of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify genetic factors",
+            "assess environmental factors",
+            "evaluate physiological causes"
+          ],
+          "knowledge": [
+            "multifactorial etiology of pediatric obesity",
+            "risk factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "assess complications",
+            "evaluate severity"
+          ],
+          "knowledge": [
+            "short-term and long-term health outcomes",
+            "comorbidities"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "lifecycle considerations",
+            "age-specific management"
+          ],
+          "knowledge": [
+            "childhood to adult transition",
+            "age-related prevalence"
+          ],
+          "skills": [
+            "longitudinal management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional care approaches"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

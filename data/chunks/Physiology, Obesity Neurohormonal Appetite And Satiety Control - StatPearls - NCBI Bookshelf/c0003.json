@@ -1,0 +1,186 @@
+{
+  "doc_id": "Physiology, Obesity Neurohormonal Appetite And Satiety Control - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Organ Systems Involved\nSignals from the gut and adipose tissue are important in regulating sensations of appetite and satiety, respectively. The gut produces ghrelin, while leptin derives from adipose tissue. The hypothalamus integrates the signals from these two locations to regulate the body's energy homeostasis. Circulating ghrelin and leptin act on the hypothalamus, allowing the body to adapt to energy demands. Within the gut are short-acting signals such as cholecystokinin (CCK) and gut distension, promoting 'fullness' and satiety. CCK activates the nucleus of the solitary tract and relays information to the hypothalamus. Similarly, other long-acting signals such as hormone peptide YY and incretin glucagon-like peptide inhibit appetite, regulating a long-term sense of energy homeostasis. These processes show that the hypothalamus is the key central integrator of various hunger signals from the body. Each of these signals acts on different nuclei within the hypothalamus to regulate energy homeostasis.",
+  "section": "Organ Systems Involved",
+  "topics": [
+    "gut-brain axis",
+    "appetite regulation",
+    "hormonal signaling"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "physiological mechanisms of hunger/satiety",
+            "hormonal regulation",
+            "central nervous system integration"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "interpreting hormonal signals"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "foundational pathophysiology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "endocrine system involvement",
+            "gut-brain axis",
+            "adipose tissue function"
+          ],
+          "skills": [
+            "identifying hormonal disorders",
+            "recognizing system interactions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "endocrine evaluation"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "background knowledge"
+          ],
+          "knowledge": [
+            "hormone pathways",
+            "appetite regulation mechanisms"
+          ],
+          "skills": [
+            "understanding drug targets",
+            "mechanism of action comprehension"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "mechanism-based questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacotherapy selection"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> B.5",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of central nervous system",
+      "gastrointestinal physiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "physiological mechanisms of hunger/satiety",
+            "hormonal regulation",
+            "central nervous system integration"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "interpreting hormonal signals"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "endocrine system involvement",
+            "gut-brain axis",
+            "adipose tissue function"
+          ],
+          "skills": [
+            "identifying hormonal disorders",
+            "recognizing system interactions"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "mechanism-based questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "background knowledge"
+          ],
+          "knowledge": [
+            "hormone pathways",
+            "appetite regulation mechanisms"
+          ],
+          "skills": [
+            "understanding drug targets",
+            "mechanism of action comprehension"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

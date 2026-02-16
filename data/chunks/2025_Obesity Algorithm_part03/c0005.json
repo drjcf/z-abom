@@ -1,0 +1,199 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 5,
+  "content": "Diagnostic Testing: Individualized\n\u2022 MRI or CT of brain if structural lesion suspected\n\u2022 Resting electrocardiogram\n\u2022 Cardiac stress testing\n\u2022 Echocardiogram\n\u2022 Coronary Artery Calcium scoring via CT scan\n\u2022 Cardiac PET imaging\n\u2022 Ankle-brachial index\n\u2022 Sleep studies\n\u2022 Liver imaging studies including ultrasound, CT, MRI, and/or transient elastography\n\u2022 Indirect calorimetry to measure resting metabolic rate\n\nBody Composition Testing:\n\u2022 Tape measurements\n\u2022 Bioelectric impedance\n\u2022 Caliper percent body fat measurements\n\u2022 Dual-energy X-ray absorptiometry (DXA)\n\u2022 Whole-body air displacement plethysmography\n\u2022 Underwater weighing\n\u2022 Other specialized methods",
+  "section": "Laboratory and Diagnostic Testing",
+  "topics": [
+    "diagnostic imaging",
+    "cardiac testing",
+    "body composition assessment"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "all body composition measurement methods"
+          ],
+          "knowledge": [
+            "tape measurements",
+            "bioimpedance",
+            "skinfold measurements",
+            "DXA",
+            "plethysmography",
+            "hydrostatic weighing"
+          ],
+          "skills": [
+            "body composition testing techniques",
+            "measurement interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient assessment"
+      },
+      {
+        "task_id": "A.7",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "cardiovascular testing",
+            "radiologic studies"
+          ],
+          "knowledge": [
+            "ECG interpretation",
+            "cardiac imaging",
+            "coronary calcium scoring",
+            "brain imaging",
+            "liver imaging"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "cardiovascular risk assessment, complication screening"
+      },
+      {
+        "task_id": "A.9",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "specialized testing"
+          ],
+          "knowledge": [
+            "sleep studies",
+            "indirect calorimetry",
+            "metabolic testing"
+          ],
+          "skills": [
+            "test selection",
+            "interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialized assessment scenarios"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.5 -> A.10 (body composition impact on complications)",
+      "A.7 -> A.12 (diagnostic testing for comorbidities)",
+      "A.9 -> B.2 (metabolic rate for nutrition planning)"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "radiologic interpretation skills",
+      "cardiovascular assessment knowledge",
+      "understanding of measurement principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "all body composition measurement methods"
+          ],
+          "knowledge": [
+            "tape measurements",
+            "bioimpedance",
+            "skinfold measurements",
+            "DXA",
+            "plethysmography",
+            "hydrostatic weighing"
+          ],
+          "skills": [
+            "body composition testing techniques",
+            "measurement interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "cardiovascular testing",
+            "radiologic studies"
+          ],
+          "knowledge": [
+            "ECG interpretation",
+            "cardiac imaging",
+            "coronary calcium scoring",
+            "brain imaging",
+            "liver imaging"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.9",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "specialized testing"
+          ],
+          "knowledge": [
+            "sleep studies",
+            "indirect calorimetry",
+            "metabolic testing"
+          ],
+          "skills": [
+            "test selection",
+            "interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "doc_id": "Management of Weight Loss Plateau - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Calculating Caloric Balance\nIndividuals lose weight when they achieve a calorie deficit, defined as calories consumed less than calories expended. Popular regimens, such as low-carbohydrate, ketogenic, low-fat, DASH, and Mediterranean diets, offer different macronutrient compositions but share the goal of establishing a caloric deficit to facilitate weight loss. Increasing physical activity as a sole weight loss method or in conjunction with diet can also induce a caloric deficit. The best diet is one that the individual can consistently follow while maintaining a negative energy balance.\n\nCalculating the total daily energy expenditure (TDEE) is crucial to weight loss planning. The basal metabolic rate (BMR) or resting energy expenditure (REE), often used interchangeably, primarily determines TDEE. Non-resting energy expenditure (NREE), subdivided into exercise activity thermogenesis (EAT), non-exercise activity thermogenesis (NEAT), and the thermic effect of food, comprises the remainder of TDEE. To determine TDEE, clinicians first estimate the BMR using formulas like the Harris-Benedict or Mifflin-St Jeor equations, using body weight, height, gender, and age. Multiplying the calculated BMR by an activity factor reflecting the individual's level of physical activity (ranging from 1.2 for sedentary to 1.9 for very active) estimates the TDEE.\n\nAn energy deficit of 500 to 750 kcal per day usually results in a weight loss of approximately 1 to 2 lb (0.5 to 1 kg) per week, according to ACC, AHA, and The Obesity Society guidelines. Aiming for a weekly weight loss of approximately 0.7% of body weight maximizes fat loss while minimizing metabolic adaptations and muscle loss. Guidelines generally do not recommend extreme caloric deficits due to safety, long-term efficacy, and sustainability concerns.",
+  "section": "Caloric Balance",
+  "topics": [
+    "caloric deficit",
+    "TDEE calculation",
+    "energy expenditure",
+    "weight loss recommendations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "calculating energy requirements",
+            "determining caloric deficits",
+            "diet type selection"
+          ],
+          "knowledge": [
+            "caloric balance principles",
+            "TDEE calculation",
+            "BMR/REE estimation",
+            "activity factors",
+            "various diet approaches"
+          ],
+          "skills": [
+            "calculating energy needs",
+            "determining appropriate caloric deficits",
+            "diet planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "case vignettes"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.4,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "activity factor assessment",
+            "EAT and NEAT concepts"
+          ],
+          "knowledge": [
+            "physical activity contribution to energy expenditure",
+            "activity thermogenesis types"
+          ],
+          "skills": [
+            "activity level assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "exercise prescription planning"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.3,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "monitoring weight loss rate",
+            "adjusting interventions"
+          ],
+          "knowledge": [
+            "appropriate weight loss rates",
+            "metabolic adaptation concepts"
+          ],
+          "skills": [
+            "progress monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "follow-up care"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.3",
+      "B.2 -> B.10",
+      "B.2 -> A.4"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "mathematics skills for calculations",
+      "understanding of metabolism principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "case vignettes"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "calculating energy requirements",
+            "determining caloric deficits",
+            "diet type selection"
+          ],
+          "knowledge": [
+            "caloric balance principles",
+            "TDEE calculation",
+            "BMR/REE estimation",
+            "activity factors",
+            "various diet approaches"
+          ],
+          "skills": [
+            "calculating energy needs",
+            "determining appropriate caloric deficits",
+            "diet planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

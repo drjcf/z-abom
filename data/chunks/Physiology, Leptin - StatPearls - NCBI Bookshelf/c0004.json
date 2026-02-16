@@ -1,0 +1,186 @@
+{
+  "doc_id": "Physiology, Leptin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Therapeutics\nRecombinant forms of leptin are under investigation in the treatment of both hypoleptinemia and hyperleptinemia-related syndrome. Initially studied to reverse obesity, leptin replacement has only reversed obesity in leptin-deficient conditions, with replacement in typically obese individuals with elevated leptin levels showing limited efficacy. It has FDA approval for the treatment of congenital or acquired generalized lipodystrophy (non-HIV-related). Particular studies show leptin replacement has efficacy in reversing some abnormalities present in the above-mentioned syndromes, but these conditions are not yet a recognized indication for the use of recombinant leptin as a treatment.",
+  "section": "Therapeutics",
+  "topics": [
+    "treatment",
+    "clinical applications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "pathophysiology"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "indications",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "leptin therapeutics",
+            "FDA-approved indications",
+            "treatment efficacy in different populations",
+            "limitations of therapy"
+          ],
+          "skills": [
+            "selecting appropriate patients for therapy",
+            "understanding treatment limitations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "specialty obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identifying specific obesity syndromes"
+          ],
+          "knowledge": [
+            "leptin deficiency states",
+            "hyperleptinemia",
+            "lipodystrophy syndromes"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "specialized endocrine/obesity practice"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "lipodystrophy syndromes",
+            "leptin-related disorders"
+          ],
+          "skills": [
+            "recognizing rare obesity-related conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.5",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "understanding of endocrine physiology",
+      "knowledge of obesity pathophysiology",
+      "familiarity with FDA approval process"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "indications",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "leptin therapeutics",
+            "FDA-approved indications",
+            "treatment efficacy in different populations",
+            "limitations of therapy"
+          ],
+          "skills": [
+            "selecting appropriate patients for therapy",
+            "understanding treatment limitations"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "identifying specific obesity syndromes"
+          ],
+          "knowledge": [
+            "leptin deficiency states",
+            "hyperleptinemia",
+            "lipodystrophy syndromes"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "lipodystrophy syndromes",
+            "leptin-related disorders"
+          ],
+          "skills": [
+            "recognizing rare obesity-related conditions"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 100
+  }
+}

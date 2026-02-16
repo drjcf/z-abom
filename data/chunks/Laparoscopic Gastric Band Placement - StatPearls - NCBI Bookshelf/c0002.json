@@ -1,0 +1,151 @@
+{
+  "doc_id": "Laparoscopic Gastric Band Placement - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The 2 primary mechanisms bariatric surgery allows a patient to lose weight are restriction and malabsorption. Restriction refers to achieving weight loss by limiting the intake of calories. Malabsorption refers to altering the intestinal tract to bypass a certain length of the small intestine. This bypass results in a decrease in the absorption of ingested nutrients. Some procedures change bodily hormonal concentrations, leading to weight loss and resolution of co-morbidities. The laparoscopic adjusted gastric bypass is strictly a restrictive procedure, which may explain why its long-term results are inferior to other bariatric surgeries. It should be noted that bariatric surgeries were originally categorized into three main subgroups a. restrictive, b. malabsorptive, or c. restrictive-malabsorptive procedures. However, it has been demonstrated that all the anatomical alterations in bariatric surgeries would result in either transient or permanent physiological changes.",
+  "section": "Mechanisms of Action",
+  "topics": [
+    "bariatric surgery mechanisms",
+    "restriction",
+    "malabsorption"
+  ],
+  "boundary_type": "concept_completion",
+  "context_needed": [
+    "basic understanding of weight loss surgery"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "mechanism understanding",
+            "procedure types",
+            "physiological changes"
+          ],
+          "knowledge": [
+            "restriction mechanisms",
+            "malabsorption principles",
+            "hormonal effects",
+            "surgical categories",
+            "long-term outcomes"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "mechanism explanation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "matching",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "surgical consultation, preoperative education"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding physiological changes"
+          ],
+          "knowledge": [
+            "post-surgical absorption changes",
+            "hormonal modifications"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical management"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.3,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "physiological mechanisms"
+          ],
+          "knowledge": [
+            "hormonal influences on weight",
+            "absorption mechanisms"
+          ],
+          "skills": [
+            "mechanism analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "diagnostic evaluation"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> A.11",
+      "B.7 -> B.10"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "surgical principles understanding",
+      "nutritional absorption concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "matching",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "mechanism understanding",
+            "procedure types",
+            "physiological changes"
+          ],
+          "knowledge": [
+            "restriction mechanisms",
+            "malabsorption principles",
+            "hormonal effects",
+            "surgical categories",
+            "long-term outcomes"
+          ],
+          "skills": [
+            "surgical option assessment",
+            "mechanism explanation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

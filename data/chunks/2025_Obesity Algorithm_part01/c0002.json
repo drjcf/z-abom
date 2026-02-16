@@ -1,0 +1,181 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part01",
+  "chunk_index": 2,
+  "content": "--- Page 4 ---\nPurpose\nTo provide clinicians an overview of principles important to the care of patients with increased and/or dysfunctional body fat, based upon scienti\ufb01c evidence, supported by medical literature, and derived from the clinical experiences of members of the Obesity Medicine Association.\n\nIntent of Use\nThe Obesity Algorithm\u00a9 is intended to be a \"living document\" updated once a year (as needed). It is intended to be an educational tool used to translate the current medical science and the experiences of obesity specialists to better facilitate and improve the clinical care and management of patients with overweight and obesity.\n\nThis algorithm is not intended to be interpreted as \"rules\" and/or directives regarding the medical care of an individual patient.\n\nWhile the hope is many clinicians may \ufb01nd this algorithm helpful, the \ufb01nal decision regarding the optimal care of the patient with overweight and obesity is dependent upon the individual clinical presentation and the judgment of the clinician who is tasked with directing a treatment plan that is in the best interest of the patient.",
+  "section": "Purpose and Intent",
+  "topics": [
+    "purpose",
+    "intended use",
+    "clinical judgment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "clinical decision making",
+            "literature interpretation"
+          ],
+          "skills": [
+            "applying scientific evidence",
+            "translating research to practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "general obesity medicine practice"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "clinical judgment",
+            "individualized care principles",
+            "professional standards"
+          ],
+          "skills": [
+            "clinical decision making",
+            "patient-centered care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "treatment planning principles",
+            "patient-centered decision making"
+          ],
+          "skills": [
+            "clinical judgment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "treatment planning settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "C.5 -> C.4",
+      "C.4 -> B.1"
+    ],
+    "prerequisites": [
+      "understanding of evidence-based medicine",
+      "clinical decision-making skills",
+      "professional ethics knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "clinical decision making",
+            "literature interpretation"
+          ],
+          "skills": [
+            "applying scientific evidence",
+            "translating research to practice"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "clinical judgment",
+            "individualized care principles",
+            "professional standards"
+          ],
+          "skills": [
+            "clinical decision making",
+            "patient-centered care"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "treatment planning principles",
+            "patient-centered decision making"
+          ],
+          "skills": [
+            "clinical judgment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

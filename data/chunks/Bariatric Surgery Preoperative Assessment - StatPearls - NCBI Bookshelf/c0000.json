@@ -1,0 +1,238 @@
+{
+  "doc_id": "Bariatric Surgery Preoperative Assessment - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nBariatric Surgery Preoperative Assessment\n\nContinuing Education Activity\nObesity is a global health issue that contributes to significant morbidity and mortality rates. To address the comorbidities associated with obesity, weight loss surgery has emerged as an effective option when combined with dietary and lifestyle modifications. However, a thorough preoperative assessment is crucial to ensure appropriate candidate selection, identify contraindications, and manage existing comorbidities before surgical intervention. This assessment process requires a collaborative effort from an interprofessional team, aiming to enhance outcomes following weight loss surgery through comprehensive patient evaluation, personalized treatment planning, optimized perioperative management, multidisciplinary support, continuity of care, and patient education.\n\nObjectives:\n- Identify patients who may benefit from weight loss surgery based on clinical conditions and the absence of contraindications.\n- Implement evidence-based protocols and guidelines for conducting a thorough preoperative assessment\n- Identify and efficiently manage underlying comorbidities that negatively affect patient outcomes\n- Apply effective interprofessional team preoperative assessment processes",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "course overview",
+    "objectives",
+    "interprofessional approach"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "preoperative assessment",
+            "candidate selection",
+            "contraindication screening"
+          ],
+          "knowledge": [
+            "surgical eligibility criteria",
+            "preoperative protocols",
+            "risk assessment"
+          ],
+          "skills": [
+            "patient evaluation",
+            "surgical referral process"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "bariatric surgery preparation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "comorbidity identification",
+            "preoperative risk assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "surgical risk factors"
+          ],
+          "skills": [
+            "medical evaluation",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration",
+            "team communication"
+          ],
+          "knowledge": [
+            "multidisciplinary care approaches",
+            "team roles"
+          ],
+          "skills": [
+            "coordination of care",
+            "collaborative assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "team scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric surgery team coordination"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "severity assessment",
+            "complication evaluation"
+          ],
+          "knowledge": [
+            "obesity-related health impacts",
+            "surgical risks"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "preoperative risk stratification"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> A.12",
+      "A.12 -> A.10",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "basic surgical principles",
+      "interprofessional communication skills",
+      "medical evaluation competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "preoperative assessment",
+            "candidate selection",
+            "contraindication screening"
+          ],
+          "knowledge": [
+            "surgical eligibility criteria",
+            "preoperative protocols",
+            "risk assessment"
+          ],
+          "skills": [
+            "patient evaluation",
+            "surgical referral process"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "comorbidity identification",
+            "preoperative risk assessment"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "surgical risk factors"
+          ],
+          "skills": [
+            "medical evaluation",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "team scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration",
+            "team communication"
+          ],
+          "knowledge": [
+            "multidisciplinary care approaches",
+            "team roles"
+          ],
+          "skills": [
+            "coordination of care",
+            "collaborative assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "severity assessment",
+            "complication evaluation"
+          ],
+          "knowledge": [
+            "obesity-related health impacts",
+            "surgical risks"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

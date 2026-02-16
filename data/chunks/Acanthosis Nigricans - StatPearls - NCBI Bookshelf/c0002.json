@@ -1,0 +1,189 @@
+{
+  "doc_id": "Acanthosis Nigricans - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Epidemiology and Pathophysiology:\n\nEpidemiological features:\n- Typically occurs in individuals younger than 40 years\n- More common in Native Americans, African Americans, and Hispanics\n- Associated with various conditions including obesity, hypothyroidism, acromegaly, polycystic ovary disease, insulin-resistant diabetes, Cushing and Addison diseases\n- Also linked to rare conditions like pinealoma, ovarian hyperthecosis, Prader-Willi syndrome, leprechaunism, and Alstrom syndrome\n\nPathophysiology:\n- Related to growth factor levels and insulin-mediated activation of IGF on keratinocytes\n- Involves proliferation of fibroblasts and enhanced stimulation of epidermal keratinocytes\n- High insulin concentrations bind to IGF-1 receptors causing proliferative effects\n- Elevated free IGF-1 levels in metabolic syndrome lead to faster cell differentiation and growth\n- Syndromic and familial forms involve insulin-resistant syndromes and fibroblast growth factor defects\n- Malignant forms likely stimulated by cancer cell secretions (transforming growth factor and epidermal growth factor)\n\nHistopathology:\n- Shows papillomatosis and hyperkeratosis with minimal hyperpigmentation\n- Dermal papillae have upward projection with thinning of the epidermis\n- Usually no dermal inflammatory infiltrate",
+  "section": "Epidemiology and Pathophysiology",
+  "topics": [
+    "demographics",
+    "disease mechanism",
+    "histology"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "disease definition",
+    "basic etiology"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "secondary causes"
+          ],
+          "knowledge": [
+            "endocrine disorders causing obesity",
+            "genetic syndromes",
+            "pathophysiologic mechanisms of insulin/IGF"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "syndrome recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty endocrine/obesity clinic"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "associated endocrine disorders",
+            "dermatologic manifestations",
+            "metabolic complications"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory evaluation"
+          ],
+          "knowledge": [
+            "IGF-1 levels",
+            "endocrine testing",
+            "histopathologic findings"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "young adult (<40)",
+      "specific ethnic groups"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.6",
+      "A.11 -> B.9"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "pathophysiology fundamentals",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "secondary causes"
+          ],
+          "knowledge": [
+            "endocrine disorders causing obesity",
+            "genetic syndromes",
+            "pathophysiologic mechanisms of insulin/IGF"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "syndrome recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "associated endocrine disorders",
+            "dermatologic manifestations",
+            "metabolic complications"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "laboratory evaluation"
+          ],
+          "knowledge": [
+            "IGF-1 levels",
+            "endocrine testing",
+            "histopathologic findings"
+          ],
+          "skills": [
+            "test interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 260
+  }
+}

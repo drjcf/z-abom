@@ -1,0 +1,199 @@
+{
+  "doc_id": "Setmelanotide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Common adverse effects include injection site reactions (blistering, burning, hives, inflammation, infection, itching, lumps, and skin discoloration), skin hyperpigmentation, sexual dysfunction, depression, and suicidal ideation. Skin hyperpigmentation occurs due to melanocortin receptor activation on melanocytes, leading to melanin accumulation. This effect is reversible upon drug discontinuation. Regular skin examinations are important to monitor for potential melanocytic tumors. Sexual dysfunctions include spontaneous penile erection in males and labial hypersensitivity in females, due to MC4R agonism affecting sexual brain processing. Priapism (erection lasting >4 hours) is considered a medical emergency. Depression and suicidal ideation may occur and require treatment discontinuation if symptoms worsen. The drug contains benzyl alcohol and is not approved for neonates due to risk of fatal gasping syndrome.",
+  "section": "Adverse Effects",
+  "topics": [
+    "side effects",
+    "monitoring",
+    "safety concerns"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "mechanism of action"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication monitoring",
+            "adverse effect management"
+          ],
+          "knowledge": [
+            "common adverse effects",
+            "mechanism of side effects",
+            "monitoring requirements",
+            "contraindications"
+          ],
+          "skills": [
+            "adverse effect recognition",
+            "patient monitoring",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "outpatient medication management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "safety assessment",
+            "discontinuation criteria"
+          ],
+          "skills": [
+            "clinical monitoring",
+            "adverse effect assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "medication complications",
+            "emergency management",
+            "indication for discontinuation"
+          ],
+          "skills": [
+            "emergency recognition",
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical scenario",
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "adverse effect management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "contraindicated in neonates"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8 -> B.10",
+      "B.5 -> A.12 (for comorbidity assessment)"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "clinical monitoring skills",
+      "adverse effect management",
+      "emergency care protocols"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "medication monitoring",
+            "adverse effect management"
+          ],
+          "knowledge": [
+            "common adverse effects",
+            "mechanism of side effects",
+            "monitoring requirements",
+            "contraindications"
+          ],
+          "skills": [
+            "adverse effect recognition",
+            "patient monitoring",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "safety assessment",
+            "discontinuation criteria"
+          ],
+          "skills": [
+            "clinical monitoring",
+            "adverse effect assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "clinical scenario",
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "medication complications",
+            "emergency management",
+            "indication for discontinuation"
+          ],
+          "skills": [
+            "emergency recognition",
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

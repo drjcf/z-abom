@@ -1,0 +1,232 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 1,
+  "content": "Physical Exam\nVital Signs:\n\u2022 Height with bare or stocking feet measured with a stadiometer\n\u2022 Weight using calibrated scale and method consistent from visit to visit\n\u2022 Body mass index\n\u2022 Waist circumference\n\u2022 Standing using superior iliac crest and tape measure parallel to the floor\n\u2022 May not provide additional diagnostic information among patients with BMI > 35 kg/m2\n\u2022 Blood pressure using appropriately sized cuff\n\u2022 Pulse\n\u2022 Neck circumference\n\nGeneral Physical Exam:\n\u2022 Comprehensive physical exam\n\u2022 Special emphasis on physical exam of the nose, throat, neck, lung, heart, abdomen, body shape, neuromusculoskeletal system, and integument",
+  "section": "History and Physical Exam",
+  "topics": [
+    "physical examination",
+    "vital signs",
+    "anthropometric measurements"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "comprehensive physical exam",
+            "focused systems examination"
+          ],
+          "knowledge": [
+            "physical exam components",
+            "system-specific findings"
+          ],
+          "skills": [
+            "physical examination technique",
+            "system assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "physical exam stations"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient obesity evaluation"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "height measurement",
+            "weight measurement",
+            "BMI calculation",
+            "waist circumference",
+            "neck circumference"
+          ],
+          "knowledge": [
+            "anthropometric measurement techniques",
+            "standardization methods"
+          ],
+          "skills": [
+            "accurate measurement technique",
+            "equipment use"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "skill demonstration"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial evaluation and follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "body composition assessment methods"
+          ],
+          "skills": [
+            "measurement technique"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "body composition assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "vital sign measurement",
+            "physical findings assessment"
+          ],
+          "knowledge": [
+            "obesity severity indicators"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "severity assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.3 -> A.10",
+      "A.4 -> A.5",
+      "A.4 -> A.10"
+    ],
+    "prerequisites": [
+      "basic physical examination skills",
+      "measurement technique competency",
+      "vital signs assessment"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "physical exam stations"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "comprehensive physical exam",
+            "focused systems examination"
+          ],
+          "knowledge": [
+            "physical exam components",
+            "system-specific findings"
+          ],
+          "skills": [
+            "physical examination technique",
+            "system assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "skill demonstration"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "height measurement",
+            "weight measurement",
+            "BMI calculation",
+            "waist circumference",
+            "neck circumference"
+          ],
+          "knowledge": [
+            "anthropometric measurement techniques",
+            "standardization methods"
+          ],
+          "skills": [
+            "accurate measurement technique",
+            "equipment use"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "body composition assessment methods"
+          ],
+          "skills": [
+            "measurement technique"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "vital sign measurement",
+            "physical findings assessment"
+          ],
+          "knowledge": [
+            "obesity severity indicators"
+          ],
+          "skills": [
+            "clinical assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

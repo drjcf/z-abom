@@ -1,0 +1,172 @@
+{
+  "doc_id": "Nonalcoholic Steatohepatitis (NASH) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Pathophysiology - Part 2\nDifferent lipids have varying toxicity potential. Hepatic triglyceride accumulation serves as a defense mechanism, buffering toxic lipids into inert triglyceride-enriched lipid droplets. Toxic fat accumulation comes from nontriglyceride metabolites of free fatty acids, including:\n- Saturated fatty acids\n- Free cholesterol\n- Ceramides\n- Lysophosphatidylcholine\n- Diacylglycerol\n\nThe cascade leads to:\n1. Mitochondrial dysfunction\n2. Impaired oxidative phosphorylation\n3. Reduced ATP synthesis\n4. Production of reactive oxygen species (ROS)\n5. Endoplasmic reticulum injury\n6. Lipid peroxidation\n7. DNA, protein, and membrane damage\n8. Cell ballooning and cytoskeleton disruption\n9. Apoptosis and local necrosis\n\nInflammatory cytokines release triggers inflammation and stellate cell activation, resulting in collagen deposition and fibrosis. Hepatic lipotoxicity leads to adipose tissue dysfunction, oxidative stress, endoplasmic reticulum stress, ineffective autophagy, and gut flora dysbiosis, ultimately progressing to fibrosis and cirrhosis.",
+  "section": "Pathophysiology",
+  "topics": [
+    "lipid toxicity",
+    "disease progression",
+    "cellular damage",
+    "inflammation"
+  ],
+  "boundary_type": "concept_boundary",
+  "context_needed": [
+    "two-hit hypothesis"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "hepatic lipotoxicity mechanisms",
+            "progression of fatty liver disease",
+            "cellular damage pathways"
+          ],
+          "skills": [
+            "recognizing severity of obesity-related liver complications",
+            "understanding disease progression"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "evaluation of obesity-related liver disease"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "pathophysiology of fatty liver disease",
+            "cellular mechanisms of lipotoxicity",
+            "inflammatory cascade in obesity"
+          ],
+          "skills": [
+            "identifying contributing pathological processes",
+            "recognizing disease mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based vignettes"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "diagnosis of obesity complications"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "mechanisms of liver injury",
+            "progression to fibrosis and cirrhosis",
+            "cellular and molecular complications"
+          ],
+          "skills": [
+            "understanding disease progression",
+            "recognizing complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Clinical scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "management of obesity-related liver disease"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> B.8",
+      "A.10 -> A.12"
+    ],
+    "prerequisites": [
+      "basic understanding of cellular biology",
+      "knowledge of liver pathophysiology",
+      "understanding of inflammatory processes"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "knowledge": [
+            "hepatic lipotoxicity mechanisms",
+            "progression of fatty liver disease",
+            "cellular damage pathways"
+          ],
+          "skills": [
+            "recognizing severity of obesity-related liver complications",
+            "understanding disease progression"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case-based vignettes"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "pathophysiology of fatty liver disease",
+            "cellular mechanisms of lipotoxicity",
+            "inflammatory cascade in obesity"
+          ],
+          "skills": [
+            "identifying contributing pathological processes",
+            "recognizing disease mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "Clinical scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "mechanisms of liver injury",
+            "progression to fibrosis and cirrhosis",
+            "cellular and molecular complications"
+          ],
+          "skills": [
+            "understanding disease progression",
+            "recognizing complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 270
+  }
+}

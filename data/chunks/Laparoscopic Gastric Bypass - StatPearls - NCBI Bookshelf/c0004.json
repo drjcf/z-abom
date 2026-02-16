@@ -1,0 +1,197 @@
+{
+  "doc_id": "Laparoscopic Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Equipment\nThe basic laparoscopic equipment required for this operation includes insufflation with CO2, drapes, monitors, laparoscopic instruments, electrocautery, and trocars. Contrary to conventional laparoscopic procedures, with bariatric patients, the procedure requires longer trocars as well as longer laparoscopic instruments to accommodate for the thicker abdominal wall.\n\nThere are many different techniques to perform a gastric bypass; however, many of the steps and equipment required are uniform:\n- A total of 5 trocars are typical, ranging from 5 to 12 mm in size\n- A liver retractor\n- 10 mm, 30-degree angled laparoscope\n- Endoscopic linear stapler; some methods require circular stapler\n- Endoscope\n- Ultrasonic energy device\n\nPersonnel\nPatients are required to be seen by a an interprofessional team before being a bariatric surgery candidate. This includes a nutritionist, a psychiatric specialist, surgical team, and the primary care physician.\n\nFor the operative portion, the following personnel is required:\n- Anesthesiologist\n- Primary surgeon\n- Scrub technician\n- First assistant\n- Circulating nurse\n\nPreparation\nPreoperatively, all patients should receive upper endoscopy with Helicobacter pylori testing, abdominal ultrasonography, pulmonary function tests, and basic laboratory evaluation. The patient is given preoperative antibiotics 30 minutes before incision as well as venous thromboembolism prophylaxis. Abdominal hair is removed with clippers in the preoperative area. After induction of anesthesia, a Foley catheter is inserted, and an orogastric tube is positioned within the stomach.",
+  "section": "Equipment and Preparation",
+  "topics": [
+    "surgical equipment",
+    "team requirements",
+    "preoperative preparation"
+  ],
+  "boundary_type": "section_headers",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "equipment selection",
+            "surgical team requirements",
+            "preoperative preparation"
+          ],
+          "knowledge": [
+            "laparoscopic equipment specifications",
+            "surgical team composition",
+            "preoperative testing requirements"
+          ],
+          "skills": [
+            "surgical planning",
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "equipment identification",
+            "procedural sequence questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery setting"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "interprofessional team composition",
+            "role definition",
+            "team coordination"
+          ],
+          "knowledge": [
+            "team member responsibilities",
+            "multidisciplinary care requirements"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "team management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "team scenario vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric surgery preparation and execution"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "preoperative testing",
+            "H. pylori screening"
+          ],
+          "knowledge": [
+            "required preoperative laboratory tests",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "test ordering",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "preoperative evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> C.1",
+      "B.7 -> A.6",
+      "C.1 -> B.1"
+    ],
+    "prerequisites": [
+      "surgical principles knowledge",
+      "team management skills",
+      "laboratory medicine fundamentals",
+      "interprofessional communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "equipment identification",
+          "procedural sequence questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "equipment selection",
+            "surgical team requirements",
+            "preoperative preparation"
+          ],
+          "knowledge": [
+            "laparoscopic equipment specifications",
+            "surgical team composition",
+            "preoperative testing requirements"
+          ],
+          "skills": [
+            "surgical planning",
+            "team coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "team scenario vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional team composition",
+            "role definition",
+            "team coordination"
+          ],
+          "knowledge": [
+            "team member responsibilities",
+            "multidisciplinary care requirements"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "team management"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "preoperative testing",
+            "H. pylori screening"
+          ],
+          "knowledge": [
+            "required preoperative laboratory tests",
+            "diagnostic criteria"
+          ],
+          "skills": [
+            "test ordering",
+            "result interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 310
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part01",
+  "chunk_index": 3,
+  "content": "--- Page 5 ---\nDisclaimer and Permissions\n[Full content of disclaimer and permissions sections including copyright information and usage restrictions]\n\nWriting Process\nGroup Composition\nAuthors of the OMA Obesity Algorithm\u00a9 and eBook represent a diverse range of clinicians, allied health professionals, clinical researchers, and academicians, intended to re\ufb02ect a multidisciplinary and balanced group of experts in obesity science, evaluation, and treatment.",
+  "section": "Legal and Process",
+  "topics": [
+    "disclaimer",
+    "permissions",
+    "writing process"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "multidisciplinary team composition",
+            "roles of different healthcare professionals"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "expert consensus process",
+            "evidence-based guideline development"
+          ],
+          "skills": [
+            "evaluating clinical expertise"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "academic and clinical practice"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "C.1 -> C.5",
+      "C.1 -> C.2"
+    ],
+    "prerequisites": [
+      "understanding of healthcare team roles",
+      "basic knowledge of evidence-based medicine"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "multidisciplinary team composition",
+            "roles of different healthcare professionals"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

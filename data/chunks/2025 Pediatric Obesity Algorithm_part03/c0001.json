@@ -1,0 +1,181 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part03",
+  "chunk_index": 1,
+  "content": "References Pages 188-189:\nCuda S, Censani M, Kharofa R, et al. Medication-induced weight gain...\nGow ML, Ho M, Burrows TL, et al. Impact of dietary macronutrient distribution...\nEpstein LH, Paluch RA, Beecher MD, Roemmich JN. Increasing healthy eating...\nKrebs NF, Gao D, Gralla J, Collins JS, Johnson SL. Ef\ufb01cacy and safety...\nFisher JO, Goran MI, Rowe S, Hetherington MM. Forefronts in portion size...\nKirk S, Woo JG, Brehm B, Daniels SR, Saelens BE. Changes in Eating Behaviors...\nKral TV, Hetherington MM. Variability in children's eating response...",
+  "section": "References Part 1",
+  "topics": [
+    "dietary interventions",
+    "portion control",
+    "eating behaviors"
+  ],
+  "boundary_type": "reference_section",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "dietary intervention planning",
+            "macronutrient distribution"
+          ],
+          "knowledge": [
+            "portion size effects",
+            "dietary patterns",
+            "macronutrient impact"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutritional assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "pediatric and adult nutrition counseling"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "behavioral intervention strategies",
+            "eating behavior modification"
+          ],
+          "knowledge": [
+            "eating response patterns",
+            "behavioral change techniques"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication management"
+          ],
+          "knowledge": [
+            "medication-induced weight gain"
+          ],
+          "skills": [
+            "medication selection and monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "medication management in obesity"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.4",
+      "B.4 -> B.5",
+      "B.2 -> B.10"
+    ],
+    "prerequisites": [
+      "basic nutritional knowledge",
+      "behavioral psychology principles",
+      "pharmacology fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "dietary intervention planning",
+            "macronutrient distribution"
+          ],
+          "knowledge": [
+            "portion size effects",
+            "dietary patterns",
+            "macronutrient impact"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutritional assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "behavioral intervention strategies",
+            "eating behavior modification"
+          ],
+          "knowledge": [
+            "eating response patterns",
+            "behavioral change techniques"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "medication management"
+          ],
+          "knowledge": [
+            "medication-induced weight gain"
+          ],
+          "skills": [
+            "medication selection and monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

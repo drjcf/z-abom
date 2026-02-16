@@ -1,0 +1,168 @@
+{
+  "doc_id": "Metabolic Consequences of Weight Reduction - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "BMI Classification and Calculation:\nFor adults, BMI is categorized into four ranges and indicates varying levels of health risks. For Asians, BMI ranges are different.\n- BMI below 18.5 indicates underweight\n- BMI range of 18.5-24.9 indicates a normal/ healthy state\n- BMI range of 25-29.9 indicates overweight\n- BMI equal to or higher than 30 is considered obese\n\nObesity is sub-classified as:\n- Class-1 obesity (BMI of 30 to < 35)\n- Class-2 obesity (BMI of 35 to < 40)\n- Class-3 obesity (BMI of 40 or higher)\n\nBMI Calculation:\nBMI = [weight (kg)/height (m)]\nBMI = [weight (lb)/height (in)] x 703\n\nBMI corresponding to the normal range is associated with health compared to underweight, overweight, or obese ranges. Too little or too much body fat in underweight and overweight/obese reflects a risk of disease predisposition.",
+  "section": "BMI Classification",
+  "topics": [
+    "BMI categories",
+    "obesity classification",
+    "BMI calculation"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic BMI definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "BMI classification"
+          ],
+          "knowledge": [
+            "BMI ranges and categories",
+            "obesity classification",
+            "BMI formulas",
+            "ethnic-specific considerations"
+          ],
+          "skills": [
+            "anthropometric calculations",
+            "BMI interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "classification scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "obesity severity classification"
+          ],
+          "knowledge": [
+            "obesity class definitions",
+            "health risk associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "risk assessment settings"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "relationship between BMI and body fat"
+          ],
+          "skills": [
+            "interpretation of body composition metrics"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "assessment settings"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "Asian populations"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.4 -> A.5",
+      "A.10 -> B.1"
+    ],
+    "prerequisites": [
+      "basic mathematical skills",
+      "understanding of anthropometric measurements",
+      "knowledge of basic medical terminology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "classification scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "BMI classification"
+          ],
+          "knowledge": [
+            "BMI ranges and categories",
+            "obesity classification",
+            "BMI formulas",
+            "ethnic-specific considerations"
+          ],
+          "skills": [
+            "anthropometric calculations",
+            "BMI interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "obesity severity classification"
+          ],
+          "knowledge": [
+            "obesity class definitions",
+            "health risk associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

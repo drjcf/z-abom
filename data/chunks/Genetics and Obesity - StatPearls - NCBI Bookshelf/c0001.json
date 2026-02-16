@@ -1,0 +1,185 @@
+{
+  "doc_id": "Genetics and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nThe obesity epidemic around the world affects not only adults but also children. About 50% of the time, obesity in childhood is carried into adulthood in a phenomenon known as \"tracking.\" Per the latest data from the World Health Organization, the number of overweight and obese children under five years of age is estimated to be close to 39 million. In the United States, 1 in 3 adult Americans is obese, and the Centers for Disease Control has estimated that the prevalence of obesity among children is 19.3% per data from the year 2017-2018. By 2030 some epidemiologists suggest that 20% of the world's population will be obese.\n\nThe Human Genome project was carried out between the years 1990 to 2003 to map out the human genome. Genome-Wide Association Studies (GWAS) have been ongoing since 2007 to help associate specific genetic variations with certain diseases. Around 250 genes are now associated with obesity. The FTO gene on chromosome 16 is the most important and carries the highest risk of the obesity phenotype.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "genetic research history",
+    "GWAS"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "genetic factors",
+            "epidemiological factors"
+          ],
+          "knowledge": [
+            "genetic basis of obesity",
+            "FTO gene",
+            "genome-wide association studies",
+            "obesity prevalence trends"
+          ],
+          "skills": [
+            "interpreting genetic factors",
+            "epidemiological assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Knowledge, Understand"
+        },
+        "clinical_context": "genetic counseling, preventive medicine"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "childhood obesity tracking",
+            "age-specific prevalence",
+            "lifecycle progression of obesity"
+          ],
+          "skills": [
+            "lifecycle risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric and adult medicine"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "epidemiological context"
+          ],
+          "knowledge": [
+            "global prevalence",
+            "population trends",
+            "public health impact"
+          ],
+          "skills": [
+            "epidemiological interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "public health, preventive medicine"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.13",
+      "A.10 -> A.11",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "epidemiology principles",
+      "lifecycle development concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Knowledge, Understand",
+        "focus": {
+          "steps": [
+            "genetic factors",
+            "epidemiological factors"
+          ],
+          "knowledge": [
+            "genetic basis of obesity",
+            "FTO gene",
+            "genome-wide association studies",
+            "obesity prevalence trends"
+          ],
+          "skills": [
+            "interpreting genetic factors",
+            "epidemiological assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "childhood obesity tracking",
+            "age-specific prevalence",
+            "lifecycle progression of obesity"
+          ],
+          "skills": [
+            "lifecycle risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "epidemiological context"
+          ],
+          "knowledge": [
+            "global prevalence",
+            "population trends",
+            "public health impact"
+          ],
+          "skills": [
+            "epidemiological interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

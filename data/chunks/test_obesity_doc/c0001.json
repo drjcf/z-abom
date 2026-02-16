@@ -1,0 +1,191 @@
+{
+  "doc_id": "test_obesity_doc",
+  "chunk_index": 1,
+  "content": "Treatment approaches include:\nLifestyle Modifications\nDietary changes: Caloric restriction, Mediterranean diet, intermittent fasting\nPhysical activity: Minimum 150 minutes moderate-intensity exercise per week\nBehavioral therapy: Cognitive behavioral therapy for weight management",
+  "section": "Lifestyle Modifications",
+  "topics": [
+    "diet",
+    "exercise",
+    "behavioral therapy"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "dietary assessment",
+            "nutrition planning"
+          ],
+          "knowledge": [
+            "caloric restriction principles",
+            "Mediterranean diet components",
+            "intermittent fasting protocols"
+          ],
+          "skills": [
+            "dietary counseling",
+            "meal planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient weight management"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "exercise prescription",
+            "activity monitoring"
+          ],
+          "knowledge": [
+            "moderate-intensity exercise guidelines",
+            "weekly activity recommendations"
+          ],
+          "skills": [
+            "exercise counseling",
+            "activity planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "patient scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care and specialty clinics"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "behavioral assessment",
+            "therapy implementation"
+          ],
+          "knowledge": [
+            "cognitive behavioral therapy principles",
+            "behavioral modification techniques"
+          ],
+          "skills": [
+            "counseling",
+            "behavioral intervention delivery"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "management questions"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "behavioral health integration"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.3 -> B.4 (comprehensive lifestyle intervention)",
+      "B.4 -> B.10 (monitoring and follow-up)",
+      "B.2 -> B.8 (managing dietary complications)"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "exercise physiology understanding",
+      "behavioral therapy principles",
+      "motivational interviewing skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "dietary assessment",
+            "nutrition planning"
+          ],
+          "knowledge": [
+            "caloric restriction principles",
+            "Mediterranean diet components",
+            "intermittent fasting protocols"
+          ],
+          "skills": [
+            "dietary counseling",
+            "meal planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "patient scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "exercise prescription",
+            "activity monitoring"
+          ],
+          "knowledge": [
+            "moderate-intensity exercise guidelines",
+            "weekly activity recommendations"
+          ],
+          "skills": [
+            "exercise counseling",
+            "activity planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "management questions"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "behavioral assessment",
+            "therapy implementation"
+          ],
+          "knowledge": [
+            "cognitive behavioral therapy principles",
+            "behavioral modification techniques"
+          ],
+          "skills": [
+            "counseling",
+            "behavioral intervention delivery"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 75
+  }
+}

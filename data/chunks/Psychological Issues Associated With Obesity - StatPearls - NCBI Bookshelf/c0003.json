@@ -1,0 +1,206 @@
+{
+  "doc_id": "Psychological Issues Associated With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Etiology\nThe psychological effects of obesity arise from a combination of biological, psychological, and social factors, indicating a multifaceted origin.\n\nBiological Etiologies\nGenetic factors significantly influence the relationship between obesity and psychological well-being, with specific genes predisposing individuals to obesity itself as well as to related mental health conditions. This genetic predisposition underlies the interactions between physical health and mental health, where the balance of hormones regulating hunger, satiety, and stress, such as leptin, ghrelin, and those involved in the hypothalamic-pituitary-adrenal (HPA) axis, can be disrupted by obesity. Such hormonal imbalances may lead to altered cortisol levels, contributing to stress, anxiety, and depression. Furthermore, obesity is associated with chronic low-grade inflammation, which has been linked to an increased risk of depression through its effects on brain function. Insulin resistance, another consequence of obesity, affects cognitive changes and mood disorders, highlighting insulin's critical role in brain function and neurotransmitter signaling. Research also suggests that obesity can alter brain structure and function, particularly in areas involved in emotion regulation, reward processing, and decision-making, potentially leading to psychological disorders. The emerging understanding of the gut-brain axis points to how obesity-induced changes in the gut microbiota can influence neurotransmitter production and behavior.",
+  "section": "Etiology",
+  "topics": [
+    "biological causes",
+    "genetics",
+    "hormones",
+    "inflammation",
+    "neurological impacts"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "evaluate biological causes",
+            "assess genetic factors",
+            "analyze hormonal influences"
+          ],
+          "knowledge": [
+            "genetic predisposition",
+            "hormonal regulation",
+            "HPA axis function",
+            "inflammatory pathways",
+            "insulin resistance",
+            "gut-brain axis"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity etiology assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions",
+            "assess psychological factors"
+          ],
+          "knowledge": [
+            "psychological comorbidities",
+            "stress response",
+            "depression linkage",
+            "anxiety patterns",
+            "neurological changes"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "psychological evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "hormone testing",
+            "inflammatory markers"
+          ],
+          "knowledge": [
+            "leptin levels",
+            "ghrelin assessment",
+            "cortisol testing",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> A.6",
+      "A.12 -> B.4"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of psychological assessment",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evaluate biological causes",
+            "assess genetic factors",
+            "analyze hormonal influences"
+          ],
+          "knowledge": [
+            "genetic predisposition",
+            "hormonal regulation",
+            "HPA axis function",
+            "inflammatory pathways",
+            "insulin resistance",
+            "gut-brain axis"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbid conditions",
+            "assess psychological factors"
+          ],
+          "knowledge": [
+            "psychological comorbidities",
+            "stress response",
+            "depression linkage",
+            "anxiety patterns",
+            "neurological changes"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "psychological evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormone testing",
+            "inflammatory markers"
+          ],
+          "knowledge": [
+            "leptin levels",
+            "ghrelin assessment",
+            "cortisol testing",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "doc_id": "peds_2022060641",
+  "chunk_index": 3,
+  "content": "This distinction between health disparities and inequities is particularly important when considering obesity because obesity-related risk factors are embedded in the socioecological and environmental fabric of children's lives. There is a danger of stigmatizing children with obesity and their families on the basis of race or ethnicity, age, and/or sex based on the disparities of outcome\u2014without recognizing the systemic challenges that cause and maintain inequities. Inequities are often associated with each other and result in disparities in obesity risk and outcomes across the socioecological spectrum. Importantly, they represent neighborhood-, community-, and population-level factors that can be changed.\n\nInequities that promote obesity in childhood can have a longitudinal effect, which leads to disparities in adult health and contributes to adult obesity and other chronic diseases. Attainment of health equity for children with obesity requires addressing inequities in available resources and systemic barriers to quality health care services. To that end, \"practice standards must evolve to support an equity-based practice paradigm,\" and payment strategies must promote this approach to care.\n\nIndividuals with overweight and obesity experience weight stigma and weight-based victimization, teasing, and bullying. This experience contributes to binge eating, social isolation, avoidance of health care services, and decreased physical activity, further complicating the health trajectory. It is important for pediatricians and other PHCPs to communicate support and alliance with children, adolescents, and parents/caregivers as they evaluate patients, diagnose obesity and overweight, and guide obesity treatment. Discussions about weight and obesity\u2014even when conducted using nonstigmatizing language and preferred terms\u2014can elicit strong emotional responses.",
+  "section": "Health Equity and Stigma",
+  "topics": [
+    "health inequities",
+    "weight stigma",
+    "provider communication"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous discussion of health disparities"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "longitudinal care considerations",
+            "developmental factors"
+          ],
+          "knowledge": [
+            "impact of early obesity on adult health",
+            "life course perspective"
+          ],
+          "skills": [
+            "age-appropriate care planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenario"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric to adult transition care"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "communication approach",
+            "stigma awareness"
+          ],
+          "knowledge": [
+            "weight stigma impacts",
+            "communication strategies"
+          ],
+          "skills": [
+            "sensitive communication",
+            "alliance building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "situation judgment"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial patient consultation"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "ethical consideration",
+            "equity awareness"
+          ],
+          "knowledge": [
+            "health disparities",
+            "social determinants",
+            "ethical principles"
+          ],
+          "skills": [
+            "cultural competency",
+            "ethical decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "ethics scenario"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "advocacy planning"
+          ],
+          "knowledge": [
+            "systemic barriers",
+            "healthcare access issues"
+          ],
+          "skills": [
+            "identifying inequities",
+            "advocacy strategies"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "policy analysis",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "healthcare system level"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "C.4 -> B.1",
+      "A.13 -> B.11",
+      "C.2 -> C.4"
+    ],
+    "prerequisites": [
+      "understanding of social determinants of health",
+      "cultural competency training",
+      "communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "case scenario"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "longitudinal care considerations",
+            "developmental factors"
+          ],
+          "knowledge": [
+            "impact of early obesity on adult health",
+            "life course perspective"
+          ],
+          "skills": [
+            "age-appropriate care planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "situation judgment"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "communication approach",
+            "stigma awareness"
+          ],
+          "knowledge": [
+            "weight stigma impacts",
+            "communication strategies"
+          ],
+          "skills": [
+            "sensitive communication",
+            "alliance building"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "ethics scenario"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "ethical consideration",
+            "equity awareness"
+          ],
+          "knowledge": [
+            "health disparities",
+            "social determinants",
+            "ethical principles"
+          ],
+          "skills": [
+            "cultural competency",
+            "ethical decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "policy analysis",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "advocacy planning"
+          ],
+          "knowledge": [
+            "systemic barriers",
+            "healthcare access issues"
+          ],
+          "skills": [
+            "identifying inequities",
+            "advocacy strategies"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

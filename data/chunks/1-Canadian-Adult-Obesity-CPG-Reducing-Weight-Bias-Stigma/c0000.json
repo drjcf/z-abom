@@ -1,0 +1,194 @@
+{
+  "doc_id": "1-Canadian-Adult-Obesity-CPG-Reducing-Weight-Bias-Stigma",
+  "chunk_index": 0,
+  "content": "KEY MESSAGES FOR HEALTHCARE POLICY MAKERS\n\nPolicy makers developing obesity policies should assess and reflect on their own attitudes and beliefs related to obesity. Public health policy makers should avoid using stigmatizing language and images. It is well established that shaming does not change behaviours. In fact, shaming can increase the likelihood of individuals pursuing unhealthy behaviours and has no place in an evidence-based approach to obesity management. Avoid making assumptions in population health policies that healthy behaviours will or should result in weight change. Weight is not a behaviour and should not be a target for behaviour change. Avoid evaluating healthy eating and physical activity policies, programs and campaigns in terms of population-level weight or BMI outcomes. Instead, emphasize health and quality of life for people of all sizes.",
+  "section": "Key Messages",
+  "topics": [
+    "policy recommendations",
+    "weight stigma",
+    "behavior change"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "advocacy",
+            "policy influence"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "policy development",
+            "public health approaches",
+            "evidence-based practice"
+          ],
+          "skills": [
+            "policy communication",
+            "advocacy strategy",
+            "non-stigmatizing language use"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "policy scenario"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "public health policy"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ethical considerations"
+          ],
+          "knowledge": [
+            "weight stigma ethics",
+            "professional communication standards",
+            "evidence-based approach"
+          ],
+          "skills": [
+            "ethical decision making",
+            "professional communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "ethics scenario",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence application"
+          ],
+          "knowledge": [
+            "evidence-based approach",
+            "behavior change evidence",
+            "outcomes measurement"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "outcome evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "evidence interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "research and policy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "all populations"
+    ],
+    "cross_task_relationships": [
+      "C.2 -> C.4",
+      "C.4 -> C.5",
+      "C.2 -> B.4"
+    ],
+    "prerequisites": [
+      "understanding of weight stigma",
+      "knowledge of evidence-based medicine",
+      "policy development principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ",
+          "policy scenario"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "advocacy",
+            "policy influence"
+          ],
+          "knowledge": [
+            "weight stigma",
+            "policy development",
+            "public health approaches",
+            "evidence-based practice"
+          ],
+          "skills": [
+            "policy communication",
+            "advocacy strategy",
+            "non-stigmatizing language use"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "ethics scenario",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "ethical considerations"
+          ],
+          "knowledge": [
+            "weight stigma ethics",
+            "professional communication standards",
+            "evidence-based approach"
+          ],
+          "skills": [
+            "ethical decision making",
+            "professional communication"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "evidence interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evidence application"
+          ],
+          "knowledge": [
+            "evidence-based approach",
+            "behavior change evidence",
+            "outcomes measurement"
+          ],
+          "skills": [
+            "evidence interpretation",
+            "outcome evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

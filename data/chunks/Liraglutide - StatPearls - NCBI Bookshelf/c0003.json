@@ -1,0 +1,154 @@
+{
+  "doc_id": "Liraglutide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Pharmacokinetics\nAbsorption: Liraglutide is absorbed into the bloodstream after subcutaneous injection. Peak concentration is achieved between 8 and 12 hours. The absolute bioavailability of liraglutide injection is 55%, and its maximum concentration increases proportionally with dose. There is no significant difference in absorption between an injection in the upper arm and abdomen. However, injection in the thigh may cause a 22% reduction in absorption.\n\nDistribution: Liraglutide is almost entirely bound to plasma proteins (>98%). The approximate volume of distribution after a subcutaneous injection of 0.6 mg is 13 L. After intravenous administration, the mean volume of distribution is 0.07 L/kg.\n\nMetabolism: Liraglutide is not metabolized by a specific organ; plasma protein degradation pathways endogenously metabolize it. The plasma half-life of liraglutide is 13 hours after injection.\n\nElimination: Liraglutide is excreted through urine and feces. Studies have shown no trace of intact liraglutide in urine or feces. Partially-degraded liraglutide was found in urine and feces at 6% and 5%, respectively.",
+  "section": "Pharmacokinetics",
+  "topics": [
+    "absorption",
+    "distribution",
+    "metabolism",
+    "elimination"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "drug selection",
+            "dosing",
+            "pharmacology"
+          ],
+          "knowledge": [
+            "pharmacokinetics of liraglutide",
+            "absorption patterns",
+            "distribution characteristics",
+            "metabolism pathways",
+            "elimination routes"
+          ],
+          "skills": [
+            "medication prescribing",
+            "injection site selection",
+            "drug monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette-based questions",
+            "case-based scenarios"
+          ],
+          "cognitive_level": [
+            "Remember",
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "outpatient medication management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "drug absorption variations",
+            "injection site considerations"
+          ],
+          "skills": [
+            "managing medication-related issues"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medication side effect management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.3,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "drug monitoring considerations",
+            "pharmacokinetic parameters for follow-up"
+          ],
+          "skills": [
+            "medication monitoring",
+            "follow-up planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal patient care"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8",
+      "B.5 -> B.10",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "basic pharmacology knowledge",
+      "clinical pharmacokinetics understanding",
+      "medication management principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "vignette-based questions",
+          "case-based scenarios"
+        ],
+        "cognitive_level": [
+          "Remember",
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "drug selection",
+            "dosing",
+            "pharmacology"
+          ],
+          "knowledge": [
+            "pharmacokinetics of liraglutide",
+            "absorption patterns",
+            "distribution characteristics",
+            "metabolism pathways",
+            "elimination routes"
+          ],
+          "skills": [
+            "medication prescribing",
+            "injection site selection",
+            "drug monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

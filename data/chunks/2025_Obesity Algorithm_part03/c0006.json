@@ -1,0 +1,192 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 6,
+  "content": "Emerging Science Testing\n\u2022 Leptin\n\u2022 Adiponectin\n\u2022 Leptin-to-adiponectin ratio\n\u2022 Free fatty acids\n\u2022 Immune markers\n\u2022 Tumor necrosis factor\n\u2022 Interleukin 1 and 6\n\u2022 Infectious testing\n\u2022 Gut microbiota\n\u2022 Adenovirus assays\n\u2022 Evaluation for other microbes\n\nIdentify and Manage Secondary/Contributing Causes:\nMedical Conditions:\n\u2022 Hypothalamic damage\n\u2022 Immobility\n\u2022 Insulinoma\n\u2022 Untreated hypothyroidism\n\u2022 Hypercortisolism\n\u2022 Sleep disorders\n\u2022 Medication effects\n\nGenetic Syndromes:\n\u2022 Isolated, not inherited\n\u2022 Familial\n\nPsychological and Behavioral Conditions:\n\u2022 Mental stress\n\u2022 Depression\n\u2022 Anxiety\n\u2022 PTSD\n\u2022 Eating disorders",
+  "section": "Laboratory and Diagnostic Testing",
+  "topics": [
+    "emerging biomarkers",
+    "secondary causes",
+    "behavioral factors"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "ordering tests",
+            "interpreting results"
+          ],
+          "knowledge": [
+            "emerging biomarkers",
+            "inflammatory markers",
+            "microbiota testing"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "specialty obesity care"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identifying causes",
+            "differentiating primary vs secondary obesity"
+          ],
+          "knowledge": [
+            "genetic syndromes",
+            "medical conditions",
+            "psychological factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "clinical reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying comorbidities",
+            "assessing impact"
+          ],
+          "knowledge": [
+            "medical complications",
+            "psychological conditions"
+          ],
+          "skills": [
+            "condition recognition",
+            "impact assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary and specialty care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.11",
+      "A.11 -> A.12",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "endocrine system pathophysiology",
+      "psychiatric assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "ordering tests",
+            "interpreting results"
+          ],
+          "knowledge": [
+            "emerging biomarkers",
+            "inflammatory markers",
+            "microbiota testing"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "vignette",
+          "extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identifying causes",
+            "differentiating primary vs secondary obesity"
+          ],
+          "knowledge": [
+            "genetic syndromes",
+            "medical conditions",
+            "psychological factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "clinical reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying comorbidities",
+            "assessing impact"
+          ],
+          "knowledge": [
+            "medical complications",
+            "psychological conditions"
+          ],
+          "skills": [
+            "condition recognition",
+            "impact assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

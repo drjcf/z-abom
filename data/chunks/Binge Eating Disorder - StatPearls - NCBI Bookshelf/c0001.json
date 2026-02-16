@@ -1,0 +1,230 @@
+{
+  "doc_id": "Binge Eating Disorder - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Objectives:\nIdentify the clinical features of binge eating disorders.\nDifferentiate binge eating disorder from other eating disorders.\nAssess patients with suspected binge eating disorder.\nImplement interprofessional team strategies to improve care coordination and outcomes in patients with binge eating disorder.\n\nEtiology\nBinge eating disorder arises from multiple biological, psychological, social, and cultural factors. Therefore, a sole defined cause has not been identified. The condition has a heritability estimate of 41% to 57%.\n\nRisk Factors for Binge Eating Disorder\nBiological risk factors include the following:\n- Substance abuse\n- DRD2 polymorphisms, mediating reward sensitivity\n- OPRM1 polymorphisms, mediating reward sensitivity\n- 5-HTT polymorphisms (mixed evidence)\n- MC4R polymorphisms (mixed evidence)\n- Alterations in gut microbiome\n- Alterations in cortical connectivity\n\nPsychological risk factors:\n- Premorbid negative affectivity\n- Perfectionism\n\nSocial and developmental risk factors include:\n- Conduct problems\n- Childhood obesity\n- Family weight concerns and eating problems\n- Parenting problems and family conflict\n- Parental psychopathology\n- Physical or sexual abuse\n- Childhood loss of control eating",
+  "section": "Objectives and Etiology",
+  "topics": [
+    "learning objectives",
+    "risk factors",
+    "etiology"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of binge eating disorder"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "differential diagnosis",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "biological risk factors",
+            "psychological risk factors",
+            "social/developmental risk factors",
+            "genetic components",
+            "heritability estimates"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "risk factor evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying comorbid conditions"
+          ],
+          "knowledge": [
+            "substance abuse comorbidity",
+            "psychological comorbidities"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "obtaining psychological history",
+            "family history"
+          ],
+          "knowledge": [
+            "developmental factors",
+            "family dynamics"
+          ],
+          "skills": [
+            "history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial assessment"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care approaches"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "team-based care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.2 -> A.11",
+      "A.11 -> B.4"
+    ],
+    "prerequisites": [
+      "basic psychiatric assessment skills",
+      "understanding of eating disorders",
+      "knowledge of psychological assessment tools"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "differential diagnosis",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "biological risk factors",
+            "psychological risk factors",
+            "social/developmental risk factors",
+            "genetic components",
+            "heritability estimates"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "risk factor evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying comorbid conditions"
+          ],
+          "knowledge": [
+            "substance abuse comorbidity",
+            "psychological comorbidities"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "obtaining psychological history",
+            "family history"
+          ],
+          "knowledge": [
+            "developmental factors",
+            "family dynamics"
+          ],
+          "skills": [
+            "history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "interprofessional care approaches"
+          ],
+          "skills": [
+            "team communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

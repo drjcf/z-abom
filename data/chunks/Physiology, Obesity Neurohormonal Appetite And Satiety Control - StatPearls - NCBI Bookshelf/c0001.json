@@ -1,0 +1,184 @@
+{
+  "doc_id": "Physiology, Obesity Neurohormonal Appetite And Satiety Control - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Cellular Level\nGhrelin is a 28-amino acid peptide synthesized from the human ghrelin gene, GHRL, on chromosome 3. X/A-like cells are the primary synthesizing ghrelin cells contained in these dense granules. The messenger ribonucleic acid of ghrelin mainly exists in gastric tissue, functioning in regulating energy homeostasis in communication with the hypothalamus. From preproghrelin to proghrelin, ghrelin becomes activated through a series of post-transcriptional enzymes. In circulating blood, ghrelin exists in two forms: a non-acylated form of ghrelin and acylated ghrelin, with non-acylated ghrelin in far higher levels in the bloodstream.\n\nThe obese gene, located on chromosome 7, produces leptin, which is primarily found in adipose tissues. Leptin is an adipocyte-derived hormone existing as a 167 amino acid peptide with a highly preserved form across species. It is released into the bloodstream as a function of adipose storage, signaling the brain to regulate homeostasis. Leptin's primary receptor is LepR, with many subtypes expressed in many different nuclei within the hypothalamus. Furthermore, LepRb, a leptin receptor subtype, further induces signaling cascades like Janus kinase 2/extracellular signal-regulated kinases, among others.",
+  "section": "Cellular Level",
+  "topics": [
+    "ghrelin structure",
+    "leptin structure",
+    "hormone biochemistry"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ghrelin physiology",
+            "leptin physiology",
+            "molecular basis of appetite regulation",
+            "endocrine factors in obesity"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "interpreting hormone mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "Understanding basic mechanisms of obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "hormone testing",
+            "interpretation of ghrelin levels",
+            "interpretation of leptin levels"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "Laboratory evaluation of obesity"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "molecular targets for obesity medications",
+            "hormone-based therapeutic approaches"
+          ],
+          "skills": [
+            "applying pathophysiology to treatment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "Pharmacological treatment selection"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.6",
+      "A.11 -> B.5",
+      "A.6 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "cellular biology understanding",
+      "molecular biology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ghrelin physiology",
+            "leptin physiology",
+            "molecular basis of appetite regulation",
+            "endocrine factors in obesity"
+          ],
+          "skills": [
+            "understanding pathophysiology",
+            "interpreting hormone mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "hormone testing",
+            "interpretation of ghrelin levels",
+            "interpretation of leptin levels"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "molecular targets for obesity medications",
+            "hormone-based therapeutic approaches"
+          ],
+          "skills": [
+            "applying pathophysiology to treatment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

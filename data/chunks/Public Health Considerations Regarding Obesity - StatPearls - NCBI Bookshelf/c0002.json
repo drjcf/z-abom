@@ -1,0 +1,189 @@
+{
+  "doc_id": "Public Health Considerations Regarding Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Public Health Impact of Obesity\nObesity is a growing global public health challenge with far-reaching effects on individuals and society. The public health impact of obesity extends beyond physical health, influencing life expectancy and quality of life and contributing to economic and employment burdens. The following are the various impacts of obesity on individual and public health:\n\nLife expectancy: Obesity causes serious illness and decreases the average life expectancy. Adult obesity strongly predicts early death. The Framingham Heart Study, a prospective cohort study, revealed that adults who were obese at 40 years lost 6 to 7 years of their expected lifespan. However, in obese people who smoked, the years of life lost almost doubled.\n\nQuality of life: Obesity affects both the physical and psychosocial aspects of quality of life, even more significantly in individuals with class 3 obesity. The subjective Health-related quality of life (HRQL) assessment among individuals with obesity worsens with increasing body mass index (BMI). The effect of obesity on HRQL is assessed most often by the Short-Form Health Survey, comprising 36 questions covering 8 domains, including physical functioning, physical limitations in daily activities, social functioning, bodily pain, general mental well-being, limitations due to emotional problems, energy levels and fatigue, and overall perception of health.",
+  "section": "Issues of Concern",
+  "topics": [
+    "public health impact",
+    "life expectancy",
+    "quality of life"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess impact on life expectancy",
+            "evaluate quality of life impact"
+          ],
+          "knowledge": [
+            "life expectancy reduction metrics",
+            "HRQL assessment tools",
+            "BMI correlation with quality of life",
+            "SF-36 domains"
+          ],
+          "skills": [
+            "interpreting mortality data",
+            "quality of life assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "Population health assessment, individual patient evaluation"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understand public health impact"
+          ],
+          "knowledge": [
+            "global obesity burden",
+            "societal impact",
+            "economic implications"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "public health advocacy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "Public health practice, policy advocacy"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "apply research evidence"
+          ],
+          "knowledge": [
+            "Framingham Heart Study findings",
+            "evidence-based assessment tools"
+          ],
+          "skills": [
+            "interpreting research studies",
+            "applying evidence to practice"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Evidence interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "Evidence-based practice implementation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "middle-aged (40+)"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> C.2 (severity assessment informs advocacy)",
+      "C.5 -> A.10 (evidence base supports severity assessment)",
+      "A.10 -> B.1 (severity assessment impacts shared decision-making)"
+    ],
+    "prerequisites": [
+      "understanding of epidemiological concepts",
+      "basic research interpretation skills",
+      "knowledge of quality of life assessment tools"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "Case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "assess impact on life expectancy",
+            "evaluate quality of life impact"
+          ],
+          "knowledge": [
+            "life expectancy reduction metrics",
+            "HRQL assessment tools",
+            "BMI correlation with quality of life",
+            "SF-36 domains"
+          ],
+          "skills": [
+            "interpreting mortality data",
+            "quality of life assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understand public health impact"
+          ],
+          "knowledge": [
+            "global obesity burden",
+            "societal impact",
+            "economic implications"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "public health advocacy"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "Evidence interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "apply research evidence"
+          ],
+          "knowledge": [
+            "Framingham Heart Study findings",
+            "evidence-based assessment tools"
+          ],
+          "skills": [
+            "interpreting research studies",
+            "applying evidence to practice"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

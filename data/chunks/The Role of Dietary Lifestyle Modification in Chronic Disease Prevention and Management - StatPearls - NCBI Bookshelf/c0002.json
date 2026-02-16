@@ -1,0 +1,186 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "The growing prevalence of diet-related diseases, such as obesity and hypertension, underscores a paradox within global nutrition trends. While undernutrition remains a significant concern in certain regions, the widespread availability of processed foods and unhealthy dietary options has contributed to a rise in noncommunicable diseases linked to poor nutritional habits. These health issues are further compounded by urbanization and globalization, facilitating the spread of calorie-dense, nutrient-poor food products. Public healthcare systems worldwide face the dual challenge of addressing both undernutrition and overnutrition, requiring comprehensive strategies that integrate prevention, education, and improved access to healthier food options.\n\nThe increased accessibility to diverse food options has introduced complex public health challenges. Although a wider variety of foods has the potential to enhance dietary quality, it often leads to greater consumption of unhealthy items due to insufficient nutrition education and the powerful influence of marketing strategies that promote highly processed products.",
+  "section": "Introduction",
+  "topics": [
+    "global nutrition trends",
+    "public health challenges",
+    "food accessibility"
+  ],
+  "boundary_type": "conceptual_unit",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "global nutrition trends",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "diet-related disease patterns",
+            "urbanization effects",
+            "globalization impact"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "population health perspective"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "nutrition education",
+            "dietary assessment"
+          ],
+          "knowledge": [
+            "processed food impacts",
+            "nutrient density concepts",
+            "food accessibility issues"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "scenario-based questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutrition counseling settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "public health advocacy"
+          ],
+          "knowledge": [
+            "healthcare system challenges",
+            "prevention strategies",
+            "population-level interventions"
+          ],
+          "skills": [
+            "advocacy planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "policy analysis questions"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "public health policy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.2",
+      "B.2 -> C.2",
+      "A.11 -> A.12"
+    ],
+    "prerequisites": [
+      "understanding of basic nutrition principles",
+      "knowledge of public health concepts",
+      "familiarity with healthcare systems"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "global nutrition trends",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "diet-related disease patterns",
+            "urbanization effects",
+            "globalization impact"
+          ],
+          "skills": [
+            "differential diagnosis of obesity causes"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "scenario-based questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutrition education",
+            "dietary assessment"
+          ],
+          "knowledge": [
+            "processed food impacts",
+            "nutrient density concepts",
+            "food accessibility issues"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "policy analysis questions"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "public health advocacy"
+          ],
+          "knowledge": [
+            "healthcare system challenges",
+            "prevention strategies",
+            "population-level interventions"
+          ],
+          "skills": [
+            "advocacy planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

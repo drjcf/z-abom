@@ -1,0 +1,179 @@
+{
+  "doc_id": "Physiology, Leptin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Introduction\nLeptin is a peptide hormone released from adipose tissue and encoded by the obese (ob) gene. While leptin's role is classically described in the regulation of appetite, neuroendocrine function, and energy homeostasis, it seems to influence several other physiological processes. These include metabolism, endocrine regulation, and immune function, with possible other functions still awaiting characterization. Leptin abnormalities have associations with a variety of metabolic syndromes, particularly obesity. The study of leptin physiology has contributed to our understanding of energy homeostasis, and it seems likely that it will play a pivotal role in developing an effective treatment and a solution to the growing obesity epidemic. The total body fat mass index (BMI), metabolic hormones, and gender are the factors that have the greatest effect on circulating plasma leptin concentrations. Women have higher levels of circulating leptin compared to men.",
+  "section": "Introduction",
+  "topics": [
+    "leptin overview",
+    "basic functions",
+    "gender differences"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ordering leptin levels",
+            "interpreting hormone tests"
+          ],
+          "knowledge": [
+            "leptin physiology",
+            "gender differences in leptin levels",
+            "relationship to BMI"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine evaluation"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "hormonal evaluation"
+          ],
+          "knowledge": [
+            "leptin's role in obesity",
+            "metabolic regulation",
+            "energy homeostasis"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "relationship between adipose tissue and leptin",
+            "BMI correlation"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "body composition assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "gender-specific considerations"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.11",
+      "A.5 -> A.6",
+      "A.11 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of energy homeostasis",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "ordering leptin levels",
+            "interpreting hormone tests"
+          ],
+          "knowledge": [
+            "leptin physiology",
+            "gender differences in leptin levels",
+            "relationship to BMI"
+          ],
+          "skills": [
+            "laboratory test interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "hormonal evaluation"
+          ],
+          "knowledge": [
+            "leptin's role in obesity",
+            "metabolic regulation",
+            "energy homeostasis"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "relationship between adipose tissue and leptin",
+            "BMI correlation"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

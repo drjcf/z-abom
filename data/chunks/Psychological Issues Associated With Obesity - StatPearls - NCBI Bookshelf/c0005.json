@@ -1,0 +1,196 @@
+{
+  "doc_id": "Psychological Issues Associated With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Social Etiologies\nThe social etiologies of the psychological effects of obesity include factors related to the environment and community infrastructure, such as geographical differences in obesity prevalence, the impact of food availability, and the quality and type of food accessible in various neighborhoods. Transportation and neighborhood walkability also significantly influence physical activity levels and weight status. Moreover, neighborhood socioeconomic status, along with perceptions of crime and safety, can affect physical activity and dietary choices, contributing to the obesity epidemic. The social etiologies of the psychological effects of obesity are further compounded by societal stigma and discrimination, as well as environmental stressors. These include not only the physical environment but also the social climate in which individuals with obesity experience marginalization and prejudice. Discrimination in healthcare, employment, and social interactions can lead to increased stress, exacerbating the psychological burden of obesity. This societal stigma can also hinder individuals from seeking medical care or participating in physical activities, reinforcing a cycle of adverse psychological effects and unhealthy behaviors.\n\nUltimately, these biological, psychological, and social factors can create a vicious cycle, perpetuating and amplifying the psychological effects of obesity.",
+  "section": "Etiology",
+  "topics": [
+    "social causes",
+    "environmental factors",
+    "discrimination",
+    "healthcare access"
+  ],
+  "boundary_type": "subsection",
+  "context_needed": [
+    "biological and psychological etiology context"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "social determinants assessment",
+            "environmental factors evaluation"
+          ],
+          "knowledge": [
+            "social etiologies of obesity",
+            "environmental contributors",
+            "community infrastructure impact",
+            "socioeconomic factors"
+          ],
+          "skills": [
+            "identifying social determinants",
+            "assessing environmental factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "all clinical settings, public health"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "environmental assessment",
+            "social history"
+          ],
+          "knowledge": [
+            "neighborhood influences",
+            "social barriers",
+            "stigma impact"
+          ],
+          "skills": [
+            "social history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Short answer"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, specialty clinics"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "addressing social barriers",
+            "stigma management"
+          ],
+          "knowledge": [
+            "psychological effects",
+            "social barriers to treatment",
+            "environmental challenges"
+          ],
+          "skills": [
+            "counseling on social barriers"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "Case-based scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "behavioral health integration"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "all age groups affected by social determinants"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.4",
+      "A.2 -> A.11",
+      "A.11 -> B.1"
+    ],
+    "prerequisites": [
+      "understanding of social determinants of health",
+      "basic psychological assessment skills",
+      "knowledge of community resources"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Case-based vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "social determinants assessment",
+            "environmental factors evaluation"
+          ],
+          "knowledge": [
+            "social etiologies of obesity",
+            "environmental contributors",
+            "community infrastructure impact",
+            "socioeconomic factors"
+          ],
+          "skills": [
+            "identifying social determinants",
+            "assessing environmental factors"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "Short answer"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "environmental assessment",
+            "social history"
+          ],
+          "knowledge": [
+            "neighborhood influences",
+            "social barriers",
+            "stigma impact"
+          ],
+          "skills": [
+            "social history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "Case-based scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "addressing social barriers",
+            "stigma management"
+          ],
+          "knowledge": [
+            "psychological effects",
+            "social barriers to treatment",
+            "environmental challenges"
+          ],
+          "skills": [
+            "counseling on social barriers"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

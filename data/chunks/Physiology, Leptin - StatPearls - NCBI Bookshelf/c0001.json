@@ -1,0 +1,180 @@
+{
+  "doc_id": "Physiology, Leptin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Cellular Level Biology and Mechanism\nLeptin is a peptide hormone synthesized by white adipose tissue. The leptin gene (LEP or ob) is on chromosome 7q31.3. The mature protein is comprised of 146 amino acids and produced through mRNA-directed protein synthesis. Its structure is like the proinflammatory cytokines found throughout the body, such as interleukin 6 and granulocyte colony-stimulating factor. The amount of leptin in the blood is directly proportional to the amount of adipose tissue. Leptin exerts its actions by binding to leptin receptors (LR) on the surface of cells. Leptin receptors are present on neuronal, hepatic, pancreatic, cardiac, and intestinal tissue.\n\nThe LR belongs to the glycoprotein 130 family of cytokine receptors and comprises 6-isoform. Of these isoforms, isoform-b is the most characterized. Its long-form is the receptor subtype that principally mediates the activation of critical second messenger pathways and normal leptin action. The main signaling pathway for the LR is the JAK-STAT pathway. As leptin binds it to dimerize the LR. This dimerization leads to JAK2 tyrosine kinase phosphorylating three tyrosine residues that serve as docking sites for the proteins SHP2, STAT5, and STAT3. The function of SHP is to participate in ERK signaling, and the function of STAT 5 is as yet undetermined. STAT 3 acts as a transcription factor responsible for mediating leptin's primary actions.",
+  "section": "Cellular Biology",
+  "topics": [
+    "molecular biology",
+    "cell signaling",
+    "receptor mechanisms"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "understanding pathophysiology",
+            "molecular mechanisms"
+          ],
+          "knowledge": [
+            "leptin biology",
+            "cellular signaling pathways",
+            "adipose tissue function"
+          ],
+          "skills": [
+            "interpreting molecular mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Knowledge/Comprehension"
+        },
+        "clinical_context": "Understanding biological basis of obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding hormone signaling"
+          ],
+          "knowledge": [
+            "leptin receptor mechanisms",
+            "cellular pathways",
+            "hormone regulation"
+          ],
+          "skills": [
+            "analyzing hormone dysfunction"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge/Analysis"
+        },
+        "clinical_context": "Hormone-related obesity complications"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "mechanism of action understanding"
+          ],
+          "knowledge": [
+            "cellular pathways",
+            "hormone interactions"
+          ],
+          "skills": [
+            "applying pathway knowledge to treatment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "Pharmacotherapy mechanism understanding"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> B.5",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic cellular biology knowledge",
+      "understanding of hormone signaling",
+      "molecular biology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Knowledge/Comprehension",
+        "focus": {
+          "steps": [
+            "understanding pathophysiology",
+            "molecular mechanisms"
+          ],
+          "knowledge": [
+            "leptin biology",
+            "cellular signaling pathways",
+            "adipose tissue function"
+          ],
+          "skills": [
+            "interpreting molecular mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Knowledge/Analysis",
+        "focus": {
+          "steps": [
+            "understanding hormone signaling"
+          ],
+          "knowledge": [
+            "leptin receptor mechanisms",
+            "cellular pathways",
+            "hormone regulation"
+          ],
+          "skills": [
+            "analyzing hormone dysfunction"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "mechanism of action understanding"
+          ],
+          "knowledge": [
+            "cellular pathways",
+            "hormone interactions"
+          ],
+          "skills": [
+            "applying pathway knowledge to treatment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

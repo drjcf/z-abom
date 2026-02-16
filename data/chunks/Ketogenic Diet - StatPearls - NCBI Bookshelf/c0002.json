@@ -1,0 +1,180 @@
+{
+  "doc_id": "Ketogenic Diet - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Physiology and Biochemistry:\nCarbohydrates typically serve as the main source of energy production in the body's tissues. However, when carbohydrate intake is restricted to less than 50 grams daily, insulin secretion decreases significantly, leading the body into a catabolic state. As a result, glycogen stores are depleted, triggering a series of metabolic changes. Two prominent metabolic processes come into play when carbohydrates are limited in body tissues: gluconeogenesis and ketogenesis.\n\nGluconeogenesis is the process by which the body produces glucose internally, primarily in the liver, using substrates such as pyruvate, lactic acid, glycerol, and specific amino acids classified as glucogenic. When glucose availability drops, the endogenous breakdown of glucose cannot provide sufficient energy (ATP). The metabolic pathway switches to ketogenesis to provide an alternate energy source in the form of ketone bodies.\n\nDuring ketogenesis, insulin secretion is low due to feedback from blood glucose levels, leading to a decrease in the stimulation of fat and glucose storage. Other hormonal changes may contribute to the increased fat breakdown resulting in fatty acids. Fatty acids are metabolized to acetoacetate, later converted to beta-hydroxybutyrate and acetone. These primary ketone bodies accumulate in the body and serve as an alternative energy source. This metabolic state is referred to as 'nutritional ketosis.'",
+  "section": "Physiology and Biochemistry",
+  "topics": [
+    "metabolic processes",
+    "ketogenesis",
+    "gluconeogenesis"
+  ],
+  "boundary_type": "clinical_concept",
+  "context_needed": [
+    "basic metabolism knowledge"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "understanding macronutrient metabolism",
+            "ketogenic diet principles"
+          ],
+          "knowledge": [
+            "carbohydrate metabolism",
+            "ketosis mechanisms",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "interpreting metabolic states",
+            "understanding nutritional ketosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "dietary counseling for ketogenic approaches"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic testing interpretation"
+          ],
+          "knowledge": [
+            "ketone body measurement",
+            "glucose metabolism markers"
+          ],
+          "skills": [
+            "interpreting metabolic parameters"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory monitoring during ketogenic diet"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "basic metabolism",
+            "hormonal influences"
+          ],
+          "skills": [
+            "understanding metabolic pathways"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "metabolic evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.6",
+      "A.11 -> B.2",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "basic biochemistry knowledge",
+      "understanding of metabolism",
+      "endocrinology fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "understanding macronutrient metabolism",
+            "ketogenic diet principles"
+          ],
+          "knowledge": [
+            "carbohydrate metabolism",
+            "ketosis mechanisms",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "interpreting metabolic states",
+            "understanding nutritional ketosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "metabolic testing interpretation"
+          ],
+          "knowledge": [
+            "ketone body measurement",
+            "glucose metabolism markers"
+          ],
+          "skills": [
+            "interpreting metabolic parameters"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "basic metabolism",
+            "hormonal influences"
+          ],
+          "skills": [
+            "understanding metabolic pathways"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

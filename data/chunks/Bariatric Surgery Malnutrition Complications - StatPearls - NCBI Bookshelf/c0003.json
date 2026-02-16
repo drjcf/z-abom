@@ -1,0 +1,244 @@
+{
+  "doc_id": "Bariatric Surgery Malnutrition Complications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Small Intestinal Bacterial Overgrowth (SIBO)\nSome bariatric surgeries promote the risk of SIBO, which can cause deficiencies. Interestingly SIBO can be seen in individuals with obesity even prior to surgery. One study of 378 patients found SIBO in about 15% of individuals before bariatric surgery. The prevalence increased to 40% after RYGB, but there was no change in prevalence after AGB.\n\nSIBO is facilitated by intestinal stasis resulting from surgeries like RYGB, which supports the proliferation of microorganisms in the small intestine. The excessive growth of bacteria can lead to competition for metabolic nutrients, and their metabolites can cause damage to the intestinal lining. Consequently, SIBO can result in deficiencies of fat-soluble vitamins such as A, E, and D and impaired absorption of carbohydrates, proteins, thiamine, and B12. However, serum folate and vitamin K levels are elevated in this condition. Standard diagnostic tests for small intestinal bacterial overgrowth include the glucose hydrogen breath test, which is widely available but may lack specificity, and the aspiration and culture of small intestinal fluid to detect bacterial growth.\n\nMalnutrition Complications\nMalnutrition complications after bariatric surgery can be classified into two categories: macronutrient deficiencies and micronutrient deficiencies. In a comprehensive retrospective study involving 1216 post-bariatric surgery patients, only a minority maintained regular follow-up visits despite diligent monitoring and intervention. The study revealed many vitamin deficiencies, including vitamin D, A, B12, folic acid, zinc, copper, and iron. Vitamin D deficiency was particularly challenging to correct, even with intensified replacement measures.",
+  "section": "Complications",
+  "topics": [
+    "SIBO",
+    "nutrient deficiencies",
+    "post-surgical complications"
+  ],
+  "boundary_type": "clinical_concept",
+  "context_needed": [
+    "surgical procedures"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ordering diagnostic tests",
+            "interpreting results"
+          ],
+          "knowledge": [
+            "glucose hydrogen breath test",
+            "small intestinal fluid culture",
+            "vitamin deficiency testing",
+            "nutritional markers"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "post-bariatric surgery monitoring"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "SIBO risk after RYGB",
+            "differences between surgical procedures",
+            "nutritional complications"
+          ],
+          "skills": [
+            "surgical outcome assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "bariatric surgery follow-up"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identifying complications",
+            "managing nutritional deficiencies",
+            "monitoring outcomes"
+          ],
+          "knowledge": [
+            "SIBO pathophysiology",
+            "vitamin deficiencies",
+            "malnutrition complications"
+          ],
+          "skills": [
+            "complication management",
+            "nutritional assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "case-based"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "post-bariatric complications management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "follow-up care",
+            "monitoring compliance"
+          ],
+          "knowledge": [
+            "follow-up patterns",
+            "deficiency monitoring"
+          ],
+          "skills": [
+            "longitudinal care management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term post-bariatric care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.8 -> B.10",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of bariatric surgery procedures",
+      "knowledge of nutritional assessment",
+      "laboratory test interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "ordering diagnostic tests",
+            "interpreting results"
+          ],
+          "knowledge": [
+            "glucose hydrogen breath test",
+            "small intestinal fluid culture",
+            "vitamin deficiency testing",
+            "nutritional markers"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "SIBO risk after RYGB",
+            "differences between surgical procedures",
+            "nutritional complications"
+          ],
+          "skills": [
+            "surgical outcome assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "case-based"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "identifying complications",
+            "managing nutritional deficiencies",
+            "monitoring outcomes"
+          ],
+          "knowledge": [
+            "SIBO pathophysiology",
+            "vitamin deficiencies",
+            "malnutrition complications"
+          ],
+          "skills": [
+            "complication management",
+            "nutritional assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "follow-up care",
+            "monitoring compliance"
+          ],
+          "knowledge": [
+            "follow-up patterns",
+            "deficiency monitoring"
+          ],
+          "skills": [
+            "longitudinal care management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 310
+  }
+}

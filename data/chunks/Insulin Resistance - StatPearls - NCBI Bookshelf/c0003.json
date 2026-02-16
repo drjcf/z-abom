@@ -1,0 +1,190 @@
+{
+  "doc_id": "Insulin Resistance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Etiology\nThe etiologies of insulin resistance may be acquired, hereditary, or mixed. The great majority of people with insulin resistance fall have an acquired etiology.\n\nAcquired Etiologies of Insulin Resistance:\n- Increased visceral adiposity related to ectopic fat deposition and overflow from subcutaneous fat stores\n- Aging process\n- Physical inactivity\n- Nutritional imbalance\n- Medications (glucocorticoids, anti-adrenergic, protease inhibitors, selective serotonin reuptake inhibitors, atypical antipsychotics, and some exogenous insulins)\n- High-sodium diets\n- Glucose toxicity\n- Lipotoxicity from excess circulating free fatty acids\n\nGenetic Etiologies of Insulin Resistance:\n- Myotonic dystrophy\n- Ataxia-telangiectasia\n- Alstom syndrome\n- Rabson-Mendenhall syndrome\n- Werner syndrome\n- Lipodystrophy\n- Polycystic ovarian syndrome\n- Type-A insulin resistance: Characterized by severe insulin resistance with abnormal glucose homeostasis, ovarian virialization, and acanthosis nigricans\n- Type-B insulin resistance: Characterized by severe impairment of insulin action triggered by insulin receptor autoantibodies\n\nAn alternative classification of insulin resistance exists and is based on the site of dysfunction with respect to the insulin receptor, including pre-receptor, receptor, and post-receptor etiologies.",
+  "section": "Etiology",
+  "topics": [
+    "acquired causes",
+    "genetic causes",
+    "classification systems"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "acquired causes of insulin resistance",
+            "genetic causes of insulin resistance",
+            "classification of insulin resistance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "etiology identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching",
+            "Case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "endocrinology, obesity medicine"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "medication-induced insulin resistance",
+            "comorbid conditions associated with insulin resistance"
+          ],
+          "skills": [
+            "identifying contributing factors",
+            "recognizing medication effects"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medication management, comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "b"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "relationship between adiposity and insulin resistance"
+          ],
+          "skills": [
+            "assessment of metabolic complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "metabolic assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "genetic disorder patients"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> A.10",
+      "A.12 -> B.5",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of insulin physiology",
+      "genetic disorder knowledge",
+      "medication effects understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching",
+          "Case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b",
+            "c"
+          ],
+          "knowledge": [
+            "acquired causes of insulin resistance",
+            "genetic causes of insulin resistance",
+            "classification of insulin resistance"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "etiology identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "medication-induced insulin resistance",
+            "comorbid conditions associated with insulin resistance"
+          ],
+          "skills": [
+            "identifying contributing factors",
+            "recognizing medication effects"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "b"
+          ],
+          "knowledge": [
+            "metabolic complications",
+            "relationship between adiposity and insulin resistance"
+          ],
+          "skills": [
+            "assessment of metabolic complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 270
+  }
+}

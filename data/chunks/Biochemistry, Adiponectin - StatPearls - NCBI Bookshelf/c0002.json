@@ -1,0 +1,165 @@
+{
+  "doc_id": "Biochemistry, Adiponectin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Cellular and Molecular Level\nAdiponectin synthesis occurs mainly in white adipocytes, with the HMW form being most bioactive in plasma. Women generally have higher concentrations of both total and HMW adiponectin than males. The protein is encoded by the Adipo Q gene on chromosome locus 3q27 and contains specific structural domains including an NH2-terminal hyper-variable region, collagenous domain, and COOH-terminal C1q-like globular domain.\n\nBiosynthesis and secretion are modulated by chaperone proteins including endoplasmic reticulum resident protein 44, ER oxidoreductase 1-LA, and disulfide-bond A oxidoreductase-like protein. Post-translational modifications include glycosylation of threonine residues and succination of cysteine residues. Adiponectin binds to AdipoR1 and AdipoR2 receptors, which unlike classic G-protein coupled receptors, have cytoplasmic NH2 terminus and extracellular COOH terminal domains. It has a relatively short half-life of 45-75 minutes and is cleared predominantly by the liver.",
+  "section": "Cellular and Molecular Level",
+  "topics": [
+    "cellular synthesis",
+    "molecular structure",
+    "post-translational modifications"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic receptor information"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding molecular mechanisms"
+          ],
+          "knowledge": [
+            "adiponectin biochemistry",
+            "cellular mechanisms",
+            "molecular basis of obesity"
+          ],
+          "skills": [
+            "interpreting molecular pathways",
+            "understanding hormone regulation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "understanding pathophysiology of obesity"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "adiponectin levels",
+            "sex differences in adiponectin",
+            "half-life considerations"
+          ],
+          "skills": [
+            "interpreting laboratory results",
+            "understanding biomarker significance"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "laboratory assessment of obesity"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "basic science knowledge"
+          ],
+          "knowledge": [
+            "molecular mechanisms",
+            "current understanding of adipokines"
+          ],
+          "skills": [
+            "applying scientific evidence",
+            "understanding research basis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "evidence-based practice foundation"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.6",
+      "A.6 -> B.5",
+      "A.11 -> C.5"
+    ],
+    "prerequisites": [
+      "basic molecular biology knowledge",
+      "understanding of hormone regulation",
+      "laboratory medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "understanding molecular mechanisms"
+          ],
+          "knowledge": [
+            "adiponectin biochemistry",
+            "cellular mechanisms",
+            "molecular basis of obesity"
+          ],
+          "skills": [
+            "interpreting molecular pathways",
+            "understanding hormone regulation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormone testing"
+          ],
+          "knowledge": [
+            "adiponectin levels",
+            "sex differences in adiponectin",
+            "half-life considerations"
+          ],
+          "skills": [
+            "interpreting laboratory results",
+            "understanding biomarker significance"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

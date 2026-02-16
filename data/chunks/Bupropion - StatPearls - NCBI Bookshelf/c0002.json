@@ -1,0 +1,153 @@
+{
+  "doc_id": "Bupropion - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Administration and Dosing\n\nAvailable Dosage Forms:\n- Immediate-release: 75mg, 100mg\n- Extended-release 12-hour (hydrochloride): 100mg, 150mg, 200mg\n- Extended-release 24-hour (hydrobromide): 174mg, 348mg, 522mg\n- Extended-release 24-hour (hydrochloride): 150mg, 300mg, 450mg\n\nDosing for Major Conditions:\n\nSmoking Cessation:\n- Initial: 150mg once daily for 3 days\n- Increase to 150mg twice daily for 7-12 weeks\n- Maximum: 450mg daily\n\nSeasonal Affective Disorder:\n- Start: 150mg XL once daily\n- After 7 days: increase to 300mg once daily\n- Hydrobromide formulation: 174mg initially, increase to 348mg\n\nMajor Depressive Disorder:\n- Immediate-release: Start 100mg every 12 hours, increase to every 8 hours\n- Sustained-release: Start 150mg daily, increase to twice daily\n- Extended-release: Start 150mg daily, may increase to 300mg, then 450mg\n\nDosage Switching Considerations:\n- When switching between formulations, maintain equivalent daily doses\n- Hydrochloride to hydrobromide conversion:\n  150mg hydrochloride = 174mg hydrobromide\n  300mg hydrochloride = 348mg hydrobromide\n  450mg hydrochloride = 522mg hydrobromide",
+  "section": "Administration",
+  "topics": [
+    "dosing",
+    "formulations",
+    "dose conversion"
+  ],
+  "boundary_type": "procedural_steps",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "medication dosing protocols",
+            "formulation selection",
+            "dose titration"
+          ],
+          "knowledge": [
+            "available dosage forms",
+            "dosing schedules",
+            "formulation conversions",
+            "maximum doses"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose calculations",
+            "formulation switching"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient medication management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication adjustment for complications"
+          ],
+          "knowledge": [
+            "dosing considerations in special situations"
+          ],
+          "skills": [
+            "medication modification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medication management in complex patients"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.3,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication monitoring"
+          ],
+          "knowledge": [
+            "dose adjustment protocols"
+          ],
+          "skills": [
+            "follow-up assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal patient care"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8",
+      "B.5 -> B.10",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "pharmacology fundamentals",
+      "medication prescribing principles",
+      "clinical dosing calculations"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "medication dosing protocols",
+            "formulation selection",
+            "dose titration"
+          ],
+          "knowledge": [
+            "available dosage forms",
+            "dosing schedules",
+            "formulation conversions",
+            "maximum doses"
+          ],
+          "skills": [
+            "medication prescribing",
+            "dose calculations",
+            "formulation switching"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 500
+  }
+}

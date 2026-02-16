@@ -1,0 +1,200 @@
+{
+  "doc_id": "Risks Associated With Excessive Weight Loss - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Paleolithic Diet and Plant-Based Diet Risks\nThe paleolithic diet, introduced in the 1980s, focuses on eliminating processed foods and only consuming lean meats, fruits, nonstarchy vegetables, nuts, and seeds while restricting dairy products. Individuals adhering to this diet over 12 weeks were found to have weight loss as high as 4% to 6% of their starting body weight. There is limited research regarding long-term adherence and sustainability. Because this diet is rich in potassium, there is a concern for hyperkalemia in individuals with renal impairment. Other risks associated with this diet include calcium deficiency, with consumption of 50% less than the daily recommended value. This deficiency may not be harmful in the short term; however, long-term calcium deficiency has been associated with osteopenia and osteoporosis.\n\nThe vegetarian diet, characterized by eliminating meat, seafood, and poultry, is followed for various reasons, including ethical considerations, religious beliefs, cultural motivations, and health concerns. Risks associated with this diet include an increased risk of certain micronutrient deficiencies, including B12, calcium, zinc, iron, vitamin E, and some fatty acids. These microdeficiencies often manifest as anemia, reduction in bone density, fatigue, and sometimes growth delays in children. Similar risks are associated with the vegan diet, which eliminates all animal products from the diet.",
+  "section": "Specific Diet Risks - Paleo and Plant-Based",
+  "topics": [
+    "paleolithic diet",
+    "vegetarian diet",
+    "vegan diet",
+    "nutritional risks"
+  ],
+  "boundary_type": "diet_specific_section",
+  "context_needed": [
+    "previous diet risks"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "paleolithic diet principles",
+            "vegetarian/vegan diet principles",
+            "nutritional deficiency risks",
+            "weight loss outcomes",
+            "dietary restrictions"
+          ],
+          "skills": [
+            "diet assessment",
+            "risk evaluation",
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "outpatient nutrition counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "nutritional deficiencies",
+            "osteoporosis risk",
+            "anemia",
+            "renal complications"
+          ],
+          "skills": [
+            "identifying diet-related complications",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "medical nutrition therapy"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "dietary complications",
+            "micronutrient deficiencies",
+            "bone health impacts"
+          ],
+          "skills": [
+            "complication management",
+            "preventive care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "long-term dietary management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.12",
+      "B.2 -> B.8",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "understanding of metabolism",
+      "knowledge of nutritional deficiencies",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "paleolithic diet principles",
+            "vegetarian/vegan diet principles",
+            "nutritional deficiency risks",
+            "weight loss outcomes",
+            "dietary restrictions"
+          ],
+          "skills": [
+            "diet assessment",
+            "risk evaluation",
+            "nutritional counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "knowledge": [
+            "nutritional deficiencies",
+            "osteoporosis risk",
+            "anemia",
+            "renal complications"
+          ],
+          "skills": [
+            "identifying diet-related complications",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Apply"
+        ],
+        "focus": {
+          "knowledge": [
+            "dietary complications",
+            "micronutrient deficiencies",
+            "bone health impacts"
+          ],
+          "skills": [
+            "complication management",
+            "preventive care"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

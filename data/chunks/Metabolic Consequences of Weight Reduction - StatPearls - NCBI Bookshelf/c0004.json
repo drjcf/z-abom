@@ -1,0 +1,188 @@
+{
+  "doc_id": "Metabolic Consequences of Weight Reduction - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Metabolic Health and Weight Management:\nA healthy metabolism is maintained through normal homeostasis and appropriate regulation of blood pressure, blood glucose, lipid profiles, etc. At the metabolic level, weight loss of 5% of initial weight is associated with improvement in biochemical and physiological parameters of the body and thus health benefits. Weight loss programs are directed towards reducing weight by 1 to 2 pounds/week (approximately 0.5 to 1 kg/week).\n\nBodyweight, as estimated by BMI and body fat distribution and composition when assuming a condition of overweight or obesity, impacts metabolic health unfavorably. Notably, some individuals can be metabolically healthy despite being overweight and are categorized as metabolically healthy obese (MHO). MHO indicates the absence of hypertension, dyslipidemia, type 2 diabetes, or insulin resistance and does not present health risks. Contrastingly, individuals categorized as healthy based on BMI values can demonstrate higher metabolic risks and are known as metabolically obese normal weight (MONW).",
+  "section": "Metabolic Health",
+  "topics": [
+    "metabolic health",
+    "weight management",
+    "MHO vs MONW"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "BMI classification"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "BMI interpretation",
+            "body fat distribution",
+            "metabolically healthy obesity",
+            "metabolically obese normal weight"
+          ],
+          "skills": [
+            "body composition evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "metabolic health assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "metabolic health evaluation"
+          ],
+          "knowledge": [
+            "weight-related metabolic complications",
+            "metabolic health markers",
+            "weight loss benefits"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "obesity complications assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic condition diagnosis"
+          ],
+          "knowledge": [
+            "hypertension",
+            "dyslipidemia",
+            "type 2 diabetes",
+            "insulin resistance"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.5 -> A.10",
+      "A.10 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic metabolic physiology knowledge",
+      "clinical assessment skills",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "BMI interpretation",
+            "body fat distribution",
+            "metabolically healthy obesity",
+            "metabolically obese normal weight"
+          ],
+          "skills": [
+            "body composition evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "metabolic health evaluation"
+          ],
+          "knowledge": [
+            "weight-related metabolic complications",
+            "metabolic health markers",
+            "weight loss benefits"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "metabolic condition diagnosis"
+          ],
+          "knowledge": [
+            "hypertension",
+            "dyslipidemia",
+            "type 2 diabetes",
+            "insulin resistance"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

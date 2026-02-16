@@ -1,0 +1,170 @@
+{
+  "doc_id": "Binge Eating Disorder - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Epidemiology\nBinge eating disorder is more common in women compared to men, often starting in late adolescence or early adulthood. This condition is also more common in students and those without a college education. The lifetime prevalence of binge eating disorder averages 1.9% in international surveys and 2.6% in studies conducted in the United States. Approximately 79% of people with a history of binge eating disorder have at least 1 lifetime psychiatric comorbidity. In an estimated 48.9% of people, \u22653 comorbid conditions are observed, including:\n- Anxiety disorder in 56.1%, with phobia being the most common\n- Mood disorder in 46.1%, with major depressive disorder being the most common\n- Disruptive behavior disorder in 25.4%, with intermittent explosive disorder and attention-deficit/hyperactivity disorder being the most common\n- Substance use disorder in 23.7%, with alcohol use disorder being the most common\n\nPathophysiology\nResearch has emphasized the roles of negative affect regulation, alterations in reward processing, and inhibitory control in binge eating disorder. The affect regulation model suggests that binge eating episodes precede and relieve negative affect, although the latter point has been questioned. A food addiction hypothesis has been proposed due to similarities between binge eating disorder and substance use disorders in terms of reward processing and inhibitory control. This hypothesis suffers from a lack of evidence of tolerance and withdrawal.\n\nPatients with binge eating disorder demonstrate decreased resting state functional connectivity in the striatum and decreased descending response inhibition from the prefrontal cortex. The inferior frontal gyrus and insula are also dysfunctional in binge eating disorder and typically work in concert with the prefrontal cortex to exert descending control of behavior.",
+  "section": "Epidemiology and Pathophysiology",
+  "topics": [
+    "prevalence",
+    "comorbidities",
+    "neural mechanisms"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "pathophysiology of binge eating disorder",
+            "neurobiological basis",
+            "reward processing mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "recognizing eating disorders"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "eating disorder evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "knowledge": [
+            "psychiatric comorbidities",
+            "prevalence of comorbid conditions",
+            "specific comorbidity types and rates"
+          ],
+          "skills": [
+            "identifying comorbid conditions",
+            "understanding relationship between conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "psychiatric comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "epidemiology of binge eating",
+            "demographic patterns",
+            "age of onset"
+          ],
+          "skills": [
+            "risk factor assessment",
+            "demographic consideration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "initial patient evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adolescent",
+      "adult",
+      "students"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.2 -> A.11",
+      "A.12 -> B.4"
+    ],
+    "prerequisites": [
+      "basic psychiatric assessment skills",
+      "understanding of neurophysiology",
+      "knowledge of psychiatric conditions"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "pathophysiology of binge eating disorder",
+            "neurobiological basis",
+            "reward processing mechanisms"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "recognizing eating disorders"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "psychiatric comorbidities",
+            "prevalence of comorbid conditions",
+            "specific comorbidity types and rates"
+          ],
+          "skills": [
+            "identifying comorbid conditions",
+            "understanding relationship between conditions"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "knowledge": [
+            "epidemiology of binge eating",
+            "demographic patterns",
+            "age of onset"
+          ],
+          "skills": [
+            "risk factor assessment",
+            "demographic consideration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

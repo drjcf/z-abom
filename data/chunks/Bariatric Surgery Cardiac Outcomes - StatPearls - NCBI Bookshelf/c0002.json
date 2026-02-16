@@ -1,0 +1,205 @@
+{
+  "doc_id": "Bariatric Surgery Cardiac Outcomes - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Issues of Concern\nAlthough bariatric surgery has been demonstrated to lead to substantial weight loss and improvement in comorbid conditions, it is important to acknowledge that these procedures are not devoid of risks. A retrospective analysis of 13,722 patients who underwent bariatric surgery in the Cleveland Clinic Health System revealed varying complication rates including postoperative bleeding (3.0%), pulmonary adverse events (2.5%), venous thromboembolism (1.0%), cardiac events (0.7%), and renal failure requiring dialysis (0.2%). Additionally, 4.8% required abdominal surgical intervention in the immediate postoperative period, and 0.7% died within 90 days.\n\nAnother retrospective analysis of 135,413 bariatric surgery patients revealed complications within 30 days including bleeding (0.7%), wound infections (0.5%), urinary tract infections (0.3%), venous thromboembolism (0.3%), and anastomotic leaks (0.2%). Postoperative stroke and myocardial infarction incidence were 0.01% and 0.04%, respectively.\n\nMorino et al's comprehensive analysis of 13,871 procedures showed procedure-specific mortality risks and primary causes of death including pulmonary embolism (38.2%), cardiac failure (17.6%), intestinal leak (17.6%), and respiratory failure (11.8%).",
+  "section": "Complications and Risks",
+  "topics": [
+    "surgical complications",
+    "mortality rates",
+    "adverse events"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "risk assessment",
+            "complication monitoring"
+          ],
+          "knowledge": [
+            "bariatric surgery complications",
+            "mortality rates",
+            "procedure-specific risks",
+            "immediate post-operative complications"
+          ],
+          "skills": [
+            "risk stratification",
+            "patient education",
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "manage post-surgical issues",
+            "monitor outcomes"
+          ],
+          "knowledge": [
+            "bleeding risks",
+            "pulmonary complications",
+            "VTE risks",
+            "cardiac complications",
+            "renal complications",
+            "anastomotic leaks",
+            "mortality causes"
+          ],
+          "skills": [
+            "complication recognition",
+            "risk management",
+            "emergency response"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "surgical complication rates",
+            "obesity-related mortality risks"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "pre-surgical assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "A.10 -> B.7",
+      "B.7 -> B.10"
+    ],
+    "prerequisites": [
+      "surgical principles",
+      "complication management",
+      "risk assessment skills",
+      "critical care knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "risk assessment",
+            "complication monitoring"
+          ],
+          "knowledge": [
+            "bariatric surgery complications",
+            "mortality rates",
+            "procedure-specific risks",
+            "immediate post-operative complications"
+          ],
+          "skills": [
+            "risk stratification",
+            "patient education",
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "manage post-surgical issues",
+            "monitor outcomes"
+          ],
+          "knowledge": [
+            "bleeding risks",
+            "pulmonary complications",
+            "VTE risks",
+            "cardiac complications",
+            "renal complications",
+            "anastomotic leaks",
+            "mortality causes"
+          ],
+          "skills": [
+            "complication recognition",
+            "risk management",
+            "emergency response"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "surgical complication rates",
+            "obesity-related mortality risks"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

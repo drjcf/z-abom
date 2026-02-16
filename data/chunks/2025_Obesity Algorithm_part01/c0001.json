@@ -1,0 +1,29 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part01",
+  "chunk_index": 1,
+  "content": "--- Page 2-3 ---\nAcknowledgments\n[Full list of Primary Contributors, Clinical Education Reviewers, and Staff Reviewers]\n\nDisclosures:\n[Full list of disclosures and those with nothing to disclose]",
+  "section": "Front Matter",
+  "topics": [
+    "contributors",
+    "disclosures"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [],
+    "cross_task_relationships": [],
+    "prerequisites": [],
+    "test_item_seeds": []
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  },
+  "tags": [],
+  "confidence_scores": {}
+}

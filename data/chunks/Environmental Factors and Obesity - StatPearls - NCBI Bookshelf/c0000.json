@@ -1,0 +1,224 @@
+{
+  "doc_id": "Environmental Factors and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nEnvironmental Factors and Obesity\n\nContinuing Education Activity\nObesity is a disorder that is becoming increasingly prevalent worldwide. Growing evidence suggests that obesity is not limited just to developed countries. Weight gain has been attributed to significant health and social difficulties. It is known to increase morbidity and mortality in non-communicable and communicable diseases. The pathophysiology of obesity is widely influenced by genetic, environmental, behavioral, and developmental factors.\n\nObjectives:\nOutline the epidemiological factors leading to obesity.\nSummarize the environmental factors associated with obesity.\nDescribe the health conditions/risks associated with obesity.\nIdentify potential areas in which healthcare providers can improve patient care and further research.",
+  "section": "Introduction and Overview",
+  "topics": [
+    "document metadata",
+    "course objectives",
+    "obesity overview"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying environmental causes",
+            "understanding multifactorial etiology"
+          ],
+          "knowledge": [
+            "environmental factors",
+            "genetic factors",
+            "behavioral factors",
+            "developmental factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "general obesity assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "assessing health risks"
+          ],
+          "knowledge": [
+            "morbidity and mortality risks",
+            "communicable and non-communicable disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "risk stratification"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "health complications",
+            "disease associations"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity assessment"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "epidemiological understanding"
+          ],
+          "knowledge": [
+            "global prevalence",
+            "evidence-based factors"
+          ],
+          "skills": [
+            "evidence interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "global populations"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.10",
+      "A.10 -> A.12",
+      "A.11 -> C.5"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of disease processes",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying environmental causes",
+            "understanding multifactorial etiology"
+          ],
+          "knowledge": [
+            "environmental factors",
+            "genetic factors",
+            "behavioral factors",
+            "developmental factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "assessing health risks"
+          ],
+          "knowledge": [
+            "morbidity and mortality risks",
+            "communicable and non-communicable disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying complicating conditions"
+          ],
+          "knowledge": [
+            "health complications",
+            "disease associations"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "epidemiological understanding"
+          ],
+          "knowledge": [
+            "global prevalence",
+            "evidence-based factors"
+          ],
+          "skills": [
+            "evidence interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

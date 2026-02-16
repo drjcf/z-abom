@@ -1,0 +1,195 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nThe Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management\n\nAuthors\nAnees Alyafei; Sharon F. Daley.\nAffiliations\n Primary Health Care Corporation\n Cape Cod Hospital, Hyannis, MA\nLast Update: May 19, 2025.\n\nContinuing Education Activity\nDietary lifestyle modification is a cornerstone of preventive medicine and chronic disease management. Strong evidence links poor nutrition to the rising prevalence of obesity and noncommunicable diseases such as cardiovascular disease, diabetes, hypertension, and chronic kidney disease. Despite the effectiveness of specific dietary models, their implementation in clinical practice remains inconsistent. This activity emphasizes integrating dietary interventions into routine care for disease prevention and improved long-term health outcomes.",
+  "section": "Header and Introduction",
+  "topics": [
+    "document metadata",
+    "continuing education",
+    "dietary modification overview"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "dietary assessment",
+            "nutrition counseling",
+            "dietary intervention planning"
+          ],
+          "knowledge": [
+            "dietary modification principles",
+            "nutritional impact on chronic disease",
+            "evidence-based dietary models"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutrition education",
+            "intervention planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "chronic disease management, preventive care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "relationship between nutrition and chronic diseases",
+            "cardiovascular disease",
+            "diabetes",
+            "hypertension",
+            "chronic kidney disease"
+          ],
+          "skills": [
+            "disease recognition",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "chronic disease management"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence assessment"
+          ],
+          "knowledge": [
+            "evidence-based nutrition interventions"
+          ],
+          "skills": [
+            "clinical evidence application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.12",
+      "B.2 -> B.8",
+      "B.2 -> B.9"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "clinical assessment skills",
+      "understanding of chronic disease pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "dietary assessment",
+            "nutrition counseling",
+            "dietary intervention planning"
+          ],
+          "knowledge": [
+            "dietary modification principles",
+            "nutritional impact on chronic disease",
+            "evidence-based dietary models"
+          ],
+          "skills": [
+            "dietary counseling",
+            "nutrition education",
+            "intervention planning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "relationship between nutrition and chronic diseases",
+            "cardiovascular disease",
+            "diabetes",
+            "hypertension",
+            "chronic kidney disease"
+          ],
+          "skills": [
+            "disease recognition",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evidence assessment"
+          ],
+          "knowledge": [
+            "evidence-based nutrition interventions"
+          ],
+          "skills": [
+            "clinical evidence application"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

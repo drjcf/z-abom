@@ -1,0 +1,223 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part04",
+  "chunk_index": 4,
+  "content": "Sleep-Related Movement Disorder (Restless Legs Syndrome)\n\nOverview:\n- Also known as Restless Legs Syndrome (RLS)\n- Sensory processing disorder related to low brain iron\n- Can delay sleep onset due to distress from sensations\n- May be associated with increased PLM Index\n- Can be mistaken for growing pains in children\n\nRelevance to Obesity:\n- Increased adiposity relates to Iron Deficiency risk due to inflammation\n- Bariatric surgery can decrease inflammation but increases Iron Deficiency risk\n\nDiagnosis:\n- Clinical diagnosis based on patient description\n- Children must verbalize discomfort in own words\n- Ferritin level and iron profile helpful for treatment planning\n- Symptoms follow URGES mnemonic:\n  * U: Urge to move legs\n  * R: Rest makes it worse\n  * G: Gets better with movement\n  * E: Evening onset",
+  "section": "Sleep-Related Movement Disorder",
+  "topics": [
+    "RLS",
+    "movement disorders",
+    "iron deficiency",
+    "diagnosis"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnostic criteria",
+            "evaluation process"
+          ],
+          "knowledge": [
+            "sleep disorder pathophysiology",
+            "RLS diagnostic criteria",
+            "relationship to obesity"
+          ],
+          "skills": [
+            "clinical diagnosis",
+            "symptom evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "sleep medicine, primary care"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "laboratory assessment"
+          ],
+          "knowledge": [
+            "ferritin testing",
+            "iron profile interpretation"
+          ],
+          "skills": [
+            "lab test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "post-surgical considerations"
+          ],
+          "knowledge": [
+            "bariatric surgery effects on iron status"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "bariatric surgery"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "inflammation-related iron deficiency"
+          ],
+          "skills": [
+            "clinical management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity complications"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> A.6",
+      "B.7 -> B.8",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic sleep medicine knowledge",
+      "laboratory test interpretation",
+      "clinical diagnosis skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "diagnostic criteria",
+            "evaluation process"
+          ],
+          "knowledge": [
+            "sleep disorder pathophysiology",
+            "RLS diagnostic criteria",
+            "relationship to obesity"
+          ],
+          "skills": [
+            "clinical diagnosis",
+            "symptom evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory assessment"
+          ],
+          "knowledge": [
+            "ferritin testing",
+            "iron profile interpretation"
+          ],
+          "skills": [
+            "lab test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "post-surgical considerations"
+          ],
+          "knowledge": [
+            "bariatric surgery effects on iron status"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication management"
+          ],
+          "knowledge": [
+            "inflammation-related iron deficiency"
+          ],
+          "skills": [
+            "clinical management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

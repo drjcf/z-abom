@@ -1,0 +1,186 @@
+{
+  "doc_id": "Nonalcoholic Steatohepatitis (NASH) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Pathophysiology - Part 1\nNAFL and NASH involve steatosis (>5% liver fat) and can be explained by the \"two-hit\" hypothesis: steatosis (first hit), followed by oxidative stress and injury (second hit). Increased hepatic fat deposition results from energy supply/consumption imbalance, making NAFLD the hepatic manifestation of adipose tissue dysfunction.\n\nLiver free fatty acid (FFA) sources:\n- Plasma nonesterified fatty acids from adipose tissue (60%)\n- De novo lipogenesis in liver (25%)\n- Dietary free fatty acids from chylomicrons (15%)\n\nThe liver eliminates fat through:\n- Beta-oxidation of FFA (mitochondria, peroxisomes, cytochrome P-450)\n- Export as very low-density lipoproteins (VLDLs)\n\nNEFAs increase with overtaxed adipocytes, leading to increased lipolysis. Adipose tissue releases FFAs in response to hormones (glucagon, epinephrine, adrenocorticotropic hormone). Insulin normally inhibits adipose tissue lipolysis after meals, but adipocyte insulin resistance leads to inappropriate postprandial lipolysis.",
+  "section": "Pathophysiology",
+  "topics": [
+    "fat metabolism",
+    "two-hit hypothesis",
+    "fatty acid sources",
+    "insulin resistance"
+  ],
+  "boundary_type": "concept_boundary",
+  "context_needed": [
+    "NAFLD definition",
+    "NASH definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assessing organ complications",
+            "evaluating metabolic dysfunction"
+          ],
+          "knowledge": [
+            "NAFLD/NASH pathophysiology",
+            "hepatic fat metabolism",
+            "adipose tissue dysfunction"
+          ],
+          "skills": [
+            "interpreting pathophysiological mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "obesity-related liver disease assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identifying complicating conditions",
+            "understanding disease mechanisms"
+          ],
+          "knowledge": [
+            "liver fat metabolism",
+            "insulin resistance effects",
+            "fatty acid metabolism"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "metabolic complications diagnosis"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding disease progression"
+          ],
+          "knowledge": [
+            "fatty liver development",
+            "metabolic dysfunction progression"
+          ],
+          "skills": [
+            "clinical reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "managing obesity-related liver complications"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> A.10",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic understanding of liver physiology",
+      "knowledge of lipid metabolism",
+      "understanding of insulin action"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "assessing organ complications",
+            "evaluating metabolic dysfunction"
+          ],
+          "knowledge": [
+            "NAFLD/NASH pathophysiology",
+            "hepatic fat metabolism",
+            "adipose tissue dysfunction"
+          ],
+          "skills": [
+            "interpreting pathophysiological mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identifying complicating conditions",
+            "understanding disease mechanisms"
+          ],
+          "knowledge": [
+            "liver fat metabolism",
+            "insulin resistance effects",
+            "fatty acid metabolism"
+          ],
+          "skills": [
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "understanding disease progression"
+          ],
+          "knowledge": [
+            "fatty liver development",
+            "metabolic dysfunction progression"
+          ],
+          "skills": [
+            "clinical reasoning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

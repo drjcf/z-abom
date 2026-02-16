@@ -1,0 +1,201 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part05",
+  "chunk_index": 5,
+  "content": "Resources and References\n\nACE Resources:\n\u2022 CDC Violence Prevention Program, ACEs Study\n\u2022 Robert Wood Johnson Foundation, The Truth about ACEs\n\u2022 ACEs Connection\n\nBullying/Weight Stigma Resources:\n\u2022 Stop Bullying (stopbullying.gov)\n\u2022 CDC Violence Prevention\n\u2022 Rudd Center for Food Policy & Obesity\n\u2022 AAP Institute for Healthy Childhood Weight\n\u2022 Obesity Action Coalition\n\nAbbreviations:\nHDL-C = high-density lipoprotein cholesterol\nLDL-C = low-density lipoprotein cholesterol\nNREM = non-Rapid eye movement\nPSG = polysomnogram\nREM = Rapid eye movement\nROHHAD = Rapid-onset Obesity with Hypothalamic Dysfunction, Hypoventilation & Autonomic Dysregulation\nSDOR = Satter Division of Responsibility in Feeding\nTC = total cholesterol",
+  "section": "Resources",
+  "topics": [
+    "references",
+    "abbreviations",
+    "resources"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ACEs impact on obesity",
+            "psychosocial factors"
+          ],
+          "skills": [
+            "trauma-informed assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comprehensive obesity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "lipid profiles",
+            "laboratory abbreviations"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "metabolic assessment"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "b"
+          ],
+          "knowledge": [
+            "bullying prevention",
+            "weight stigma"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "resource utilization",
+            "referral networks"
+          ],
+          "skills": [
+            "interdisciplinary collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "practice management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> B.4",
+      "A.6 -> B.8",
+      "B.4 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of medical abbreviations",
+      "knowledge of psychosocial assessment",
+      "familiarity with obesity-related resources"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "ACEs impact on obesity",
+            "psychosocial factors"
+          ],
+          "skills": [
+            "trauma-informed assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "lipid profiles",
+            "laboratory abbreviations"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "b"
+          ],
+          "knowledge": [
+            "bullying prevention",
+            "weight stigma"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "doc_id": "Paradoxical Adipose Hyperplasia - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Pathophysiology\nCryolipolysis is a noninvasive 'fat-freezing' procedure that uses controlled cooling and negative pressure to selectively target adipocytes while sparing surrounding tissue. This process occurs secondary to the crystallization of cytoplasmic lipids within the adipocytes, leading to apoptosis, panniculitis, and eventual loss of the fat cells.\n\nAlthough the exact pathophysiology of PAH is unknown, researchers have proposed several mechanisms that may lead to its development. These mechanisms include hypoxic injury, hypertrophy of preexisting adipocytes, sympathetic denervation, recruitment of preadipocytes, modifications in the expression of receptors and/or signaling factors involved in adipocyte metabolism, and/or secondary to negative pressure suction.\n\nHypoxic injury may cause adipocyte hypertrophy through various mechanisms. Stefani hypothesized that cooling adipocytes without rupturing the cell wall might result in rebound hypertrophy and hyperplasia due to hypoxic injury. Hypoxic injury is also known to stimulate the release of hypoxia-inducible factors, which can lead to angiogenesis and potentially contribute to adipocyte hypertrophy and hyperplasia.\n\nReduced sympathetic innervation, recruitment of preadipocytes, and modifications in the expression of receptors and/or signaling factors involved in adipocyte metabolism may also contribute to the development of PAH. Multiple animal studies have suggested that sympathetic denervation of adipose tissue can inhibit lipolysis and may lead to an increase in adipocyte proliferation. Additionally, local inflammation stimulates the release of inflammatory cytokines, such as tumor necrosis factor-\u03b1, which can further promote the recruitment of cells for adipose tissue growth and may contribute to PAH.",
+  "section": "Pathophysiology",
+  "topics": [
+    "cryolipolysis mechanism",
+    "PAH development",
+    "cellular mechanisms"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "PAH definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "understanding pathophysiological mechanisms"
+          ],
+          "knowledge": [
+            "adipose tissue response to cold",
+            "mechanisms of fat cell damage",
+            "adipose tissue hypertrophy",
+            "inflammatory responses"
+          ],
+          "skills": [
+            "differential diagnosis of adipose tissue changes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "evaluation of iatrogenic causes of localized adiposity"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying treatment complications"
+          ],
+          "knowledge": [
+            "paradoxical adipose hyperplasia",
+            "treatment-related complications",
+            "tissue response mechanisms"
+          ],
+          "skills": [
+            "recognition of treatment complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "management of aesthetic procedure complications"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.6",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding device mechanisms"
+          ],
+          "knowledge": [
+            "cryolipolysis procedure basics",
+            "device-based fat reduction",
+            "tissue response to cold therapy"
+          ],
+          "skills": [
+            "device therapy principles"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "non-surgical body contouring procedures"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.8",
+      "B.6 -> B.8",
+      "A.11 -> B.6"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology",
+      "adipose tissue biology",
+      "inflammatory response mechanisms"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "understanding pathophysiological mechanisms"
+          ],
+          "knowledge": [
+            "adipose tissue response to cold",
+            "mechanisms of fat cell damage",
+            "adipose tissue hypertrophy",
+            "inflammatory responses"
+          ],
+          "skills": [
+            "differential diagnosis of adipose tissue changes"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identifying treatment complications"
+          ],
+          "knowledge": [
+            "paradoxical adipose hyperplasia",
+            "treatment-related complications",
+            "tissue response mechanisms"
+          ],
+          "skills": [
+            "recognition of treatment complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "understanding device mechanisms"
+          ],
+          "knowledge": [
+            "cryolipolysis procedure basics",
+            "device-based fat reduction",
+            "tissue response to cold therapy"
+          ],
+          "skills": [
+            "device therapy principles"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part05",
+  "chunk_index": 2,
+  "content": "Normal and Abnormal Childhood Lipid Values\n\nTotal Cholesterol (TC):\nAcceptable: < 170 mg/dL (< 4.3 mmol/L)\nBorderline: 170-199 mg/dL (4.3-5.1 mmol/L)\nAbnormal: \u2265200 mg/dL (\u22655.1 mmol/L)\n\nLDL-C:\nAcceptable: < 110 mg/dL (< 2.8 mmol/L)\nBorderline: 110-129 mg/dL (2.8-3.3 mmol/L)\nAbnormal: \u2265130 mg/dL (\u22653.4 mmol/L)\n\nHDL-C:\nAcceptable: >45 mg/dL (>1.2 mmol/L)\nBorderline: 40-45 mg/dL (1.0-1.2 mmol/L)\nAbnormal: < 40 mg/dL (< 1.0 mmol/L)\n\nTriglycerides (TGs):\nAcceptable: (0-9 y) < 75 mg/dL, (10-19 y) < 90 mg/dL\nBorderline: (0-9 y) 75-99 mg/dL, (10-19 y) 90-129 mg/dL\nAbnormal: (0-9 y) \u2265100 mg/dL, (10-19 y) \u2265130 mg/dL\n\nNon-HDL-C:\nAcceptable: < 120 mg/dL (< 3.1 mmol/L)\nBorderline: 120-144 mg/dL (3.1-3.7 mmol/L)\nAbnormal: \u2265145 mg/dL (\u22653.7 mmol/L)",
+  "section": "Laboratory Values",
+  "topics": [
+    "lipids",
+    "laboratory testing"
+  ],
+  "boundary_type": "clinical_values",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "interpret lipid panels"
+          ],
+          "knowledge": [
+            "pediatric lipid reference ranges",
+            "lipid panel components",
+            "age-specific cutoffs"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "pediatric preventive care, cardiovascular risk assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "dyslipidemia as obesity complication",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "diagnose metabolic complications"
+          ],
+          "knowledge": [
+            "dyslipidemia patterns"
+          ],
+          "skills": [
+            "diagnostic interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric metabolic assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.10",
+      "A.10 -> A.12",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "understanding of lipid metabolism",
+      "laboratory medicine basics",
+      "pediatric growth and development"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "interpret lipid panels"
+          ],
+          "knowledge": [
+            "pediatric lipid reference ranges",
+            "lipid panel components",
+            "age-specific cutoffs"
+          ],
+          "skills": [
+            "laboratory interpretation",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess cardiovascular complications"
+          ],
+          "knowledge": [
+            "dyslipidemia as obesity complication",
+            "cardiovascular risk factors"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnose metabolic complications"
+          ],
+          "knowledge": [
+            "dyslipidemia patterns"
+          ],
+          "skills": [
+            "diagnostic interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "doc_id": "One Anastomosis Gastric Bypass and Mini Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "A patient's degree of obesity is determined by their body mass index (BMI). Bariatric surgery has proven to be a highly effective treatment for individuals with Class I (BMI 30-34.9 kg/m\u00b2), Class II (BMI 35-39.9 kg/m\u00b2), and Class III obesity (BMI \u226540 kg/m\u00b2). In Asian populations, lower BMI thresholds are used due to higher risks of comorbidities at lower BMI levels, with a BMI of 27.5 kg/m\u00b2 often considered for bariatric surgery and recommended at a BMI \u226532.5 kg/m\u00b2.\n\nBariatric surgeries are categorized into restrictive, malabsorptive, and combined procedures. Restrictive procedures reduce stomach capacity, limit food intake, and promote early satiety, leading to decreased calorie consumption. Malabsorptive procedures alter gastrointestinal (GI) anatomy to reduce nutrient absorption, often combining restrictive elements, resulting in significant weight loss and metabolic improvements but with a higher risk of nutritional deficiencies. Combined procedures, such as Roux-en-Y gastric bypass (RYGB), biliopancreatic diversion/duodenal switch (BPD/DS), and one anastomosis gastric bypass/mini gastric bypass (OAGB/MGB), incorporate both restrictive and malabsorptive mechanisms, facilitating substantial weight loss and metabolic benefits.\n\nThe OAGB/MGB offers a streamlined yet effective approach to bariatric surgery. Introduced by Dr Robert Rutledge in 1997, this procedure involves creating a small gastric pouch and a single anastomosis with a loop of the small intestine, differing from the traditional RYGB, which involves 2 anastomoses. Recent variations, such as those developed by Dr Miguel Carbajo, aim to reduce bile reflux after OAGB/MGB.",
+  "section": "Introduction",
+  "topics": [
+    "BMI classification",
+    "bariatric surgery types",
+    "OAGB history"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI categories",
+            "Asian-specific BMI thresholds",
+            "anthropometric measurements"
+          ],
+          "skills": [
+            "BMI interpretation",
+            "population-specific assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "Class I, II, III obesity definitions",
+            "ethnic considerations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "risk assessment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 1.0,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "surgical options assessment",
+            "procedure types"
+          ],
+          "knowledge": [
+            "bariatric surgery types",
+            "restrictive procedures",
+            "malabsorptive procedures",
+            "combined procedures",
+            "OAGB/MGB specifics"
+          ],
+          "skills": [
+            "surgical option selection",
+            "risk-benefit assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case-based"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "surgical referral and management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "Asian populations"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> B.7",
+      "B.7 -> B.8 (complications)",
+      "B.7 -> B.9 (comorbidities)"
+    ],
+    "prerequisites": [
+      "basic anatomy knowledge",
+      "surgical principles understanding",
+      "anthropometric measurement skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "classification"
+          ],
+          "knowledge": [
+            "BMI categories",
+            "Asian-specific BMI thresholds",
+            "anthropometric measurements"
+          ],
+          "skills": [
+            "BMI interpretation",
+            "population-specific assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "obesity classification"
+          ],
+          "knowledge": [
+            "Class I, II, III obesity definitions",
+            "ethnic considerations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case-based"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "surgical options assessment",
+            "procedure types"
+          ],
+          "knowledge": [
+            "bariatric surgery types",
+            "restrictive procedures",
+            "malabsorptive procedures",
+            "combined procedures",
+            "OAGB/MGB specifics"
+          ],
+          "skills": [
+            "surgical option selection",
+            "risk-benefit assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

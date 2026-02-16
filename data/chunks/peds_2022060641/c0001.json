@@ -1,0 +1,222 @@
+{
+  "doc_id": "peds_2022060641",
+  "chunk_index": 1,
+  "content": "The medical home should coordinate the evaluation and treatment of obesity and related conditions; however, the CPG recommendations are child-centric and not specific to a particular health care setting. The term \"pediatricians and other PHCPs\" includes pediatric primary and specialty care providers as well as allied health care professionals, all of whom will encounter and may treat children with overweight, obesity, and obesity-related comorbidities.\n\nThe CPG is based on a comprehensive evidence review of controlled and comparative effectiveness trials and high-quality longitudinal and epidemiologic studies. The accompanying technical reports provide detailed descriptions of the evidence review supporting the CPG's development. Based on this evidence, the CPG contains Key Action Statements (KASs), which represent evidence-based recommendations from randomized controlled and comparative effectiveness trials and high-quality longitudinal and epidemiologic studies. The CPG details an evidence table for each KAS and Appendix 1 in the CPG contains a helpful algorithm to guide care based on these KASs. KASs are supplemented by Consensus Recommendations to provide expert opinion on topics that were not part of the TRs.\n\nThe CPG does not include guidance for overweight and obesity evaluation and treatment of children younger than 2 years of age. Nor does the CPG discuss primary obesity prevention, which will be addressed in a forthcoming AAP policy statement.",
+  "section": "Methodology",
+  "topics": [
+    "guideline scope",
+    "evidence basis",
+    "key action statements"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "previous introduction of CPG"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "evaluation",
+            "management"
+          ],
+          "knowledge": [
+            "pediatric obesity care",
+            "medical home coordination"
+          ],
+          "skills": [
+            "age-appropriate assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric primary and specialty care"
+      },
+      {
+        "task_id": "B.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "age-specific management"
+          ],
+          "knowledge": [
+            "pediatric obesity treatment",
+            "age limitations"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pediatric care settings"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "multidisciplinary coordination"
+          ],
+          "knowledge": [
+            "medical home concept",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "integrated healthcare settings"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "evidence review",
+            "guideline implementation"
+          ],
+          "knowledge": [
+            "CPG development",
+            "evidence-based recommendations"
+          ],
+          "skills": [
+            "applying clinical guidelines"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "C.1 -> A.13",
+      "C.5 -> B.11",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "understanding of clinical practice guidelines",
+      "knowledge of medical home model",
+      "pediatric care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "evaluation",
+            "management"
+          ],
+          "knowledge": [
+            "pediatric obesity care",
+            "medical home coordination"
+          ],
+          "skills": [
+            "age-appropriate assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "age-specific management"
+          ],
+          "knowledge": [
+            "pediatric obesity treatment",
+            "age limitations"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "multidisciplinary coordination"
+          ],
+          "knowledge": [
+            "medical home concept",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "evidence review",
+            "guideline implementation"
+          ],
+          "knowledge": [
+            "CPG development",
+            "evidence-based recommendations"
+          ],
+          "skills": [
+            "applying clinical guidelines"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 275
+  }
+}

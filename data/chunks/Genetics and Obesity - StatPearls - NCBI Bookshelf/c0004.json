@@ -1,0 +1,192 @@
+{
+  "doc_id": "Genetics and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Maternal nutrition has been extensively studied through various historical events and population studies. The Dutch Hunger Winter study examined victims of the 1944-1945 Dutch famine, focusing on changes in the IGF2 gene. The Chinese famine study and the Kiang West longitudinal population study in the Gambia examined populations born in wet and dry seasons, with special focus on the POMC gene. These studies helped establish the 'Developmental Origins of Health and Disease hypothesis' (formerly known as the thrifty phenotype hypothesis by Hales and Barker 1992).\n\nThis hypothesis explains how maternal undernutrition and intrauterine growth retardation can lead to permanent changes in fetal insulin metabolism. While this adaptation helps survival in fetal life, exposure to nutrient-rich environments after birth predisposes these children to obesity and type 2 diabetes. This theory has helped explain the rising prevalence of obesity and type 2 diabetes in developing countries like India and sub-Saharan Africa.",
+  "section": "Maternal Nutrition Studies",
+  "topics": [
+    "famine studies",
+    "developmental origins hypothesis",
+    "maternal nutrition effects"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [
+    "basic epigenetics concepts"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic factors",
+            "developmental origins"
+          ],
+          "knowledge": [
+            "epigenetic mechanisms",
+            "developmental programming",
+            "fetal adaptations",
+            "thrifty phenotype hypothesis"
+          ],
+          "skills": [
+            "interpreting population studies",
+            "applying genetic concepts"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "understanding obesity etiology"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "life course development"
+          ],
+          "knowledge": [
+            "maternal nutrition effects",
+            "developmental programming",
+            "intergenerational effects"
+          ],
+          "skills": [
+            "life course approach"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "prenatal and early life intervention"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic complications"
+          ],
+          "knowledge": [
+            "insulin metabolism alterations",
+            "type 2 diabetes risk",
+            "developmental programming"
+          ],
+          "skills": [
+            "recognizing metabolic risk factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "metabolic disease risk assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "maternal",
+      "fetal",
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12 (genetic factors leading to metabolic complications)",
+      "A.13 -> B.11 (life course implications for treatment)",
+      "A.12 -> B.8 (managing metabolic complications)"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of metabolic pathways",
+      "epidemiology principles",
+      "developmental biology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "genetic factors",
+            "developmental origins"
+          ],
+          "knowledge": [
+            "epigenetic mechanisms",
+            "developmental programming",
+            "fetal adaptations",
+            "thrifty phenotype hypothesis"
+          ],
+          "skills": [
+            "interpreting population studies",
+            "applying genetic concepts"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "metabolic complications"
+          ],
+          "knowledge": [
+            "insulin metabolism alterations",
+            "type 2 diabetes risk",
+            "developmental programming"
+          ],
+          "skills": [
+            "recognizing metabolic risk factors"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "life course development"
+          ],
+          "knowledge": [
+            "maternal nutrition effects",
+            "developmental programming",
+            "intergenerational effects"
+          ],
+          "skills": [
+            "life course approach"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

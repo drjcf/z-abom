@@ -1,0 +1,240 @@
+{
+  "doc_id": "Counseling Patients on Bariatric Surgery for Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Bariatric surgery is an effective intervention for the treatment of patients with obesity. This activity reviews current management and highlights the role of the interprofessional team in improving care for patients with obesity undergoing bariatric surgery.\n\nObjectives:\n- Determine the eligibility criteria for bariatric surgery referral\n- Determine key patient counseling points\n- Identify common complications following surgery\n- Communicate importance of perioperative support and postoperative nutritional requirements\n\nThe number of people with obesity is increasing rapidly globally, and obesity is one of the top causes of preventable death worldwide. Obesity is associated with cardiovascular disease (CVD), type 2 diabetes (T2DM), dyslipidemia (HLP), obstructive sleep apnoea (OSA), and some cancers. Body mass index (BMI) calculation and usage guidelines are essential, alongside waist circumference and comorbidities to risk-stratify patients. The development of obesity is often multifactorial, requiring thorough history to explore modifiable factors like lifestyle, medication, comorbidities, and psychological health. Meta-analyses show dieting alone doesn't lead to sustained weight loss, while bariatric surgery remains an effective clinical intervention compared to nonsurgical treatments.",
+  "section": "Introduction",
+  "topics": [
+    "obesity overview",
+    "surgical intervention rationale",
+    "learning objectives"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess obesity-related conditions"
+          ],
+          "knowledge": [
+            "cardiovascular disease",
+            "type 2 diabetes",
+            "dyslipidemia",
+            "sleep apnea",
+            "cancer associations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity assessment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "determine eligibility",
+            "preoperative counseling",
+            "complications management",
+            "postoperative care",
+            "nutritional requirements"
+          ],
+          "knowledge": [
+            "surgical indications",
+            "perioperative management",
+            "complications",
+            "outcomes"
+          ],
+          "skills": [
+            "patient selection",
+            "counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios",
+            "management questions"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care principles"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "BMI guidelines",
+            "anthropometric criteria"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.7",
+      "A.4 -> B.7",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "basic surgical principles",
+      "nutritional knowledge",
+      "team-based care concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess obesity-related conditions"
+          ],
+          "knowledge": [
+            "cardiovascular disease",
+            "type 2 diabetes",
+            "dyslipidemia",
+            "sleep apnea",
+            "cancer associations"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "BMI guidelines",
+            "anthropometric criteria"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case scenarios",
+          "management questions"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "determine eligibility",
+            "preoperative counseling",
+            "complications management",
+            "postoperative care",
+            "nutritional requirements"
+          ],
+          "knowledge": [
+            "surgical indications",
+            "perioperative management",
+            "complications",
+            "outcomes"
+          ],
+          "skills": [
+            "patient selection",
+            "counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based care principles"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

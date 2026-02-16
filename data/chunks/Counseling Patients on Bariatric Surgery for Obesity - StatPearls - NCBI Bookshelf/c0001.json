@@ -1,0 +1,230 @@
+{
+  "doc_id": "Counseling Patients on Bariatric Surgery for Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "ELIGIBILITY AND PREPARATION:\nPatients who should be considered for bariatric surgery include:\n- BMI 30-34.9 with metabolic syndrome or uncontrolled diabetes\n- BMI 35-39.9 with significant comorbidities (CVD, HTN, OSA, HLP)\n- BMI \u226540\n\nAll patients must complete a weight reduction program before surgery eligibility. These programs include interventions for reducing energy intake, improving quality, and increasing activity levels. They assess contributing factors to obesity and patient commitment to postoperative dietary compliance.\n\nMultidisciplinary care includes surgeons, dieticians, family physicians, and psychologists. Patients receive counseling on risks, benefits, and complications. Follow-up lasts minimum 2 years, including:\n- Dietetics monitoring\n- Medication reviews\n- Physical and psychological support\n- Lifelong vitamin supplementation\n- Regular blood test monitoring (PTH, vitamin D, calcium, CBC, B12, folate, iron, magnesium, phosphate)\n\nSURGICAL CATEGORIES AND PROCEDURES:\nBariatric surgery divides into restrictive and malabsorptive categories. Restrictive techniques (LSG, gastric band) reduce stomach size for early satiety. Malabsorptive procedures include biliopancreatic diversions. Roux-en-Y gastric bypass (REYGB) combines both methods. LSG and REYGB are most common, with all types showing substantial maintained weight reduction.",
+  "section": "Function",
+  "topics": [
+    "eligibility criteria",
+    "preoperative preparation",
+    "surgical types"
+  ],
+  "boundary_type": "clinical_protocol",
+  "context_needed": [
+    "basic understanding of obesity"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "patient selection",
+            "preoperative requirements",
+            "procedure types"
+          ],
+          "knowledge": [
+            "BMI criteria",
+            "comorbidity assessment",
+            "surgical options",
+            "preoperative preparation"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical referral",
+            "procedure matching"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Apply"
+        },
+        "clinical_context": "bariatric surgery referral setting"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "follow-up planning",
+            "monitoring requirements"
+          ],
+          "knowledge": [
+            "post-surgical monitoring",
+            "vitamin supplementation",
+            "laboratory monitoring"
+          ],
+          "skills": [
+            "follow-up care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "bariatric care team setting"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory monitoring"
+          ],
+          "knowledge": [
+            "post-surgical lab requirements"
+          ],
+          "skills": [
+            "test ordering and interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "follow-up care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.10",
+      "B.7 -> C.1",
+      "B.10 -> A.6"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "basic surgical principles",
+      "nutrition knowledge",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Apply",
+        "focus": {
+          "steps": [
+            "patient selection",
+            "preoperative requirements",
+            "procedure types"
+          ],
+          "knowledge": [
+            "BMI criteria",
+            "comorbidity assessment",
+            "surgical options",
+            "preoperative preparation"
+          ],
+          "skills": [
+            "patient selection",
+            "surgical referral",
+            "procedure matching"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "follow-up planning",
+            "monitoring requirements"
+          ],
+          "knowledge": [
+            "post-surgical monitoring",
+            "vitamin supplementation",
+            "laboratory monitoring"
+          ],
+          "skills": [
+            "follow-up care coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory monitoring"
+          ],
+          "knowledge": [
+            "post-surgical lab requirements"
+          ],
+          "skills": [
+            "test ordering and interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

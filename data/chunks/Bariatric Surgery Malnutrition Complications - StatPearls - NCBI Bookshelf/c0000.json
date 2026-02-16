@@ -1,0 +1,235 @@
+{
+  "doc_id": "Bariatric Surgery Malnutrition Complications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nBariatric Surgery Malnutrition Complications\n\nThe emergence of bariatric surgeries and their significant impact on the management of morbid obesity have brought about numerous healthcare and economic benefits through surgical interventions. However, it is essential to acknowledge that post-surgical complications, particularly those related to malnutrition, are widespread and often prone to misdiagnosis or inadequate treatment. Recent evidence suggests a rise in malnutrition-related complications, while patient adherence to supplementation and post-operative monitoring fails to match this upward trend.\n\nObjectives:\n- Differentiate among various types of bariatric surgeries and their impact on nutrient absorption and metabolism.\n- Apply best practices in bariatric surgery nutrition management.\n- Select and implement appropriate monitoring strategies for patients' nutritional status.\n- Communicate and collaborate with other healthcare professionals to optimize patient outcomes.\n\nBariatric surgery is an effective treatment that produces significant and sustained improvement in metabolic disorders and comorbidities associated with obesity. However, bariatric surgery is associated with an increased risk of malnutrition post-operatively. Moreover, bariatric surgery can exacerbate preexisting nutritional deficiencies in patients with obesity who undergo such procedures. Patients can also be lost to follow-up after surgery and fail to adhere to dietary recommendations necessary to prevent such deficiencies.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "bariatric surgery overview",
+    "malnutrition risks",
+    "course objectives"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "post-surgical monitoring"
+          ],
+          "knowledge": [
+            "types of bariatric surgeries",
+            "nutrient absorption impacts",
+            "post-surgical complications"
+          ],
+          "skills": [
+            "surgical referral management",
+            "post-surgical monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "bariatric surgery practice"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "malnutrition assessment",
+            "complication management"
+          ],
+          "knowledge": [
+            "post-surgical nutritional deficiencies",
+            "malnutrition complications",
+            "monitoring protocols"
+          ],
+          "skills": [
+            "complication identification",
+            "nutritional management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "post-bariatric care"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "follow-up protocols",
+            "adherence monitoring"
+          ],
+          "knowledge": [
+            "post-surgical monitoring requirements",
+            "patient compliance assessment"
+          ],
+          "skills": [
+            "longitudinal patient monitoring",
+            "follow-up management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "long-term bariatric care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "interdisciplinary collaboration"
+          ],
+          "knowledge": [
+            "multidisciplinary care coordination",
+            "healthcare team communication"
+          ],
+          "skills": [
+            "professional collaboration",
+            "team-based care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "integrated care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.8 -> B.10",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of bariatric surgery procedures",
+      "basic nutrition knowledge",
+      "patient monitoring skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "post-surgical monitoring"
+          ],
+          "knowledge": [
+            "types of bariatric surgeries",
+            "nutrient absorption impacts",
+            "post-surgical complications"
+          ],
+          "skills": [
+            "surgical referral management",
+            "post-surgical monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "malnutrition assessment",
+            "complication management"
+          ],
+          "knowledge": [
+            "post-surgical nutritional deficiencies",
+            "malnutrition complications",
+            "monitoring protocols"
+          ],
+          "skills": [
+            "complication identification",
+            "nutritional management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "follow-up protocols",
+            "adherence monitoring"
+          ],
+          "knowledge": [
+            "post-surgical monitoring requirements",
+            "patient compliance assessment"
+          ],
+          "skills": [
+            "longitudinal patient monitoring",
+            "follow-up management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interdisciplinary collaboration"
+          ],
+          "knowledge": [
+            "multidisciplinary care coordination",
+            "healthcare team communication"
+          ],
+          "skills": [
+            "professional collaboration",
+            "team-based care"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

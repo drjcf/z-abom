@@ -1,0 +1,161 @@
+{
+  "doc_id": "Intragastric Balloon - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "History\nThe study of intragastric restriction dates back to 1939, with the investigation of gastric bezoars by Michael DeBakey. His analysis concluded that approximately 30% of patients with gastric bezoars and concretions had experienced weight loss. The first intragastric balloon introduced in 1985 was created by husband-and-wife gastroenterologists Lloyd Garren and Mary Garren. This balloon was introduced in the United States and was called the Garren-Edwards Gastric Bubble (GEGB). The GEGB was a cylindrical, 'tin can' shape with a central, hollow channel for insertion and retrieval in an endoscopic fashion. This balloon was filled with approximately 200 mL of room air and placed in the stomach for 4 months. This intragastric balloon received approval from the Food and Drug Administration (FDA) but was withdrawn from the market in 1992 due to severe side effects.\n\nThe failures of the GEGB promoted the 1987 conference titled Obesity and the Gastric Balloon: A Comprehensive Workshop. This obesity congress included 75 international experts from gastroenterology, surgery, nutrition, behavioral medicine, and obesity specialists. This meeting aimed to develop a consensus on the technology of intragastric balloons and treatment options. Using these characteristics and conclusions, the Orbera balloon was developed in 1991 by the BioEnterics Corporation, eventually receiving FDA approval in the United States in 2015.",
+  "section": "History",
+  "topics": [
+    "historical development",
+    "early balloon designs",
+    "regulatory approval"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.6",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "historical development",
+            "device characteristics"
+          ],
+          "knowledge": [
+            "intragastric balloon history",
+            "early device types",
+            "FDA approval timeline",
+            "complications history"
+          ],
+          "skills": [
+            "device selection knowledge"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "chronological ordering"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "endoscopic obesity interventions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "historical evidence review"
+          ],
+          "knowledge": [
+            "development of consensus guidelines",
+            "evolution of medical devices",
+            "evidence-based approach to device development"
+          ],
+          "skills": [
+            "critical evaluation of medical technology"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "medical device development and approval"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "complication recognition"
+          ],
+          "knowledge": [
+            "historical device complications",
+            "market withdrawal reasons"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "device complication management"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.6 -> B.8",
+      "B.6 -> C.5"
+    ],
+    "prerequisites": [
+      "basic endoscopic procedure knowledge",
+      "medical device regulatory knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ",
+          "chronological ordering"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "steps": [
+            "historical development",
+            "device characteristics"
+          ],
+          "knowledge": [
+            "intragastric balloon history",
+            "early device types",
+            "FDA approval timeline",
+            "complications history"
+          ],
+          "skills": [
+            "device selection knowledge"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "historical evidence review"
+          ],
+          "knowledge": [
+            "development of consensus guidelines",
+            "evolution of medical devices",
+            "evidence-based approach to device development"
+          ],
+          "skills": [
+            "critical evaluation of medical technology"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 230
+  }
+}

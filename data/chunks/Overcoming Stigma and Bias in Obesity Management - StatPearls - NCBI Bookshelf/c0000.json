@@ -1,0 +1,197 @@
+{
+  "doc_id": "Overcoming Stigma and Bias in Obesity Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nOvercoming Stigma and Bias in Obesity Management\n\nContinuing Education Activity\nWeight bias and stigma are prevalent and well-documented issues in healthcare settings that negatively impact patient care and health outcomes. Bias refers to preconceived attitudes, beliefs, or assumptions\u2014conscious or unconscious\u2014that influence patient interactions. Overt bias may manifest as blaming individuals for their weight, while implicit bias is more subtle, such as assuming nonadherence to medical advice based on body size. Weight stigma results when these biases translate into marginalization, devaluation, or discriminatory behavior. Stigmatizing experiences may discourage individuals from seeking medical care, delay diagnosis and treatment, and contribute to poorer physical and mental health outcomes.\n\nObjectives:\n- Identify overt and implicit weight stigma and bias in healthcare within patient encounters.\n- Assess how weight stigma and bias negatively affect healthcare outcomes\n- Apply strategies to identify, address, and reduce stigmatizing behaviors\n- Implement strategies within the interprofessional team",
+  "section": "Introduction and Overview",
+  "topics": [
+    "weight bias",
+    "stigma",
+    "healthcare impact",
+    "educational objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "identifying bias",
+            "addressing stigma",
+            "implementing ethical practices"
+          ],
+          "knowledge": [
+            "weight bias types",
+            "stigma impacts",
+            "ethical principles"
+          ],
+          "skills": [
+            "bias recognition",
+            "professional communication",
+            "patient advocacy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "scenario-based"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team communication",
+            "collaborative care"
+          ],
+          "knowledge": [
+            "interprofessional dynamics",
+            "team-based care"
+          ],
+          "skills": [
+            "team coordination",
+            "professional communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary settings"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "patient engagement",
+            "bias-free communication"
+          ],
+          "knowledge": [
+            "patient-centered care",
+            "communication strategies"
+          ],
+          "skills": [
+            "therapeutic alliance building"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "role-play scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial consultation settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pediatric",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "C.4 -> B.1",
+      "C.4 -> C.1",
+      "C.1 -> B.1"
+    ],
+    "prerequisites": [
+      "professional ethics training",
+      "communication skills",
+      "cultural competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "scenario-based"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "identifying bias",
+            "addressing stigma",
+            "implementing ethical practices"
+          ],
+          "knowledge": [
+            "weight bias types",
+            "stigma impacts",
+            "ethical principles"
+          ],
+          "skills": [
+            "bias recognition",
+            "professional communication",
+            "patient advocacy"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team communication",
+            "collaborative care"
+          ],
+          "knowledge": [
+            "interprofessional dynamics",
+            "team-based care"
+          ],
+          "skills": [
+            "team coordination",
+            "professional communication"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette",
+          "role-play scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "patient engagement",
+            "bias-free communication"
+          ],
+          "knowledge": [
+            "patient-centered care",
+            "communication strategies"
+          ],
+          "skills": [
+            "therapeutic alliance building"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

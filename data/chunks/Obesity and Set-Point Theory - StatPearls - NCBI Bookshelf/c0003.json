@@ -1,0 +1,171 @@
+{
+  "doc_id": "Obesity and Set-Point Theory - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Adaptive Thermogenesis\nAdaptive thermogenesis can explain the unsatisfactory results of weight loss. In response to negative energy balance, adaptive changes result in energy sparing by reducing resting energy expenditure (REE). During early weight loss, adaptive thermogenesis triggers changes to meet the brain's energy needs by an adaptive reduction in regulatory hormones such as insulin and leptin.\n\nLeptin is a critical hormone in set-point regulation and weight maintenance through adaptive thermogenesis. During weight loss maintenance, leptin levels drop to keep energy expenditure low and prevent triglyceride stores from depleting to maintain the body's essential biological functions, such as reproduction. Leptin also appears to play a role in reducing thyroid activity (low T3) and decreasing sympathetic system activity to decrease skeletal muscle thermogenesis.\n\nNonresting expenditure (nREE) changes in the first 3 weeks of weight loss attempts are less clear, but there is a reduction of nREE eventually. An overcompensating mechanism in response to weight loss, leading to excessive gain after starvation, was noticed in studies. For example, a 10% weight loss can trigger a 20 to 25% reduction in total energy expenditure (10-15% beyond expected body composition changes).",
+  "section": "Function",
+  "topics": [
+    "adaptive thermogenesis",
+    "energy expenditure",
+    "leptin regulation"
+  ],
+  "boundary_type": "subsection",
+  "context_needed": [
+    "basic set-point theory"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "adaptive thermogenesis mechanisms",
+            "hormonal regulation of weight",
+            "metabolic adaptation during weight loss"
+          ],
+          "skills": [
+            "understanding physiological mechanisms of weight regulation",
+            "identifying metabolic adaptations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "understanding treatment resistance and weight regain"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "energy expenditure changes",
+            "weight loss plateau mechanisms",
+            "metabolic adaptation monitoring"
+          ],
+          "skills": [
+            "monitoring treatment response",
+            "adjusting interventions based on metabolic adaptation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "management questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "long-term weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "leptin levels interpretation",
+            "thyroid hormone changes",
+            "metabolic hormone interactions"
+          ],
+          "skills": [
+            "interpreting hormone levels during weight loss"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "laboratory interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "monitoring metabolic adaptation during weight loss"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.10",
+      "A.6 -> A.11",
+      "B.10 -> B.2",
+      "B.10 -> B.3"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of energy metabolism",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "adaptive thermogenesis mechanisms",
+            "hormonal regulation of weight",
+            "metabolic adaptation during weight loss"
+          ],
+          "skills": [
+            "understanding physiological mechanisms of weight regulation",
+            "identifying metabolic adaptations"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "laboratory interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "leptin levels interpretation",
+            "thyroid hormone changes",
+            "metabolic hormone interactions"
+          ],
+          "skills": [
+            "interpreting hormone levels during weight loss"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "case-based scenarios",
+          "management questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "energy expenditure changes",
+            "weight loss plateau mechanisms",
+            "metabolic adaptation monitoring"
+          ],
+          "skills": [
+            "monitoring treatment response",
+            "adjusting interventions based on metabolic adaptation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

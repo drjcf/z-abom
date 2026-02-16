@@ -1,0 +1,182 @@
+{
+  "doc_id": "Physiology, Obesity Neurohormonal Appetite And Satiety Control - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nPhysiology, Obesity Neurohormonal Appetite And Satiety Control\nAuthors\nAnthony Y. Yeung ; Prasanna Tadi.\n\nIntroduction\nThe feelings of appetite and satiety involve complex interactions between hormones from the gastrointestinal tract to the hypothalamus and subsequent feedback. Within the hypothalamus are specific regions where hormones interact to produce sensations of appetite and satiety, leading to food consumption or a feeling of fullness. Through the interactions of ghrelin and leptin, the hypothalamus can regulate the sensation of hunger and satiety, leading to energy homeostasis. Together, ghrelin and leptin signals regulate our sensations of hunger and satiety by sending signals to different nuclei within the hypothalamus for food intake. An imbalance or dysregulation of these hormones may drastically affect the body's energy homeostasis.\n\nIssues of Concern\nKnowing the actions of ghrelin and leptin has led to many therapeutic advances. With the rise of obesity in the past 50 years, researchers have attempted to find methods to treat and prevent this public health problem associated with many secondary diseases. Research into the applications of leptin has been ongoing in an attempt to treat obesity and associated disorders such as lipodystrophy. Understanding the roles of these hormones and the hypothalamic nuclei where they act has been crucial in developing potential treatments for multiple disorders.",
+  "section": "Introduction and Issues of Concern",
+  "topics": [
+    "appetite regulation",
+    "hormone interaction",
+    "obesity treatment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "neurohormonal control of appetite",
+            "ghrelin and leptin physiology",
+            "hypothalamic regulation"
+          ],
+          "skills": [
+            "understanding pathophysiology of obesity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "basic science foundation for obesity medicine"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "hormonal basis for therapeutic targets",
+            "leptin-based treatments"
+          ],
+          "skills": [
+            "applying pathophysiology to treatment selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacotherapy selection and mechanism"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "c"
+          ],
+          "knowledge": [
+            "hormonal disorders",
+            "energy homeostasis disruption",
+            "lipodystrophy"
+          ],
+          "skills": [
+            "identifying hormone-related complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based vignettes",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.5",
+      "A.11 -> A.12",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "hypothalamic-pituitary axis physiology",
+      "hormone receptor mechanisms"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "neurohormonal control of appetite",
+            "ghrelin and leptin physiology",
+            "hypothalamic regulation"
+          ],
+          "skills": [
+            "understanding pathophysiology of obesity"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "hormonal basis for therapeutic targets",
+            "leptin-based treatments"
+          ],
+          "skills": [
+            "applying pathophysiology to treatment selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based vignettes",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a",
+            "c"
+          ],
+          "knowledge": [
+            "hormonal disorders",
+            "energy homeostasis disruption",
+            "lipodystrophy"
+          ],
+          "skills": [
+            "identifying hormone-related complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

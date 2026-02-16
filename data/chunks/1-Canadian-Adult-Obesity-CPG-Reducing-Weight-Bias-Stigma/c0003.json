@@ -1,0 +1,199 @@
+{
+  "doc_id": "1-Canadian-Adult-Obesity-CPG-Reducing-Weight-Bias-Stigma",
+  "chunk_index": 3,
+  "content": "KEY MESSAGES FOR PEOPLE LIVING WITH OBESITY\n\nWeight bias may affect quality of healthcare for individuals with obesity. For example, weight bias may negatively affect health professionals' attitudes and behaviours toward individuals living with obesity. Experiences of weight bias can harm your health and wellbeing. Experiencing unequal treatment because of your size or weight, for example, is not acceptable. Talk to your healthcare provider about your experiences with weight bias. Speak up and support action to stop weight-based discrimination. Talk to your healthcare provider about addressing internalized weight bias. Bias can impact your behaviours and your health. Self-stigma and self-blame can be addressed through behavioural interventions, consistent with the principles of cognitive therapy and acceptance and commitment therapy.",
+  "section": "Patient Messages",
+  "topics": [
+    "patient guidance",
+    "weight bias",
+    "healthcare quality",
+    "behavioral interventions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "addressing weight bias",
+            "behavioral interventions"
+          ],
+          "knowledge": [
+            "cognitive therapy principles",
+            "acceptance and commitment therapy",
+            "internalized weight bias",
+            "self-stigma management"
+          ],
+          "skills": [
+            "counseling on weight bias",
+            "behavioral intervention implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient counseling setting"
+      },
+      {
+        "task_id": "C.4",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "ethical treatment",
+            "addressing discrimination"
+          ],
+          "knowledge": [
+            "weight bias impact",
+            "healthcare discrimination",
+            "professional standards"
+          ],
+          "skills": [
+            "ethical decision making",
+            "patient advocacy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "ethical scenario vignette"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "advocacy for patients",
+            "addressing systemic bias"
+          ],
+          "knowledge": [
+            "weight discrimination",
+            "healthcare access barriers",
+            "advocacy strategies"
+          ],
+          "skills": [
+            "patient advocacy",
+            "system-level intervention"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "advocacy scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "healthcare system level"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "all age groups affected by weight bias"
+    ],
+    "cross_task_relationships": [
+      "B.4 -> C.4",
+      "C.2 -> C.4",
+      "B.4 -> B.1 (shared decision making)"
+    ],
+    "prerequisites": [
+      "understanding of behavioral therapy principles",
+      "knowledge of healthcare ethics",
+      "communication skills",
+      "cultural competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "addressing weight bias",
+            "behavioral interventions"
+          ],
+          "knowledge": [
+            "cognitive therapy principles",
+            "acceptance and commitment therapy",
+            "internalized weight bias",
+            "self-stigma management"
+          ],
+          "skills": [
+            "counseling on weight bias",
+            "behavioral intervention implementation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ",
+          "ethical scenario vignette"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "ethical treatment",
+            "addressing discrimination"
+          ],
+          "knowledge": [
+            "weight bias impact",
+            "healthcare discrimination",
+            "professional standards"
+          ],
+          "skills": [
+            "ethical decision making",
+            "patient advocacy"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ",
+          "advocacy scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "advocacy for patients",
+            "addressing systemic bias"
+          ],
+          "knowledge": [
+            "weight discrimination",
+            "healthcare access barriers",
+            "advocacy strategies"
+          ],
+          "skills": [
+            "patient advocacy",
+            "system-level intervention"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 140
+  }
+}

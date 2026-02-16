@@ -1,0 +1,183 @@
+{
+  "doc_id": "Obesity in Pregnancy - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Function and Definitions\nBody mass index (BMI) can be calculated by a person's weight in kilograms divided by the square of height in meters and can help conveniently categorize one's body mass into different weight categories. BMI has been shown to be moderately correlated with direct measures of body fat and has been shown to be strongly correlated with different metabolic risk factors and disease outcomes.\n\nIn adults, BMI of 18.5 to 24.9 is defined as normal, while BMI of 25.0 to 29.9 is categorized as overweight, and BMI greater than 30.0 pertains to the obese category. Although the increase in body water content in pregnancy makes the correlation of the increasing BMI to morbidity less robust, BMI is still frequently utilized for screening and monitoring obesity in pregnancy.\n\nThe USA Institute of Medicine (IOM) has issued recommendations regarding optimal gestational weight gain (GWG) in pregnancy to optimize the mother and infant outcomes. IOM suggests a total GWG of 11 to 20 lb (5 to 9 kg) for women who are obese and 15 to 25 lb (6.8 to 11.3 kg) for women who are in the overweight category.",
+  "section": "Function and Definitions",
+  "topics": [
+    "BMI definition",
+    "weight categories",
+    "gestational weight gain guidelines"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "weight classification"
+          ],
+          "knowledge": [
+            "BMI formula and units",
+            "BMI categories and cutoffs",
+            "correlation with body fat",
+            "relationship to metabolic risk"
+          ],
+          "skills": [
+            "BMI calculation",
+            "weight status classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Remember, Apply"
+        },
+        "clinical_context": "general clinical assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "body composition correlation"
+          ],
+          "knowledge": [
+            "BMI correlation with direct body fat measures"
+          ],
+          "skills": [
+            "interpretation of body composition metrics"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "clinical assessment"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pregnancy-specific considerations"
+          ],
+          "knowledge": [
+            "IOM guidelines for pregnancy weight gain",
+            "BMI limitations in pregnancy",
+            "gestational weight gain recommendations"
+          ],
+          "skills": [
+            "pregnancy weight management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "prenatal care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "pregnant women"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.5",
+      "A.4 -> A.13",
+      "A.4 -> A.10"
+    ],
+    "prerequisites": [
+      "basic anthropometric measurement knowledge",
+      "understanding of metric system",
+      "knowledge of pregnancy physiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Remember, Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "weight classification"
+          ],
+          "knowledge": [
+            "BMI formula and units",
+            "BMI categories and cutoffs",
+            "correlation with body fat",
+            "relationship to metabolic risk"
+          ],
+          "skills": [
+            "BMI calculation",
+            "weight status classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "body composition correlation"
+          ],
+          "knowledge": [
+            "BMI correlation with direct body fat measures"
+          ],
+          "skills": [
+            "interpretation of body composition metrics"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "pregnancy-specific considerations"
+          ],
+          "knowledge": [
+            "IOM guidelines for pregnancy weight gain",
+            "BMI limitations in pregnancy",
+            "gestational weight gain recommendations"
+          ],
+          "skills": [
+            "pregnancy weight management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

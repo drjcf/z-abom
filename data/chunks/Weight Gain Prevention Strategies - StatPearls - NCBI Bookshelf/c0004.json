@@ -1,0 +1,222 @@
+{
+  "doc_id": "Weight Gain Prevention Strategies - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Nursing, Allied Health, and Interprofessional Team Interventions\nOn a large scale, strategies to counter obesity are abundant with multiple programs and policies in place, tackling the first intervention in obesity management, diet, and exercise. These programs aim to improve access to healthier food and provide a more friendly environment that encourages physical activity. Some examples of these programs include Pennsylvania Fresh Food Financing Incentives, Kids in Parks, and Baltimore Healthy Stores. In a review article by Sallis and Glanz (2009), these changes in the environment were proven effective. In general, these studies demonstrated that when people had access to healthier food, they tended to have better diets. When communities have recreational facilities, residents are more likely to be physically active.\n\nOn the primary care level, the treatment of obesity tends to be poor. The US Preventative Serves Tasks Force recommends for Primary care providers to use the 5 As approach which includes: Assess, Advise, Agree, Assist, and Arrange. This method helps the physician identify any medical issues, delivers thorough counseling, and provides the patient with resources to make healthy lifestyle changes. This approach also helps build a multidisciplinary team for the patient, which is more likely to produce clinically significant weight loss than if the physician treated the patient alone.",
+  "section": "Team Interventions",
+  "topics": [
+    "public health programs",
+    "primary care approach",
+    "5 As method"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "clinical interventions"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "team-based care",
+            "referral networks"
+          ],
+          "knowledge": [
+            "multidisciplinary approach",
+            "5 As framework"
+          ],
+          "skills": [
+            "team coordination",
+            "collaborative care planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "access to healthy food"
+          ],
+          "knowledge": [
+            "community food programs",
+            "dietary intervention strategies"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "community health interventions"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical activity promotion"
+          ],
+          "knowledge": [
+            "community exercise programs",
+            "environmental factors"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "community-based exercise promotion"
+      },
+      {
+        "task_id": "B.1",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "5 As approach"
+          ],
+          "knowledge": [
+            "shared decision making principles"
+          ],
+          "skills": [
+            "patient engagement"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care consultation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "general population",
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "C.1 -> B.1",
+      "B.2 -> B.3",
+      "B.1 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of healthcare systems",
+      "basic counseling skills",
+      "knowledge of public health principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "case scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team-based care",
+            "referral networks"
+          ],
+          "knowledge": [
+            "multidisciplinary approach",
+            "5 As framework"
+          ],
+          "skills": [
+            "team coordination",
+            "collaborative care planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "access to healthy food"
+          ],
+          "knowledge": [
+            "community food programs",
+            "dietary intervention strategies"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "physical activity promotion"
+          ],
+          "knowledge": [
+            "community exercise programs",
+            "environmental factors"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "5 As approach"
+          ],
+          "knowledge": [
+            "shared decision making principles"
+          ],
+          "skills": [
+            "patient engagement"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

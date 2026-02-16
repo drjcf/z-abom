@@ -1,0 +1,140 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part01",
+  "chunk_index": 4,
+  "content": "--- Page 6-9 ---\nTransparency\n[Full content about managing disclosures, funding, evidence foundation, review process, recommendations, updating procedures, and limitations]\n\nPrior OMA Obesity Algorithm\u00a9 Versions\nThe Obesity Medicine Association (OMA) Obesity Algorithm\u00ae (\ufb01rst released in 2013) undergoes yearly review with updates to clarify and amend text to re\ufb02ect the latest research and perspectives in the specialty \ufb01eld of Obesity Medicine.",
+  "section": "Methodology",
+  "topics": [
+    "transparency",
+    "version history",
+    "update process"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "evidence assessment",
+            "guideline development",
+            "transparency in practice",
+            "update processes"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "clinical practice guideline development",
+            "medical literature evaluation"
+          ],
+          "skills": [
+            "critical appraisal",
+            "guideline implementation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Short answer"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "general obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.4",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "disclosure management",
+            "transparency practices"
+          ],
+          "knowledge": [
+            "professional standards",
+            "ethical guidelines"
+          ],
+          "skills": [
+            "ethical decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "professional practice management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "not population specific"
+    ],
+    "cross_task_relationships": [
+      "C.5 -> C.4",
+      "C.5 -> C.2"
+    ],
+    "prerequisites": [
+      "understanding of medical literature",
+      "knowledge of clinical practice guidelines",
+      "professional ethics principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "Short answer"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "evidence assessment",
+            "guideline development",
+            "transparency in practice",
+            "update processes"
+          ],
+          "knowledge": [
+            "evidence-based medicine principles",
+            "clinical practice guideline development",
+            "medical literature evaluation"
+          ],
+          "skills": [
+            "critical appraisal",
+            "guideline implementation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "disclosure management",
+            "transparency practices"
+          ],
+          "knowledge": [
+            "professional standards",
+            "ethical guidelines"
+          ],
+          "skills": [
+            "ethical decision making"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

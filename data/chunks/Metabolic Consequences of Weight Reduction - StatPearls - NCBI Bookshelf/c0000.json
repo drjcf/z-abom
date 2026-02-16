@@ -1,0 +1,178 @@
+{
+  "doc_id": "Metabolic Consequences of Weight Reduction - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nMetabolic Consequences of Weight Reduction\nAuthors\nAisha Farhana ; Anis Rehman\nAffiliations\nCollege of Applied Medical Sciences, Jouf University, Saudi Arabia\nDistrict Endocrine/Sentara Northern Virginia Medical Center\n\nContinuing Education Activity\nObesity and overweight are considered significant health problems and have become a global challenge due to their high prevalence in almost all countries. The most appropriate mechanism to treat overweight conditions is the reduction of body weight. Weight loss is associated with metabolic changes, mostly favorable to improving the overall health of an individual. A direct link is shown between weight loss and improvement in metabolic diseases such as hypertension, blood glucose, lipid profiles, sleep apnea, and comorbidities such as non-alcoholic fatty liver disease, polycystic ovarian syndrome, infertility, type 2 diabetes, etc.",
+  "section": "Title and Introduction",
+  "topics": [
+    "document metadata",
+    "overview",
+    "obesity impact"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess metabolic complications"
+          ],
+          "knowledge": [
+            "metabolic consequences of obesity",
+            "comorbidity relationships",
+            "health impact assessment"
+          ],
+          "skills": [
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "metabolic health assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "metabolic syndrome components",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understand metabolic changes"
+          ],
+          "knowledge": [
+            "weight loss effects on metabolism",
+            "improvement patterns in comorbidities"
+          ],
+          "skills": [
+            "outcome monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "treatment outcome assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic understanding of metabolism",
+      "knowledge of obesity-related complications",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "assess metabolic complications"
+          ],
+          "knowledge": [
+            "metabolic consequences of obesity",
+            "comorbidity relationships",
+            "health impact assessment"
+          ],
+          "skills": [
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "obesity-related conditions",
+            "metabolic syndrome components",
+            "comorbidity patterns"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understand metabolic changes"
+          ],
+          "knowledge": [
+            "weight loss effects on metabolism",
+            "improvement patterns in comorbidities"
+          ],
+          "skills": [
+            "outcome monitoring"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

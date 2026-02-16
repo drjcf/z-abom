@@ -1,0 +1,190 @@
+{
+  "doc_id": "Evaluation of Patients With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function\nBMI is calculated by weight (kg)/height (m^2). Another way to calculate BMI is weight (lbs)/height (in^2) x 703. It should be noted that BMI is a poor indicator of obesity. A flexible tape measures the Waist Circumference (WC) around the iliac crests in a horizontal plane. WC varies with ethnic background. A high WC for BMI value of 25 TO 35 indicates an increased risk of cardiovascular disease and diabetes mellitus type II.\n\nWeight is classified based on BMI as underweight, normal, overweight, obesity class I, obesity class II, and obesity class III. The disease risks in adults increase with increasing waist circumference and the obesity class. For instance, men with WC > 102 cm (40 in) and women with WC > 88 cm (35 in) who are overweight have a high risk to develop the obesity-associated disease, compared to an extremely high risk in adults who fall under the obesity class III.\n\nLimitations of BMI\nThere are some limitations to the use of BMI for the diagnosis of obesity. BMI is a poor approximation for individual-specific fat mass. BMI overestimates adipose mass in edematous patients and athletes with increased muscle mass and underestimates adiposity in old age patients with sarcopenia. Therefore, BMI alone cannot accurately identify excess adiposity and diagnose overweight or obese patients in all cases.",
+  "section": "BMI and Measurement",
+  "topics": [
+    "BMI calculation",
+    "waist circumference",
+    "BMI limitations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "BMI formulas and units",
+            "waist circumference norms",
+            "ethnic variations",
+            "measurement techniques"
+          ],
+          "skills": [
+            "anthropometric calculations",
+            "proper measurement technique"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "screening and assessment settings"
+      },
+      {
+        "task_id": "A.5",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "limitations of BMI",
+            "special populations considerations",
+            "impact of muscle mass and edema"
+          ],
+          "skills": [
+            "interpretation of anthropometric data"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "specialty care settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity classification",
+            "disease risk stratification",
+            "cardiovascular risk assessment"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical vignettes",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care and specialty settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "athletes"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.5",
+      "A.4 -> A.10",
+      "A.5 -> A.12"
+    ],
+    "prerequisites": [
+      "basic anthropometric measurement skills",
+      "understanding of obesity classification systems",
+      "knowledge of cardiovascular risk factors"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "waist circumference measurement"
+          ],
+          "knowledge": [
+            "BMI formulas and units",
+            "waist circumference norms",
+            "ethnic variations",
+            "measurement techniques"
+          ],
+          "skills": [
+            "anthropometric calculations",
+            "proper measurement technique"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "limitations of BMI",
+            "special populations considerations",
+            "impact of muscle mass and edema"
+          ],
+          "skills": [
+            "interpretation of anthropometric data"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "clinical vignettes",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "risk assessment"
+          ],
+          "knowledge": [
+            "obesity classification",
+            "disease risk stratification",
+            "cardiovascular risk assessment"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

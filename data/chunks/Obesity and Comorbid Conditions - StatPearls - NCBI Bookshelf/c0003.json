@@ -1,0 +1,185 @@
+{
+  "doc_id": "Obesity and Comorbid Conditions - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Leptin and Ghrelin Control\nLeptin is produced by adipose tissue, and it primarily acts in the hypothalamus to decrease neuropeptide Y and downregulate hunger. Increased lipid levels in the blood stimulate the secretion of leptin. However, leptin levels are directly proportional to body adipose tissue. While meals trigger leptin secretion, the degree of stimulation is relative to total body adipose tissue. Hence, the suppression of hunger drive is present in individuals with normal or low body weight. However, this effect is less pronounced in individuals who are overweight or experience obesity due to chronically elevated leptin levels and hypothalamic desensitization.\n\nGhrelin exhibits higher levels in the fasting state and spikes shortly before food ingestion, known as the cephalic response. Ghrelin acts within the hypothalamus by stimulating neuropeptide Y, which induces hunger and increases calorie intake. Food ingestion downregulates ghrelin levels, with a more pronounced effect observed when consuming carbohydrates compared to protein and fat.\n\nGlucagon-Like Peptide-1 (GLP-1) is a hormone produced by L cells in the small intestine. GLP-1 is secreted in response to detecting nutrients in the intestinal lumen and released into the bloodstream. Within the hypothalamus, GLP-1 binds to the GLP-1 receptors, downregulating neuropeptide Y and hunger.",
+  "section": "Hormonal Regulation",
+  "topics": [
+    "leptin",
+    "ghrelin",
+    "GLP-1",
+    "appetite regulation"
+  ],
+  "boundary_type": "hormone_system",
+  "context_needed": [
+    "basic endocrine function"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology investigation"
+          ],
+          "knowledge": [
+            "leptin resistance mechanisms",
+            "ghrelin physiology",
+            "GLP-1 function",
+            "hormonal regulation of appetite"
+          ],
+          "skills": [
+            "interpreting hormone patterns",
+            "understanding obesity pathophysiology"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine evaluation of obesity"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "mechanism of action understanding"
+          ],
+          "knowledge": [
+            "GLP-1 pathway",
+            "hormone-based treatments",
+            "biological basis for medication selection"
+          ],
+          "skills": [
+            "medication mechanism understanding"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacotherapy selection"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "hormone evaluation"
+          ],
+          "knowledge": [
+            "leptin resistance",
+            "appetite regulation disorders"
+          ],
+          "skills": [
+            "identifying hormonal complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "complicated obesity cases"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.5",
+      "A.11 -> A.12",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of appetite regulation",
+      "hormone physiology fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiology investigation"
+          ],
+          "knowledge": [
+            "leptin resistance mechanisms",
+            "ghrelin physiology",
+            "GLP-1 function",
+            "hormonal regulation of appetite"
+          ],
+          "skills": [
+            "interpreting hormone patterns",
+            "understanding obesity pathophysiology"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "mechanism of action understanding"
+          ],
+          "knowledge": [
+            "GLP-1 pathway",
+            "hormone-based treatments",
+            "biological basis for medication selection"
+          ],
+          "skills": [
+            "medication mechanism understanding"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "hormone evaluation"
+          ],
+          "knowledge": [
+            "leptin resistance",
+            "appetite regulation disorders"
+          ],
+          "skills": [
+            "identifying hormonal complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 230
+  }
+}

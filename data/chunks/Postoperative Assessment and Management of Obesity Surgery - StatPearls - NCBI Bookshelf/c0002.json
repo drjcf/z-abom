@@ -1,0 +1,40 @@
+{
+  "doc_id": "Postoperative Assessment and Management of Obesity Surgery - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Venous Drainage and Innervation\nThe stomach's veins mirror the arteries:\n- Right and left gastric veins drain into hepatic portal vein\n- Short gastric and gastroepiploic veins drain into superior mesenteric vein\n\nInnervation:\n- Parasympathetic supply: Vagus nerve (10th cranial nerve)\n- Sympathetic supply: Greater splanchnic nerve (T6-T9)\n\nPhysiology of Digestion:\n- Mechanical and chemical processing through churning and enzyme secretion\n- Gastric acid secretion from parietal cells\n- Controlled gastric emptying through pyloric sphincter\n- Vitamin B12 absorption via intrinsic factor\n- Mucus production for stomach lining protection\n\nIndications for Bariatric Surgery:\n- BMI \u226540 kg/m2\n- BMI \u226535 kg/m2 with severe comorbidity\n- BMI \u226530 kg/m2 with resistant conditions\n- Medical clearance for anesthesia\n- Commitment to follow-up\n\nContraindications:\n- Severe heart or lung diseases\n- Active substance use disorder\n- Cirrhosis and advanced cancer\n- Uncontrolled mental health problems\n- Crohn disease (for RYGB)",
+  "section": "Clinical Considerations",
+  "topics": [
+    "physiology",
+    "surgical indications",
+    "contraindications"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic anatomy"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [],
+    "cross_task_relationships": [],
+    "prerequisites": [],
+    "test_item_seeds": []
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  },
+  "tags": [
+    "A.6",
+    "B.7",
+    "A.11"
+  ],
+  "confidence_scores": {
+    "A.6": 0.9,
+    "B.7": 0.95,
+    "A.11": 0.85
+  }
+}

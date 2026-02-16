@@ -1,0 +1,207 @@
+{
+  "doc_id": "Intragastric Balloon - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nSince the beginning of the 1980s, the worldwide prevalence of obesity has doubled. An estimated 1 in 3 adults is categorized as overweight or obese, equating to greater than 1.4 billion adults. Given the epidemic rates of obesity and the subsequent rise in the prevalence of obesity-related health conditions and comorbidities, there is a global need for effective and safe treatment of this disease. Comorbidities include hypertension, hyperlipidemia, cardiovascular disease, diabetes mellitus, orthopedic conditions, gastroesophageal reflux disease, metabolic dysfunction, psychiatric disorders, obstructive sleep apnea, nonalcoholic fatty liver disease, nonalcoholic steatohepatitis, and cancers.\n\nWhile bariatric surgery is considered the most effective treatment modality for morbid obesity, there are restrictions for a patient to be a candidate for surgical intervention. Bariatric surgeries require a body mass index (BMI) greater than 35 kg/m2 with associated comorbidities or meeting the BMI criteria for severe obesity with a BMI greater than 40 kg/m2. Intragastric balloon therapies are a minimally invasive and temporary methodology to induce weight loss in obese patients. The soft saline or an air-filled balloon is placed into the stomach, typically in an endoscopic fashion. The balloon is a restrictive mechanism and promotes the feeling of satiation as it is a space-occupying device.",
+  "section": "Introduction",
+  "topics": [
+    "obesity epidemiology",
+    "obesity comorbidities",
+    "treatment options",
+    "basic balloon concept"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity prevalence",
+            "obesity complications",
+            "major comorbidities",
+            "BMI classification"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "primary care, specialty clinics"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "medical complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      },
+      {
+        "task_id": "B.6",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "intragastric balloon therapy",
+            "device indications",
+            "procedural basics"
+          ],
+          "skills": [
+            "patient selection",
+            "therapy referral"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "endoscopy units, bariatric centers"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.85,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "bariatric surgery indications",
+            "BMI criteria",
+            "surgical candidacy"
+          ],
+          "skills": [
+            "surgical referral criteria"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "surgical referral settings"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.6",
+      "B.6 -> B.7"
+    ],
+    "prerequisites": [
+      "understanding of BMI classification",
+      "basic knowledge of obesity pathophysiology",
+      "familiarity with medical devices and surgical procedures"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "obesity prevalence",
+            "obesity complications",
+            "major comorbidities",
+            "BMI classification"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "medical complications"
+          ],
+          "skills": [
+            "diagnostic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "intragastric balloon therapy",
+            "device indications",
+            "procedural basics"
+          ],
+          "skills": [
+            "patient selection",
+            "therapy referral"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "bariatric surgery indications",
+            "BMI criteria",
+            "surgical candidacy"
+          ],
+          "skills": [
+            "surgical referral criteria"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

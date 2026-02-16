@@ -1,0 +1,229 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "History, Physical and Evaluation\nThese patients are usually asymptomatic since they have prediabetes. The family history of diabetes and any previous history of gestational diabetes mellitus should be obtained. If they are diabetic, they will present with polyuria, polydipsia, infections and neuropathy. Height, weight, and body mass index (BMI) should be recorded. There is a high prevalence of metabolic syndrome; therefore, patients with IFG are at risk for ASCVD and might present with hypertension. Retinopathy needs to be excluded in Diabetic patients. All pulses should be palpated to examine for the peripheral arterial disease.\n\nScreening\nIt is estimated that the onset of DM occurs 4 to 7 years before its clinical diagnosis. Screening for hyperglycemia can identify individuals who are at risk for preventable diabetes complications. Persons more than 40 years of age should be screened annually. More frequent screening is recommended in individuals with additional risk factors for diabetes including certain races/ethnicities, overweight or obese persons, first-degree relatives with diabetes, history of CVD, hypertension, low HDL-cholesterol or hypertriglyceridemia, women with polycystic ovarian syndrome, physical inactivity, and conditions associated with insulin resistance such as acanthosis nigricans.\n\nWomen who are diagnosed with gestational diabetes mellitus (GDM) should have life-long testing at least every 3 years. For all other patients, testing should begin at age 45 years, and if results are normal, testing should be repeated at a minimum of 3-year intervals.",
+  "section": "Clinical Evaluation",
+  "topics": [
+    "patient assessment",
+    "screening guidelines",
+    "risk factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "family history",
+            "symptom assessment"
+          ],
+          "knowledge": [
+            "diabetes risk factors",
+            "metabolic complications"
+          ],
+          "skills": [
+            "focused history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care screening"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI measurement"
+          ],
+          "knowledge": [
+            "anthropometric standards"
+          ],
+          "skills": [
+            "BMI calculation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "calculation questions",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity screening"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diabetes screening",
+            "cardiovascular assessment"
+          ],
+          "knowledge": [
+            "prediabetes",
+            "metabolic syndrome",
+            "ASCVD risk"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case scenarios",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "metabolic disease screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "vital signs",
+            "cardiovascular exam",
+            "peripheral pulses"
+          ],
+          "knowledge": [
+            "obesity-related physical findings"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "physical exam stations"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "obesity evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "women of reproductive age"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> A.12",
+      "A.3 -> A.12",
+      "A.4 -> A.12"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "physical examination skills",
+      "understanding of metabolic disorders"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "family history",
+            "symptom assessment"
+          ],
+          "knowledge": [
+            "diabetes risk factors",
+            "metabolic complications"
+          ],
+          "skills": [
+            "focused history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ",
+          "physical exam stations"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "vital signs",
+            "cardiovascular exam",
+            "peripheral pulses"
+          ],
+          "knowledge": [
+            "obesity-related physical findings"
+          ],
+          "skills": [
+            "physical examination techniques"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "calculation questions",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI measurement"
+          ],
+          "knowledge": [
+            "anthropometric standards"
+          ],
+          "skills": [
+            "BMI calculation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case scenarios",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "diabetes screening",
+            "cardiovascular assessment"
+          ],
+          "knowledge": [
+            "prediabetes",
+            "metabolic syndrome",
+            "ASCVD risk"
+          ],
+          "skills": [
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

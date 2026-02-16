@@ -1,0 +1,211 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part07",
+  "chunk_index": 0,
+  "content": "REFERENCES\n288. Harrison SA, Neuschwander-Tetri BA: Nonalcoholic fatty liver disease and nonalcoholic steatohepatitis. Clin Liver Dis 2004 8:861-879\n289. Luukkonen PK, Sadevirta S, Zhou Y, et al.: Saturated Fat Is More Metabolically Harmful for the Human Liver Than Unsaturated Fat or Simple Sugars. Diabetes Care 2018\n290. van der Windt DJ, Sud V, Zhang H, et al.: The Effects of Physical Exercise on Fatty Liver Disease.\n291-293. [References on NAFLD prevalence, guidelines and clinical assessment]\n294-295. [References on metabolic dysfunction\u2013associated steatotic liver disease]",
+  "section": "Liver Disease References",
+  "topics": [
+    "NAFLD",
+    "fatty liver disease",
+    "liver metabolism"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessment of NAFLD/NASH"
+          ],
+          "knowledge": [
+            "pathophysiology of fatty liver disease",
+            "relationship between obesity and liver disease",
+            "metabolic complications"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obesity-related liver disease assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of NAFLD/NASH"
+          ],
+          "knowledge": [
+            "metabolic dysfunction\u2013associated steatotic liver disease"
+          ],
+          "skills": [
+            "diagnostic interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity diagnosis"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "dietary intervention"
+          ],
+          "knowledge": [
+            "impact of saturated vs unsaturated fat on liver"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "dietary management of NAFLD"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "exercise prescription"
+          ],
+          "knowledge": [
+            "effects of physical exercise on fatty liver"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "exercise management of NAFLD"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.2",
+      "A.10 -> B.3",
+      "A.12 -> B.2"
+    ],
+    "prerequisites": [
+      "basic understanding of liver physiology",
+      "knowledge of metabolic syndrome",
+      "understanding of obesity complications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessment of NAFLD/NASH"
+          ],
+          "knowledge": [
+            "pathophysiology of fatty liver disease",
+            "relationship between obesity and liver disease",
+            "metabolic complications"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of NAFLD/NASH"
+          ],
+          "knowledge": [
+            "metabolic dysfunction\u2013associated steatotic liver disease"
+          ],
+          "skills": [
+            "diagnostic interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary intervention"
+          ],
+          "knowledge": [
+            "impact of saturated vs unsaturated fat on liver"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "exercise prescription"
+          ],
+          "knowledge": [
+            "effects of physical exercise on fatty liver"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

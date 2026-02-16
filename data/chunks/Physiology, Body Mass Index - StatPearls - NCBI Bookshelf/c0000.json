@@ -1,0 +1,174 @@
+{
+  "doc_id": "Physiology, Body Mass Index - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Body mass index (BMI) is the method of utilizing an adult's height and weight to broadly place them into underweight, normal weight, overweight and obese categories. An individual's BMI is important in the determination of potential future health issues and has been widely used as a factor in the determination of various public health policies.\n\nBMI can be calculated using metric or imperial (US) units:\nMetric units: weight (kilograms) divided by height squared (meters)\nBMI = kg/m\u00b2\nImperial (US) units: weight (pounds) divided by height squared (inches) multiplied by 703\nBMI = 703 (lbs/in\u00b2)\n\nWorld Health Organization Classifications:\nSeverely Underweight: <16 kg/m\u00b2\nUnderweight: 16.0 to 18.4 kg/m\u00b2\nNormal weight: 18.5 to 24.9 kg/m\u00b2\nOverweight: 25.0 to 29.9 kg/m\u00b2\nModerately Obese: 30.0 to 34.9 kg/m\u00b2\nSeverely Obese: 35.0 to 39.9 kg/m\u00b2\nMorbidly Obese: \u226540.0 kg/m\u00b2\n\nCDC Classifications and Asian-Population Criteria are also provided with their specific cutoff points.",
+  "section": "Introduction and Classifications",
+  "topics": [
+    "BMI definition",
+    "calculation methods",
+    "classification systems"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "calculation methods",
+            "classification systems"
+          ],
+          "knowledge": [
+            "BMI formula and units",
+            "WHO classification ranges",
+            "CDC classification system",
+            "Asian population criteria"
+          ],
+          "skills": [
+            "BMI calculation",
+            "anthropometric measurement interpretation",
+            "classification application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation problems",
+            "classification scenarios"
+          ],
+          "cognitive_level": [
+            "Remember",
+            "Apply"
+          ]
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "obesity severity classification"
+          ],
+          "knowledge": [
+            "BMI classification thresholds",
+            "obesity severity categories"
+          ],
+          "skills": [
+            "risk stratification based on BMI"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "risk assessment settings"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "BMI as indirect measure of body composition"
+          ],
+          "skills": [
+            "anthropometric interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "assessment settings"
+      }
+    ],
+    "special_populations": [
+      "adult",
+      "specific ethnic groups (Asian)"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.4 -> A.5",
+      "A.4 -> B.10"
+    ],
+    "prerequisites": [
+      "basic mathematics skills",
+      "understanding of metric and imperial units",
+      "knowledge of anthropometric measurements"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation problems",
+          "classification scenarios"
+        ],
+        "cognitive_level": [
+          "Remember",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "calculation methods",
+            "classification systems"
+          ],
+          "knowledge": [
+            "BMI formula and units",
+            "WHO classification ranges",
+            "CDC classification system",
+            "Asian population criteria"
+          ],
+          "skills": [
+            "BMI calculation",
+            "anthropometric measurement interpretation",
+            "classification application"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "obesity severity classification"
+          ],
+          "knowledge": [
+            "BMI classification thresholds",
+            "obesity severity categories"
+          ],
+          "skills": [
+            "risk stratification based on BMI"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

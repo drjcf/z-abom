@@ -1,0 +1,190 @@
+{
+  "doc_id": "Lipedema - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Classification and Staging\nLipedema is classified into stages and types. Stage 1 represents the normal skin surface over a thick and nodular hypodermis, but pea-sized fat nodules can be palpated. These nodules are fibrosed and enlarged structures in the extracellular matrix and connective tissue surrounding the fat lobule. In this stage, skin appearance is normal and smooth on palpation, but nodules can be felt and are potentially associated with pain or easy bruising.\n\nStage 2 represents uneven skin surface over hypodermal masses. Dimpling of the skin, indentations, and mattress-like patterns on the skin is thickening and contraction of connective tissue over increased fat.\n\nStage 3 represents lobular extrusions of skin, fat, and facia tissue. Inflammation and fibrosis of adipofascia result in loss of elasticity; therefore, blood flow and lymph flow out of lobules are reduced. In this stage, the appearance of both lower extremities can be columnar, visible large folds of skin and fat are palpable due to fibrosis in the tissues and loose connection to the underlying hypodermis.\n\nStage 4 is often classified when lipedema is associated with lymphedema, also called lipo-lymphedema.\n\nTypes of lipedema are classified based on anatomical locations:\nType I: Fat distributed from umbilicus to hips, including pelvis and buttocks\nType II: Fat distribution from pelvis to knees\nType III: From pelvis to ankles with prominent ankle cuff, sparing feet\nType IV: From shoulders to wrists\nType V: From/below knees through ankles, sparing feet",
+  "section": "Classification and Staging",
+  "topics": [
+    "disease staging",
+    "anatomical classification",
+    "clinical presentation"
+  ],
+  "boundary_type": "complete_concept",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical examination",
+            "skin assessment",
+            "tissue evaluation"
+          ],
+          "knowledge": [
+            "lipedema staging characteristics",
+            "tissue texture assessment",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "palpation technique",
+            "visual inspection",
+            "anatomical assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialized obesity care"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "differential diagnosis",
+            "classification"
+          ],
+          "knowledge": [
+            "lipedema staging system",
+            "anatomical distribution types",
+            "distinguishing features from other conditions"
+          ],
+          "skills": [
+            "diagnostic classification",
+            "pattern recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "specialized obesity medicine practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "relationship between lipedema and lymphedema",
+            "progression patterns"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "chronic disease management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.3 -> A.11",
+      "A.11 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic physical examination skills",
+      "knowledge of adipose tissue physiology",
+      "understanding of lymphatic system"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "physical examination",
+            "skin assessment",
+            "tissue evaluation"
+          ],
+          "knowledge": [
+            "lipedema staging characteristics",
+            "tissue texture assessment",
+            "fat distribution patterns"
+          ],
+          "skills": [
+            "palpation technique",
+            "visual inspection",
+            "anatomical assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "differential diagnosis",
+            "classification"
+          ],
+          "knowledge": [
+            "lipedema staging system",
+            "anatomical distribution types",
+            "distinguishing features from other conditions"
+          ],
+          "skills": [
+            "diagnostic classification",
+            "pattern recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "relationship between lipedema and lymphedema",
+            "progression patterns"
+          ],
+          "skills": [
+            "complication recognition"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

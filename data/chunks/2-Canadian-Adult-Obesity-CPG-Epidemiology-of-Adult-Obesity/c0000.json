@@ -1,0 +1,184 @@
+{
+  "doc_id": "2-Canadian-Adult-Obesity-CPG-Epidemiology-of-Adult-Obesity",
+  "chunk_index": 0,
+  "content": "KEY MESSAGES FOR POLICY MAKERS AND HEALTHCARE PROVIDERS IN CANADA\n\n\u2022 Obesity is a complex chronic disease in which abnormal or excess body fat (adiposity) impairs health, increases the risk of long-term medical complications and reduces lifespan.\n\u2022 Obesity increases the risk of serious chronic illnesses such as heart disease, cancer, stroke, diabetes and non-alcoholic fatty liver disease, among others.\n\u2022 Obesity impairs an individual's health-related quality of life and reduces life expectancy.\n\u2022 In Canada, the prevalence of obesity in adults rose dramatically, increasing three-fold since 1985.\n\u2022 Obesity, defined as a BMI \u2265 30 kg/m2, affected 26.4% or 8.3 million Canadian adults in 2016.\n\u2022 Severe obesity (BMI \u2265 35 kg/m2), the fastest growing obesity subgroup, increased disproportionately over this same period. Since 1985, severe obesity increased 455% and affected an estimated 1.9 million Canadian adults in 2016.",
+  "section": "Key Messages",
+  "topics": [
+    "obesity definition",
+    "health impacts",
+    "prevalence trends"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity definition",
+            "BMI classifications",
+            "complications of obesity",
+            "epidemiology",
+            "disease progression"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "population health and individual assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "comorbid conditions",
+            "chronic disease associations"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "chronic disease management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.2",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "public health impact",
+            "epidemiological trends",
+            "healthcare policy implications"
+          ],
+          "skills": [
+            "advocacy"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "public health policy"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "A.10 -> C.2"
+    ],
+    "prerequisites": [
+      "understanding of BMI calculation",
+      "basic epidemiology concepts",
+      "chronic disease knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity definition",
+            "BMI classifications",
+            "complications of obesity",
+            "epidemiology",
+            "disease progression"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "comorbid conditions",
+            "chronic disease associations"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "public health impact",
+            "epidemiological trends",
+            "healthcare policy implications"
+          ],
+          "skills": [
+            "advocacy"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

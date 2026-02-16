@@ -1,0 +1,202 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part06",
+  "chunk_index": 3,
+  "content": "BARIATRIC SURGERY: LATE COMPLICATIONS (>30 Days)\n\nGastro-Gastric Fistula (RNY):\n\u2022 Increases food capacity and absorption\n\u2022 May cause suboptimal weight loss/regain\n\u2022 Non-healing ulcer may indicate fistula\n\nBand Erosion (LAGB):\n\u2022 Symptoms: loss of restriction, possible infection/pain/fever\n\u2022 Diagnosis via EGD\n\u2022 Requires surgical removal\n\nIncisional Hernias:\n\u2022 More common with open procedures\n\u2022 May need imaging (CT/US) for diagnosis\n\u2022 Repair usually delayed until weight loss complete\n\nInternal Hernias (RNY/BPD-DS):\n\u2022 Intermittent post-prandial pain/emesis\n\u2022 Occurs through mesenteric defects\n\u2022 Surgical emergency if acute\n\u2022 May need diagnostic laparoscopy\n\nSleeve/Pouch Dilation:\n\u2022 Long-term stomach expansion\n\u2022 Can cause weight regain\n\u2022 Treated with endoscopic reduction",
+  "section": "Late Complications",
+  "topics": [
+    "fistula",
+    "band erosion",
+    "hernias",
+    "pouch dilation"
+  ],
+  "boundary_type": "complication_timing",
+  "context_needed": [
+    "surgery types",
+    "normal anatomy"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complications identification",
+            "surgical referral"
+          ],
+          "knowledge": [
+            "late bariatric surgery complications",
+            "procedure-specific complications",
+            "surgical anatomy"
+          ],
+          "skills": [
+            "surgical complication recognition",
+            "referral timing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnosis",
+            "management",
+            "emergency recognition"
+          ],
+          "knowledge": [
+            "fistula formation",
+            "band complications",
+            "hernia types",
+            "anatomical changes",
+            "pouch dilation"
+          ],
+          "skills": [
+            "complication management",
+            "emergency triage"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "long-term bariatric follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.7",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "imaging selection",
+            "interpretation"
+          ],
+          "knowledge": [
+            "CT/US for hernias",
+            "EGD findings"
+          ],
+          "skills": [
+            "appropriate imaging ordering"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "imaging interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.8 -> A.7",
+      "B.8 -> B.10"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "radiologic interpretation skills",
+      "emergency medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "complications identification",
+            "surgical referral"
+          ],
+          "knowledge": [
+            "late bariatric surgery complications",
+            "procedure-specific complications",
+            "surgical anatomy"
+          ],
+          "skills": [
+            "surgical complication recognition",
+            "referral timing"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case vignette",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "diagnosis",
+            "management",
+            "emergency recognition"
+          ],
+          "knowledge": [
+            "fistula formation",
+            "band complications",
+            "hernia types",
+            "anatomical changes",
+            "pouch dilation"
+          ],
+          "skills": [
+            "complication management",
+            "emergency triage"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "imaging interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "imaging selection",
+            "interpretation"
+          ],
+          "knowledge": [
+            "CT/US for hernias",
+            "EGD findings"
+          ],
+          "skills": [
+            "appropriate imaging ordering"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

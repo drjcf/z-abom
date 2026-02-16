@@ -1,0 +1,230 @@
+{
+  "doc_id": "Prader-Willi Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nPrader-Willi Syndrome\n\nContinuing Education Activity\nPrader-Willi syndrome (PWS) is a rare, multisystem genetic disorder caused by the loss of paternally expressed genes on chromosome 15q11.2\u2013q13. The condition presents in infancy with severe hypotonia and feeding difficulties and later progresses to hyperphagia, developmental delays, and morbid obesity. Children with PWS often display characteristic physical features, such as a narrow bifrontal diameter, almond-shaped eyes, strabismus, and small hands and feet. Hypothalamic dysfunction contributes to a range of endocrine abnormalities, including growth hormone deficiency, hypogonadism, central adrenal insufficiency, and hypothyroidism. As a result, individuals with PWS are at high risk for complications such as short stature, reduced bone density, and type 2 diabetes.",
+  "section": "Introduction",
+  "topics": [
+    "definition",
+    "clinical presentation",
+    "endocrine abnormalities"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "endocrine assessment"
+          ],
+          "knowledge": [
+            "genetic causes of obesity",
+            "PWS pathophysiology",
+            "chromosomal abnormalities"
+          ],
+          "skills": [
+            "recognizing genetic syndromes",
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric specialty care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "endocrine evaluation",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "endocrine abnormalities",
+            "growth hormone deficiency",
+            "hypothyroidism"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric endocrinology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "developmental assessment",
+            "life course management"
+          ],
+          "knowledge": [
+            "progression from infancy to childhood",
+            "developmental delays"
+          ],
+          "skills": [
+            "age-appropriate care planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "developmental progression vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric chronic care"
+      },
+      {
+        "task_id": "A.3",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical examination"
+          ],
+          "knowledge": [
+            "characteristic features",
+            "dysmorphology"
+          ],
+          "skills": [
+            "recognition of syndromic features"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "physical finding recognition"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "pediatric assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> A.13",
+      "A.3 -> A.11"
+    ],
+    "prerequisites": [
+      "genetics knowledge",
+      "endocrinology basics",
+      "pediatric development",
+      "physical examination skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "endocrine assessment"
+          ],
+          "knowledge": [
+            "genetic causes of obesity",
+            "PWS pathophysiology",
+            "chromosomal abnormalities"
+          ],
+          "skills": [
+            "recognizing genetic syndromes",
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "endocrine evaluation",
+            "complication assessment"
+          ],
+          "knowledge": [
+            "endocrine abnormalities",
+            "growth hormone deficiency",
+            "hypothyroidism"
+          ],
+          "skills": [
+            "identifying comorbidities"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "developmental progression vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "developmental assessment",
+            "life course management"
+          ],
+          "knowledge": [
+            "progression from infancy to childhood",
+            "developmental delays"
+          ],
+          "skills": [
+            "age-appropriate care planning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "physical finding recognition"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "physical examination"
+          ],
+          "knowledge": [
+            "characteristic features",
+            "dysmorphology"
+          ],
+          "skills": [
+            "recognition of syndromic features"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

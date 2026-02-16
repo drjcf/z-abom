@@ -1,0 +1,184 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Pathophysiology\nIn healthy individuals, levels of glucose in the circulation are strictly regulated. The exit and entry of glucose are predominantly regulated by insulin and glucagon respectively. During an overnight fast of 10 to 14 hours, glucose is produced primarily in the liver by glycogenolysis and gluconeogenesis. This is known as endogenous glucose production (EGP) and is directly related to both fat-free mass and fasting plasma glucose (FPG) concentration. In the postprandial state, EGP is suppressed by an increase in insulin concentration and a decrease in glucagon levels.\n\nIFG and IGT are insulin resistance conditions with associated beta cell dysfunction. Initially, there is a compensatory increase in insulin secretion which maintains glucose levels in normal range. As the condition progresses, beta cells change, and the insulin secretion is unable to maintain glucose homeostasis, producing glucose intolerance. Under normal physiological conditions, postprandial insulin release is not in steady state but pulsatile. This pattern of pulsatile secretion is blunted in individuals with glucose intolerance.\n\nThe two subsets of glucose intolerance, IFG and IGT differ in the site of insulin resistance as well as the pattern of insulin secretion. IFG is characterized predominantly by hepatic insulin resistance and normal muscle insulin sensitivity. People with IFG show a defect in early phase insulin secretory response to glucose. IGT is mainly associated with muscle insulin resistance. In addition to the defective early-phase insulin-secretory response, IGT also shows a severe deficit in late-phase insulin secretion.",
+  "section": "Pathophysiology",
+  "topics": [
+    "glucose regulation",
+    "insulin resistance",
+    "beta cell dysfunction"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology of glucose regulation"
+          ],
+          "knowledge": [
+            "normal glucose homeostasis",
+            "insulin resistance mechanisms",
+            "beta cell dysfunction",
+            "IFG vs IGT differences"
+          ],
+          "skills": [
+            "differentiating metabolic disorders",
+            "understanding pathophysiology"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "metabolic assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic complication assessment"
+          ],
+          "knowledge": [
+            "glucose metabolism disorders",
+            "insulin resistance patterns"
+          ],
+          "skills": [
+            "identifying metabolic complications",
+            "understanding disease progression"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "comorbidity evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "glucose metabolism markers",
+            "insulin levels interpretation"
+          ],
+          "skills": [
+            "interpreting metabolic tests"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "laboratory interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.11",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of metabolism",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiology of glucose regulation"
+          ],
+          "knowledge": [
+            "normal glucose homeostasis",
+            "insulin resistance mechanisms",
+            "beta cell dysfunction",
+            "IFG vs IGT differences"
+          ],
+          "skills": [
+            "differentiating metabolic disorders",
+            "understanding pathophysiology"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "metabolic complication assessment"
+          ],
+          "knowledge": [
+            "glucose metabolism disorders",
+            "insulin resistance patterns"
+          ],
+          "skills": [
+            "identifying metabolic complications",
+            "understanding disease progression"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "laboratory interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "glucose metabolism markers",
+            "insulin levels interpretation"
+          ],
+          "skills": [
+            "interpreting metabolic tests"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

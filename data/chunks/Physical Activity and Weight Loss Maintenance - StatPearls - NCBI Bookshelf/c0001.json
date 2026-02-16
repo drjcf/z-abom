@@ -1,0 +1,216 @@
+{
+  "doc_id": "Physical Activity and Weight Loss Maintenance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Weight change depends on the balance between energy intake and energy expenditure, though this relationship is non-linear and involves many variables such as body mass composition, energy partition, and energy storage. Variables such as baseline metabolism, cardiovascular fitness, lean muscle mass, and body mass all modify energy expenditure associated with PA. The physiologic response to weight loss strategies is an attempt to maintain body weight. Attempts to lose weight through calorie restriction or increased PA trigger responses such as increased appetite and metabolic adaption to minimize net energy loss.\n\nWeight change in patients with obesity is complex and multifactorial. Weight loss itself decreases the energy required to perform equivalent PA activities. Negative feedback circuits influence food intake by increasing appetite and decreasing satiety. Behavioral and psychological influences are extremely important when treating patients.\n\nWeight loss is the primary treatment for obesity. While some improvement in cardiovascular risk has been demonstrated with a weight loss of 2 to 3%, clinical guidelines recommend a weight loss of 5% to 10% over 6 months to produce significant improvements in cardiovascular risk factors. However, maintenance of weight loss has traditionally been extremely difficult. Studies from 1959 to 2005 have shown very low success rates in maintaining weight loss, with up to 80% of patients failing to maintain weight loss after 1 year.",
+  "section": "Physiological Principles",
+  "topics": [
+    "energy balance",
+    "weight loss physiology",
+    "maintenance challenges"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [
+    "basic obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "energy balance principles",
+            "physiologic adaptations to weight loss",
+            "metabolic factors in weight regulation"
+          ],
+          "skills": [
+            "understanding complex weight regulation mechanisms",
+            "identifying physiologic barriers to weight loss"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "understanding pathophysiology of obesity"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "impact of PA on energy expenditure",
+            "relationship between weight and exercise efficiency",
+            "variables affecting exercise response"
+          ],
+          "skills": [
+            "understanding exercise physiology",
+            "counseling on PA barriers"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "exercise counseling"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.85,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "weight loss goals",
+            "success rates",
+            "long-term outcomes",
+            "monitoring requirements"
+          ],
+          "skills": [
+            "setting appropriate weight loss targets",
+            "monitoring progress",
+            "managing expectations"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "long-term obesity management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "behavioral aspects of weight management",
+            "psychological influences"
+          ],
+          "skills": [
+            "identifying behavioral barriers",
+            "addressing psychological factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral counseling"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.3",
+      "B.3 -> B.4",
+      "B.4 -> B.10",
+      "A.11 -> B.10"
+    ],
+    "prerequisites": [
+      "basic physiology knowledge",
+      "understanding of energy metabolism",
+      "behavioral medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "energy balance principles",
+            "physiologic adaptations to weight loss",
+            "metabolic factors in weight regulation"
+          ],
+          "skills": [
+            "understanding complex weight regulation mechanisms",
+            "identifying physiologic barriers to weight loss"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "impact of PA on energy expenditure",
+            "relationship between weight and exercise efficiency",
+            "variables affecting exercise response"
+          ],
+          "skills": [
+            "understanding exercise physiology",
+            "counseling on PA barriers"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "knowledge": [
+            "weight loss goals",
+            "success rates",
+            "long-term outcomes",
+            "monitoring requirements"
+          ],
+          "skills": [
+            "setting appropriate weight loss targets",
+            "monitoring progress",
+            "managing expectations"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "behavioral aspects of weight management",
+            "psychological influences"
+          ],
+          "skills": [
+            "identifying behavioral barriers",
+            "addressing psychological factors"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

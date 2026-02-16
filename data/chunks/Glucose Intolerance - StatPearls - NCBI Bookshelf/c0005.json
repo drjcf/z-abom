@@ -1,0 +1,151 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Diagnosis\nThree types of blood tests can diagnose GI:\n\nFasting plasma glucose (FPG):\nThe blood sample is taken after an 8 hour overnight fast. As per ADA, FPG levels between 100 and 125 mg/dL (5.6 to 6.9 mmol/L) are diagnostic of IFG. Several organizations, including World Health Organization (WHO), diagnose IFG at FPG between 110 and 125 mg/dl (6.1 and 6.9 mmol/L). The diagnosis of diabetes requires FPG greater than or equal to 126 mg/dl. FPG is fast and easy to perform and an established standard but has a high day to day variability.\n\nTwo-Hour Oral Glucose Tolerance Test (GTT):\nIn this test, plasma glucose level is measured before and 2 hours after ingestion of 75 gm of glucose. IGT is diagnosed if plasma glucose (PG) level in the 2-hour sample is between 140 to 199 mg/dL (7.8 to 11.0 mmol/L). DM is diagnosed if the PG is greater than or equal to 200 mg/dl. It is also a standard test but is inconvenient and more costly than FPG and has major variability issues. Patients need to consume a diet with at least 150 g per day of carbohydrates for 3 to 5 days and not take any medications that can impact glucose tolerance.\n\nGlycated Hemoglobin (A1C):\nThis test measures average blood glucose levels over the past 2-3 months. A1C levels between 5.7% and 6.4% indicate increased risk for diabetes, while levels of 6.5% or higher indicate diabetes.",
+  "section": "Diagnostic Tests",
+  "topics": [
+    "diagnostic criteria",
+    "blood tests",
+    "laboratory values"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "ordering glucose tests",
+            "interpreting glucose test results",
+            "understanding diagnostic criteria"
+          ],
+          "knowledge": [
+            "FPG test parameters and interpretation",
+            "GTT methodology and criteria",
+            "A1C testing and diagnostic thresholds",
+            "test limitations and variability"
+          ],
+          "skills": [
+            "selecting appropriate diagnostic tests",
+            "interpreting laboratory results",
+            "applying diagnostic criteria"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes",
+            "laboratory interpretation questions"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "diabetes screening and diagnosis"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosing diabetes/prediabetes",
+            "identifying metabolic complications"
+          ],
+          "knowledge": [
+            "diagnostic criteria for diabetes",
+            "prediabetes classification",
+            "metabolic testing protocols"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "test selection and interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios",
+            "diagnostic criteria application"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "metabolic disease assessment"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> B.8",
+      "A.12 -> B.9"
+    ],
+    "prerequisites": [
+      "understanding of glucose metabolism",
+      "laboratory medicine principles",
+      "diagnostic criteria interpretation"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes",
+          "laboratory interpretation questions"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "ordering glucose tests",
+            "interpreting glucose test results",
+            "understanding diagnostic criteria"
+          ],
+          "knowledge": [
+            "FPG test parameters and interpretation",
+            "GTT methodology and criteria",
+            "A1C testing and diagnostic thresholds",
+            "test limitations and variability"
+          ],
+          "skills": [
+            "selecting appropriate diagnostic tests",
+            "interpreting laboratory results",
+            "applying diagnostic criteria"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based scenarios",
+          "diagnostic criteria application"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosing diabetes/prediabetes",
+            "identifying metabolic complications"
+          ],
+          "knowledge": [
+            "diagnostic criteria for diabetes",
+            "prediabetes classification",
+            "metabolic testing protocols"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "test selection and interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

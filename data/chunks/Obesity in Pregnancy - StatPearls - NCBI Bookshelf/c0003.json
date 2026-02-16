@@ -1,0 +1,168 @@
+{
+  "doc_id": "Obesity in Pregnancy - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Fetal and Neonatal Complications\nObesity in pregnancy is associated with fetal and neonatal complications. No one unifying mechanism is responsible for the adverse outcomes associated with maternal obesity, but increased insulin resistance, inflammation, and oxidative stress associated with obesity can take part in early placental and fetal dysfunction. Studies have shown that obese women had an increased incidence of miscarriage and stillbirth compared to women with normal weight.\n\nIt has also been shown there is a several-fold increased incidence of congenital anomalies such as spina bifida, omphalocele, and cardiac defects in obese pregnant women. Whereas neural tube defects are often prevented with folic acid supplementation for conditions unrelated to obesity, neural tube defects persisted in obese women despite consuming a diet fortified with folic acid.\n\nMacrosomia, or large for gestational age (LGA), is another neonatal complication associated with obesity in pregnancy and increases the risk for operative delivery, poor delivery outcomes, and maternal and infant traumatic injuries. Macrosomia is associated with maternal complications such as protracted or arrest of labor, uterine rupture, genital tract lacerations, and/or postpartum hemorrhage. Neonates that are LGA have an increased risk of shoulder dystocia, clavicular fractures, brachial plexus injuries, and nerve palsies.",
+  "section": "Fetal and Neonatal Complications",
+  "topics": [
+    "fetal complications",
+    "birth defects",
+    "macrosomia"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of obesity"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "pregnancy-related complications",
+            "fetal risks",
+            "neonatal complications"
+          ],
+          "skills": [
+            "recognizing obesity-related pregnancy complications",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "obstetric care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "maternal complications",
+            "delivery complications",
+            "mechanisms of obesity-related complications"
+          ],
+          "skills": [
+            "identifying complications",
+            "risk management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "high-risk obstetrics"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.11",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "pregnancy-specific considerations",
+            "developmental impacts"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "reproductive health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "reproductive-age women",
+      "pregnant women",
+      "neonates"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "B.8 -> B.11",
+      "A.10 -> B.11"
+    ],
+    "prerequisites": [
+      "basic obstetric knowledge",
+      "understanding of fetal development",
+      "knowledge of pregnancy complications"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "pregnancy-related complications",
+            "fetal risks",
+            "neonatal complications"
+          ],
+          "skills": [
+            "recognizing obesity-related pregnancy complications",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "maternal complications",
+            "delivery complications",
+            "mechanisms of obesity-related complications"
+          ],
+          "skills": [
+            "identifying complications",
+            "risk management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.11",
+        "question_types": [
+          "case-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "pregnancy-specific considerations",
+            "developmental impacts"
+          ],
+          "skills": [
+            "life course management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 220
+  }
+}

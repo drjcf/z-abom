@@ -1,0 +1,167 @@
+{
+  "doc_id": "Biochemistry, Adiponectin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nBiochemistry, Adiponectin\n\nAuthors and Affiliations:\nNeeraj Ramakrishnan - California Northstate University\nKyle Auger - Lake Erie College of Osteopathic Medicine, Bradenton\nNader Rahimi - Boston University Medical Campus, Boston, MA\nIshwarlal Jialal - VA MEDICAL CENTER, MATHER, CA\n\nIntroduction\nAdiponectin (also known as AdipoQ or ACRP30) is a 244 amino acid monomer adipokine with a molecular weight of approximately 26 kDa. Adiponectin is the most abundant peptide hormone secreted by white adipocytes. It has become a widely accepted biomarker for obesity-related diseases such as metabolic syndrome, Type 2 Diabetes mellitus, and atherosclerotic cardiovascular disease (ASCVD). Adiponectin is present at high concentrations in plasma (3\u201330 \u03bcg/ml), accounting for up to 0.05% of total serum protein.",
+  "section": "Introduction",
+  "topics": [
+    "adiponectin basics",
+    "biomarker role"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "adiponectin biomarker basics",
+            "normal plasma ranges",
+            "relationship to obesity-related diseases"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "biomarker assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge, Comprehension"
+        },
+        "clinical_context": "laboratory medicine, endocrinology"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity biomarkers",
+            "metabolic syndrome indicators",
+            "cardiovascular disease markers"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication screening"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply, Analyze"
+        },
+        "clinical_context": "obesity medicine, cardiology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "relationship between adiponectin and T2DM",
+            "metabolic syndrome markers",
+            "ASCVD risk factors"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "comorbidity identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "endocrinology, cardiology"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.10",
+      "A.10 -> A.12",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "endocrinology fundamentals",
+      "cardiovascular disease knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Knowledge, Comprehension",
+        "focus": {
+          "knowledge": [
+            "adiponectin biomarker basics",
+            "normal plasma ranges",
+            "relationship to obesity-related diseases"
+          ],
+          "skills": [
+            "laboratory test interpretation",
+            "biomarker assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply, Analyze",
+        "focus": {
+          "knowledge": [
+            "obesity biomarkers",
+            "metabolic syndrome indicators",
+            "cardiovascular disease markers"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication screening"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "relationship between adiponectin and T2DM",
+            "metabolic syndrome markers",
+            "ASCVD risk factors"
+          ],
+          "skills": [
+            "diagnostic assessment",
+            "comorbidity identification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

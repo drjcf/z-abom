@@ -1,0 +1,134 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part01",
+  "chunk_index": 0,
+  "content": "Primary Contributors:\nSuzanne E. Cuda, MD, FAAP, MFOMA, DABOM\nValerie O'Hara, DO, FAAP, FOMA, DABOM\nNancy T. Browne, MS, PPCNP-BC, FAANP, FOMA, FAAN\nMarisa Censani, MD, FOMA, DABOM\nRoohi Kharofa, MD, MPH, FAAP, DABOM\nRushika Conroy, MD, MS\nJennifer Paisley, MD, FAAP, FOMA, DABOM\nAllen F. Browne, MD, FACS, FAAP, FOMA, DABOM\nAllen M. Damian, MD, FAAP, DABOM\n\nClinical Education Reviewers:\nNicholas Pennings, DO, DABOM, MFOMA, FACOFP, FAAFP\nKirsten Frederikson, MD, MS, FACP, FOMA, DABOM\n\nOMA Staff Reviewers:\nJoan Hablutzel, Jennifer Johnson, Jessica Oliver, Kathryn Rudzinski\n\nDisclosures: [All disclosures listed]",
+  "section": "Front Matter",
+  "topics": [
+    "contributors",
+    "reviewers",
+    "disclosures"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 1.0,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "multidisciplinary collaboration",
+            "team composition"
+          ],
+          "knowledge": [
+            "roles of different specialists",
+            "collaborative care models"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "clinical expertise integration",
+            "evidence review"
+          ],
+          "knowledge": [
+            "clinical guidelines",
+            "expert consensus"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence application"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "academic and clinical practice"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "C.1 -> C.2",
+      "C.1 -> C.5"
+    ],
+    "prerequisites": [
+      "understanding of clinical practice guidelines",
+      "knowledge of multidisciplinary care models",
+      "professional communication skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "multidisciplinary collaboration",
+            "team composition"
+          ],
+          "knowledge": [
+            "roles of different specialists",
+            "collaborative care models"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "team coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "clinical expertise integration",
+            "evidence review"
+          ],
+          "knowledge": [
+            "clinical guidelines",
+            "expert consensus"
+          ],
+          "skills": [
+            "critical appraisal",
+            "evidence application"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part04",
+  "chunk_index": 0,
+  "content": "INTERVIEWING TECHNIQUES\nTakeaway Messages:\n1. Motivational interviewing is a collaborative patient-centered, goal-directed counseling approach intended to guide people toward positive behavior change, based on the patient's own motivations and commitment to change. In the context of obesity medicine, identifying and facilitating the patient's goals for achieving a healthier body weight and composition.\n2. Stages of change include pre-contemplation, contemplation, preparation, action, maintenance, and relapse.\n3. The spirit of motivational interviewing includes a patient relationship that involves partnership, evocation, acceptance, compassion. Motivational interviewing builds on a language of new direction by focusing on change talk over sustain talk.\n4. Motivational interviewing applies four processes in the patient encounter including engaging, focusing, evoking, and planning by utilizing OARS (open-ended questions, af\ufb01rmations, re\ufb02ections, and summaries)\n5. The 5A's model of behavior change include Ask, Assess, Advise, Agree, and Arrange/Assist.",
+  "section": "Introduction",
+  "topics": [
+    "motivational interviewing",
+    "behavior change models"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "shared decision making",
+            "motivational interviewing",
+            "stages of change assessment"
+          ],
+          "knowledge": [
+            "motivational interviewing principles",
+            "stages of change model",
+            "5A's behavior change model",
+            "OARS technique"
+          ],
+          "skills": [
+            "patient engagement",
+            "collaborative goal setting",
+            "behavior change facilitation",
+            "motivational interviewing"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette",
+            "case-based"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "all clinical settings where obesity care is delivered"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "behavioral assessment",
+            "intervention planning"
+          ],
+          "knowledge": [
+            "behavior change models",
+            "motivational techniques",
+            "patient-centered counseling"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "change talk facilitation",
+            "goal setting"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "case-based"
+          ],
+          "cognitive_level": [
+            "Apply",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "behavioral counseling sessions"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "collaborative care"
+          ],
+          "knowledge": [
+            "team-based approaches to behavior change"
+          ],
+          "skills": [
+            "interprofessional communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Understand"
+          ]
+        },
+        "clinical_context": "multidisciplinary obesity care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "B.1 -> B.4",
+      "B.1 -> B.10",
+      "B.4 -> B.2",
+      "B.4 -> B.3"
+    ],
+    "prerequisites": [
+      "basic communication skills",
+      "understanding of behavior change theory",
+      "clinical interviewing fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "MCQ",
+          "vignette",
+          "case-based"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "shared decision making",
+            "motivational interviewing",
+            "stages of change assessment"
+          ],
+          "knowledge": [
+            "motivational interviewing principles",
+            "stages of change model",
+            "5A's behavior change model",
+            "OARS technique"
+          ],
+          "skills": [
+            "patient engagement",
+            "collaborative goal setting",
+            "behavior change facilitation",
+            "motivational interviewing"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "case-based"
+        ],
+        "cognitive_level": [
+          "Apply",
+          "Evaluate"
+        ],
+        "focus": {
+          "steps": [
+            "behavioral assessment",
+            "intervention planning"
+          ],
+          "knowledge": [
+            "behavior change models",
+            "motivational techniques",
+            "patient-centered counseling"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "change talk facilitation",
+            "goal setting"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Understand"
+        ],
+        "focus": {
+          "steps": [
+            "collaborative care"
+          ],
+          "knowledge": [
+            "team-based approaches to behavior change"
+          ],
+          "skills": [
+            "interprofessional communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

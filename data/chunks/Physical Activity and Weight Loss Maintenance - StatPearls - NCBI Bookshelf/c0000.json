@@ -1,0 +1,207 @@
+{
+  "doc_id": "Physical Activity and Weight Loss Maintenance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "Physical Activity and Weight Loss Maintenance\n\nContinuing Education Activity\nObesity represents a significant and increasing worldwide health problem associated with increased morbidity and mortality, primarily due to an increased risk of cardiovascular disease. Physical activity (PA) and exercise training are commonly used strategies to promote and maintain weight loss in patients with obesity or who are overweight. This is often in combination with calorie restriction, medication, or bariatric surgical intervention.\n\nObjectives:\n- Describe the physiology of weight loss and weight loss maintenance in patients with obesity\n- Outline the clinical evidence for physical activity in weight loss and weight loss maintenance\n- Summarize key patient counseling points when advising physical activity\n- Explain the importance of accurate counseling by the interprofessional team\n\nIntroduction\nObesity is defined as a body mass index (BMI) of >30kg/m2 or >25kg/m2 with obesity-related comorbidity. Obesity is associated with increased morbidity and mortality, primarily through increased risk of cardiovascular disease, hypertension, and diabetes mellitus (DM). Reduced levels of physical activity (PA) are associated with obesity and independently associated with increased cardiovascular disease risk. In general, obesity occurs in response to variable environmental, psychological, and physical factors in genetically susceptible patients.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "obesity definition",
+    "educational objectives",
+    "basic concepts"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.3",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "counseling on physical activity",
+            "exercise prescription"
+          ],
+          "knowledge": [
+            "role of PA in weight loss maintenance",
+            "physiological mechanisms",
+            "evidence-based recommendations"
+          ],
+          "skills": [
+            "patient education",
+            "activity counseling",
+            "exercise prescription"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "outpatient weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.8",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical fitness assessment"
+          ],
+          "knowledge": [
+            "relationship between PA and obesity"
+          ],
+          "skills": [
+            "fitness evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge"
+        },
+        "clinical_context": "initial assessment"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "assess obesity complications"
+          ],
+          "knowledge": [
+            "cardiovascular complications",
+            "relationship to physical inactivity"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "risk stratification"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.5,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based counseling approach"
+          ],
+          "skills": [
+            "collaborative care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.3 -> B.10 (monitoring progress)",
+      "B.3 -> B.4 (behavioral support)",
+      "A.8 -> B.3 (assessment informing prescription)"
+    ],
+    "prerequisites": [
+      "understanding of exercise physiology",
+      "basic counseling skills",
+      "knowledge of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "counseling on physical activity",
+            "exercise prescription"
+          ],
+          "knowledge": [
+            "role of PA in weight loss maintenance",
+            "physiological mechanisms",
+            "evidence-based recommendations"
+          ],
+          "skills": [
+            "patient education",
+            "activity counseling",
+            "exercise prescription"
+          ]
+        }
+      },
+      {
+        "task_id": "A.8",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Knowledge",
+        "focus": {
+          "steps": [
+            "physical fitness assessment"
+          ],
+          "knowledge": [
+            "relationship between PA and obesity"
+          ],
+          "skills": [
+            "fitness evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "assess obesity complications"
+          ],
+          "knowledge": [
+            "cardiovascular complications",
+            "relationship to physical inactivity"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

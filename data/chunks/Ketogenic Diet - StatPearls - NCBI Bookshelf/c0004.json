@@ -1,0 +1,251 @@
+{
+  "doc_id": "Ketogenic Diet - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Adverse Effects and Contraindications:\nThe ketogenic diet's short-term effects (up to 2 years) are well-reported, but long-term health implications remain unclear. Common short-term adverse effects include the 'keto flu' with symptoms such as nausea, vomiting, headache, fatigue, dizziness, insomnia, reduced exercise tolerance, and constipation. These typically resolve within days to weeks. Long-term adverse effects can include hepatic steatosis, hypoproteinemia, hypocitraturia, hypercalciuria, kidney stones, and nutrient deficiencies.\n\nSignificant concerns include:\n- Nutrient deficiencies due to dietary restrictions\n- Digestive issues from high-fat, low-fiber intake\n- Increased risk of kidney stones\n- Potential heart disease risk from high saturated fat content\n- Muscle loss during rapid weight reduction\n- Possible cognitive decline effects\n- Risk of severe hypoglycemia in diabetes patients on medication\n\nThese risks necessitate careful patient screening and monitoring, particularly in those with pre-existing conditions or taking medications that could interact with the metabolic changes induced by the diet.",
+  "section": "Adverse Effects",
+  "topics": [
+    "side effects",
+    "risks",
+    "contraindications"
+  ],
+  "boundary_type": "clinical_concept",
+  "context_needed": [
+    "ketogenic diet basics"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identify complications",
+            "assess risks"
+          ],
+          "knowledge": [
+            "ketogenic diet complications",
+            "metabolic effects",
+            "nutrient deficiencies"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "medical monitoring of diet interventions"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.95,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assess diet safety",
+            "identify contraindications"
+          ],
+          "knowledge": [
+            "ketogenic diet risks",
+            "adverse effects",
+            "contraindications",
+            "nutritional concerns"
+          ],
+          "skills": [
+            "dietary counseling",
+            "risk communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply/Evaluate"
+        },
+        "clinical_context": "dietary intervention planning"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitor complications",
+            "manage adverse effects"
+          ],
+          "knowledge": [
+            "short-term effects",
+            "long-term complications",
+            "keto flu management"
+          ],
+          "skills": [
+            "complication management",
+            "patient monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complication management"
+      },
+      {
+        "task_id": "B.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitor progress",
+            "assess adverse effects"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "follow-up timing",
+            "risk assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "follow-up planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "monitoring scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "ongoing patient monitoring"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "patients with pre-existing conditions",
+      "diabetes patients"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.8",
+      "B.8 -> B.10",
+      "A.12 -> B.2"
+    ],
+    "prerequisites": [
+      "understanding of metabolism",
+      "nutrition knowledge",
+      "medical monitoring skills",
+      "risk assessment competency"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify complications",
+            "assess risks"
+          ],
+          "knowledge": [
+            "ketogenic diet complications",
+            "metabolic effects",
+            "nutrient deficiencies"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply/Evaluate",
+        "focus": {
+          "steps": [
+            "assess diet safety",
+            "identify contraindications"
+          ],
+          "knowledge": [
+            "ketogenic diet risks",
+            "adverse effects",
+            "contraindications",
+            "nutritional concerns"
+          ],
+          "skills": [
+            "dietary counseling",
+            "risk communication"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitor complications",
+            "manage adverse effects"
+          ],
+          "knowledge": [
+            "short-term effects",
+            "long-term complications",
+            "keto flu management"
+          ],
+          "skills": [
+            "complication management",
+            "patient monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "monitoring scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitor progress",
+            "assess adverse effects"
+          ],
+          "knowledge": [
+            "monitoring parameters",
+            "follow-up timing",
+            "risk assessment"
+          ],
+          "skills": [
+            "patient monitoring",
+            "follow-up planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

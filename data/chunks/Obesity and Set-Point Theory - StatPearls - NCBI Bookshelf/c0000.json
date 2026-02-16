@@ -1,0 +1,263 @@
+{
+  "doc_id": "Obesity and Set-Point Theory - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "[Document metadata and authorship info]\n\nContinuing Education Activity\nObesity is a chronic disease with complex pathophysiology contributing to significant morbidity and mortality. Obesity set-point theory explains the concept of homeostatic forces defending a set body weight. The theory describes the compensatory mechanisms that pose challenges to weight loss treatments and the recidivism noted after successful weight loss. The theory also suggests that a person's weight set point is established early in life and remains relatively stable unless altered by specific conditions.\n\nObjectives:\n- Identify the factors that maintain weight set-point homeostasis.\n- Understand the role of obesogens and the obesogenic environment in the modern world.\n- Recognize genetic, surgical, pharmacological, and epigenetic factors that can potentially alter the set point.\n- Apply best practices when counseling patients on holistic management options using an interprofessional team approach.",
+  "section": "Overview",
+  "topics": [
+    "set-point theory",
+    "educational objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology",
+            "set-point mechanisms"
+          ],
+          "knowledge": [
+            "weight regulation",
+            "homeostatic mechanisms",
+            "set-point theory"
+          ],
+          "skills": [
+            "understanding complex obesity causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "obesity pathophysiology assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding barriers",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "obesogenic environment",
+            "weight maintenance challenges"
+          ],
+          "skills": [
+            "patient education",
+            "counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention planning"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pharmacological interventions"
+          ],
+          "knowledge": [
+            "set-point alteration through medication"
+          ],
+          "skills": [
+            "treatment selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medication management"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "surgical modification of set-point"
+          ],
+          "knowledge": [
+            "surgical impact on weight regulation"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "surgical intervention consideration"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based approach"
+          ],
+          "skills": [
+            "coordinated care delivery"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> B.4",
+      "A.11 -> B.5",
+      "A.11 -> B.7",
+      "B.4 -> C.1"
+    ],
+    "prerequisites": [
+      "basic pathophysiology knowledge",
+      "understanding of homeostasis",
+      "familiarity with obesity treatments"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "pathophysiology",
+            "set-point mechanisms"
+          ],
+          "knowledge": [
+            "weight regulation",
+            "homeostatic mechanisms",
+            "set-point theory"
+          ],
+          "skills": [
+            "understanding complex obesity causes"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "understanding barriers",
+            "environmental factors"
+          ],
+          "knowledge": [
+            "obesogenic environment",
+            "weight maintenance challenges"
+          ],
+          "skills": [
+            "patient education",
+            "counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "pharmacological interventions"
+          ],
+          "knowledge": [
+            "set-point alteration through medication"
+          ],
+          "skills": [
+            "treatment selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "surgical modification of set-point"
+          ],
+          "knowledge": [
+            "surgical impact on weight regulation"
+          ],
+          "skills": [
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "team-based approach"
+          ],
+          "skills": [
+            "coordinated care delivery"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

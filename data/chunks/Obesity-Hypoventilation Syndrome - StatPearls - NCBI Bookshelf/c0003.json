@@ -1,0 +1,189 @@
+{
+  "doc_id": "Obesity-Hypoventilation Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Epidemiology\nMore than one-third of the current population in the United States is considered \"obese.\" As obesity rates continue to rise, the prevalence of OHS is also expected to increase. The prevalence of morbid obesity (BMI \u226540 kg/m2) is 8% among adults in the United States. Likewise, the prevalence of extreme obesity (BMI >50 kg/m2) has increased 10-fold between 2000 and 2005 and continues to rise. The prevalence of OHS among individuals with OSA is estimated to be between 20% and 30%. In a study of hospitalized patients with a BMI over 35 kg/m2, the prevalence of OHS was found to be 31%. The prevalence of obesity varies by gender, ethnicity, education level, and age, with the highest prevalence rates observed among women, non-Hispanic Black individuals, those with lower educational background, and adults aged 40 to 59. In addition, OHS is known to occur at a lower BMI threshold in Asian populations.",
+  "section": "Epidemiology",
+  "topics": [
+    "prevalence",
+    "demographic factors",
+    "risk populations"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of OHS"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "epidemiological assessment",
+            "population risk stratification"
+          ],
+          "knowledge": [
+            "obesity prevalence statistics",
+            "BMI thresholds",
+            "demographic risk factors",
+            "OHS prevalence"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "statistical interpretation"
+          ],
+          "cognitive_level": "Knowledge, Analysis"
+        },
+        "clinical_context": "population health assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "OHS as complication",
+            "relationship between obesity and OSA"
+          ],
+          "skills": [
+            "recognizing obesity complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty care, sleep medicine"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "demographic considerations"
+          ],
+          "knowledge": [
+            "age-related prevalence",
+            "ethnic variations",
+            "gender differences"
+          ],
+          "skills": [
+            "demographic risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "ethnic minorities",
+      "Asian populations",
+      "middle-aged adults (40-59)"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12 (complications)",
+      "A.10 -> A.13 (demographics)",
+      "A.12 -> B.8 (managing complications)"
+    ],
+    "prerequisites": [
+      "basic epidemiology knowledge",
+      "understanding of BMI classification",
+      "demographic analysis skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "statistical interpretation"
+        ],
+        "cognitive_level": "Knowledge, Analysis",
+        "focus": {
+          "steps": [
+            "epidemiological assessment",
+            "population risk stratification"
+          ],
+          "knowledge": [
+            "obesity prevalence statistics",
+            "BMI thresholds",
+            "demographic risk factors",
+            "OHS prevalence"
+          ],
+          "skills": [
+            "interpreting epidemiological data",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "OHS as complication",
+            "relationship between obesity and OSA"
+          ],
+          "skills": [
+            "recognizing obesity complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "demographic considerations"
+          ],
+          "knowledge": [
+            "age-related prevalence",
+            "ethnic variations",
+            "gender differences"
+          ],
+          "skills": [
+            "demographic risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "doc_id": "Insulin Resistance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nInsulin Resistance\n\nContinuing Education Activity\nInsulin resistance, identified as an impaired biologic response to insulin stimulation of target tissues, primarily involves liver, muscle, and adipose tissue. Insulin resistance impairs glucose disposal, resulting in a compensatory increase in beta-cell insulin production and hyperinsulinemia. The metabolic consequences of insulin resistance can result in hyperglycemia, hypertension, dyslipidemia, hyperuricemia, elevated inflammatory markers, endothelial dysfunction, and a prothrombotic state. The predominant consequence of insulin resistance is type 2 diabetes(T2D). Insulin resistance is thought to precede the development of T2D by 10 to 15 years. Lifestyle modifications should be the primary focus when treating insulin resistance. Nutritional intervention with calorie reduction and avoidance of carbohydrates that stimulate excessive insulin demand is a cornerstone of treatment. Physical activity helps to increase energy expenditure and improve skeletal muscle insulin sensitivity.\n\nObjectives:\nArticulate the acquired and genetic causes of insulin resistance.\nExplain the pathophysiology of insulin resistance.\nSummarize the 3 arms in the management of insulin resistance.\nApply effective processes to improve care coordination among interprofessional team members to improve outcomes and reduce complications for patients with insulin resistance.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "insulin resistance definition",
+    "basic pathophysiology",
+    "learning objectives"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "pathophysiology",
+            "diagnosis",
+            "complications"
+          ],
+          "knowledge": [
+            "insulin resistance mechanism",
+            "metabolic consequences",
+            "relationship to T2D",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "metabolic assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "endocrine/metabolic clinic"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutritional intervention"
+          ],
+          "knowledge": [
+            "calorie reduction",
+            "carbohydrate modification"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutrition counseling"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical activity recommendations"
+          ],
+          "knowledge": [
+            "exercise effects on insulin sensitivity",
+            "skeletal muscle adaptation"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "exercise prescription"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.5,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory evaluation"
+          ],
+          "knowledge": [
+            "hyperglycemia",
+            "dyslipidemia",
+            "inflammatory markers"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.2",
+      "A.12 -> B.3",
+      "A.6 -> A.12"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "understanding of metabolism",
+      "laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiology",
+            "diagnosis",
+            "complications"
+          ],
+          "knowledge": [
+            "insulin resistance mechanism",
+            "metabolic consequences",
+            "relationship to T2D",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "metabolic assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutritional intervention"
+          ],
+          "knowledge": [
+            "calorie reduction",
+            "carbohydrate modification"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical activity recommendations"
+          ],
+          "knowledge": [
+            "exercise effects on insulin sensitivity",
+            "skeletal muscle adaptation"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

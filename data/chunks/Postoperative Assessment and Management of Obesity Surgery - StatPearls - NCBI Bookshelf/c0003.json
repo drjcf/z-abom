@@ -1,0 +1,164 @@
+{
+  "doc_id": "Postoperative Assessment and Management of Obesity Surgery - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Equipment and Surgical Preparation\nRobotic surgery equipment includes:\n- 3D camera\n- Robotic-controlled arms\n- Various surgical instruments\n\nLaparoscopic RYGB equipment:\n- Orogastric tube\n- Nathanson liver retractor\n- Access tools (scalpel, retractors, clips)\n- 30-degree laparoscope with light source\n- Gas insufflation equipment\n- Various trocars and ports\n- Bowel-safe graspers\n- Ultrasonic dissector\n- Electrocautery equipment\n- Suction irrigator\n- Clips and staplers\n\nPreoperative Preparation (3 weeks before surgery):\n- Reduced caloric intake\n- Increased protein intake (60+ grams daily)\n- Healthy fat consumption\n- Adequate hydration\n- Daily caloric goal: 800-1200 calories\n\nTreatment approaches can be divided into surgical and conservative methods, with emphasis on behavioral modification and physical activity increases.",
+  "section": "Surgical Planning",
+  "topics": [
+    "surgical equipment",
+    "preoperative preparation"
+  ],
+  "boundary_type": "procedure_steps",
+  "context_needed": [
+    "surgical indications"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical equipment preparation",
+            "preoperative protocols"
+          ],
+          "knowledge": [
+            "robotic surgery equipment",
+            "laparoscopic RYGB instruments",
+            "preoperative dietary requirements"
+          ],
+          "skills": [
+            "surgical equipment selection",
+            "preoperative planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "equipment identification"
+          ],
+          "cognitive_level": "Remember, Apply"
+        },
+        "clinical_context": "bariatric surgery setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "preoperative nutrition planning"
+          ],
+          "knowledge": [
+            "caloric restrictions",
+            "protein requirements",
+            "dietary composition"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation problems"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "preoperative care"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "behavioral modification approaches"
+          ],
+          "knowledge": [
+            "conservative treatment methods"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "outpatient management"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.2",
+      "B.7 -> B.4",
+      "B.2 -> B.4"
+    ],
+    "prerequisites": [
+      "surgical knowledge",
+      "nutrition principles",
+      "behavioral medicine basics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "equipment identification"
+        ],
+        "cognitive_level": "Remember, Apply",
+        "focus": {
+          "steps": [
+            "surgical equipment preparation",
+            "preoperative protocols"
+          ],
+          "knowledge": [
+            "robotic surgery equipment",
+            "laparoscopic RYGB instruments",
+            "preoperative dietary requirements"
+          ],
+          "skills": [
+            "surgical equipment selection",
+            "preoperative planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "calculation problems"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "preoperative nutrition planning"
+          ],
+          "knowledge": [
+            "caloric restrictions",
+            "protein requirements",
+            "dietary composition"
+          ],
+          "skills": [
+            "nutritional counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

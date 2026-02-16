@@ -1,0 +1,190 @@
+{
+  "doc_id": "Glucose Intolerance - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nType 2 diabetes is an epidemic affecting people in both developed and developing countries. With the rapid increase in obesity and changes in lifestyle, the number of people diagnosed with diabetes has increased worldwide. In 2010, the prevalence of diagnosed diabetes in adults was 21 million. This number is likely to increase to 86.6 million adults by 2050, a more than 4-times increase over the current prevalence.\n\nGlucose intolerance (GI) can be defined as dysglycemia that comprises both prediabetes and diabetes. It includes the conditions of impaired fasting glucose (IFG) and impaired glucose tolerance (IGT) and diabetes mellitus (DM). The focus of this review is on IGT and IFG. People with these conditions have an increased risk of developing diabetes and cardiovascular disease (CVD). WHO recommends using the term intermediate hyperglycemia instead of pre-diabetes to avoid the stigma associated with diabetes.\n\nThe American Diabetes Association (ADA) states that the risk of developing diabetes is continuous and extends below the lower limit of the range while becoming disproportionately greater at the upper limit of the range for 3 diagnostic tests: Fasting plasma glucose, The 75-gm oral glucose tolerance test (GTT, 2-hour value), Glycated hemoglobin (A1C).",
+  "section": "Introduction",
+  "topics": [
+    "diabetes epidemiology",
+    "glucose intolerance definition",
+    "diagnostic criteria"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "laboratory testing selection",
+            "results interpretation"
+          ],
+          "knowledge": [
+            "diagnostic criteria for diabetes/prediabetes",
+            "fasting plasma glucose",
+            "oral glucose tolerance test",
+            "HbA1c testing"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "diagnostic workup for metabolic disorders"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of diabetes/prediabetes",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "relationship between obesity and diabetes",
+            "diagnostic criteria",
+            "epidemiology of diabetes",
+            "cardiovascular risk assessment"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "epidemiology of obesity complications",
+            "diabetes as obesity complication"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "obesity complications screening"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.12 -> A.10",
+      "A.10 -> B.8"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "understanding of metabolic disorders",
+      "clinical epidemiology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "laboratory testing selection",
+            "results interpretation"
+          ],
+          "knowledge": [
+            "diagnostic criteria for diabetes/prediabetes",
+            "fasting plasma glucose",
+            "oral glucose tolerance test",
+            "HbA1c testing"
+          ],
+          "skills": [
+            "test selection",
+            "result interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of diabetes/prediabetes",
+            "risk assessment"
+          ],
+          "knowledge": [
+            "relationship between obesity and diabetes",
+            "diagnostic criteria",
+            "epidemiology of diabetes",
+            "cardiovascular risk assessment"
+          ],
+          "skills": [
+            "diagnostic reasoning",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "complication assessment"
+          ],
+          "knowledge": [
+            "epidemiology of obesity complications",
+            "diabetes as obesity complication"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

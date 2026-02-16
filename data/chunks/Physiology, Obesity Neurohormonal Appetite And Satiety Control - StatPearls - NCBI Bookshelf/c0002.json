@@ -1,0 +1,138 @@
+{
+  "doc_id": "Physiology, Obesity Neurohormonal Appetite And Satiety Control - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Development\nMaintaining homeostatic balance in appetite and satiety control via hormones such as ghrelin and leptin would not be possible without the hypothalamus coordinating the various hormonal inputs. The 3 zones of the hypothalamus divide into periventricular, medial, and lateral. The majority of the hypothalamic nuclei are located in the medial region, leading to further subdivisions such as the preoptic area, anterior (supraoptic) region, the middle (tuberal) region, and the posterior (mamillary) region.\n\nThe development of the hypothalamus and its regions is critical in maintaining homeostasis. Morphogens such as Wnt8 are responsible for the anterior-posterior patterning of the induced neural plate. Inhibition of Wnt is required for anterior patterning of the neural plate, eventually giving rise to the hypothalamus. Many different regulators contribute to the many parts of the hypothalamus, owing to their specific functions in each region. The ventromedial hypothalamus derives from the expressions of Rax and Nkx2.1. Although not much is known in determining the cell fate of the lateral hypothalamus, Foxb1 is expressed in progenitors giving rise to the lateral hypothalamus.",
+  "section": "Development",
+  "topics": [
+    "hypothalamus development",
+    "neural development",
+    "anatomical organization"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding physiological mechanisms"
+          ],
+          "knowledge": [
+            "hypothalamic development and structure",
+            "appetite regulation pathways",
+            "hormonal control mechanisms",
+            "developmental biology of appetite centers"
+          ],
+          "skills": [
+            "interpreting neuroendocrine pathways",
+            "analyzing developmental factors in obesity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Extended matching"
+          ],
+          "cognitive_level": "Understand/Analyze"
+        },
+        "clinical_context": "Understanding pathophysiology of obesity development"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding developmental basis"
+          ],
+          "knowledge": [
+            "hypothalamic development",
+            "neuroendocrine regulation",
+            "developmental disorders affecting appetite"
+          ],
+          "skills": [
+            "recognizing developmental contributions to obesity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "Identifying developmental origins of obesity"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "developmental",
+      "congenital conditions"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.11 -> B.5",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic neuroscience knowledge",
+      "developmental biology understanding",
+      "neuroendocrine physiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "Extended matching"
+        ],
+        "cognitive_level": "Understand/Analyze",
+        "focus": {
+          "steps": [
+            "understanding physiological mechanisms"
+          ],
+          "knowledge": [
+            "hypothalamic development and structure",
+            "appetite regulation pathways",
+            "hormonal control mechanisms",
+            "developmental biology of appetite centers"
+          ],
+          "skills": [
+            "interpreting neuroendocrine pathways",
+            "analyzing developmental factors in obesity"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "understanding developmental basis"
+          ],
+          "knowledge": [
+            "hypothalamic development",
+            "neuroendocrine regulation",
+            "developmental disorders affecting appetite"
+          ],
+          "skills": [
+            "recognizing developmental contributions to obesity"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

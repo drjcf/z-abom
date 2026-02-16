@@ -1,0 +1,275 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part04",
+  "chunk_index": 2,
+  "content": "Insomnia\n\nDefinition:\n- Difficulty initiating and/or maintaining sleep\n- Diagnosis of exclusion\n- Types: Acute (<3 months) and Chronic (>3 months)\n- Pediatric subtypes: Sleep-onset association-type, Limit-setting-type, & psychophysiologic Insomnia\n\nClinical Significance in Obesity:\n- Can curtail sleep amount and influence obesity development\n- Internalized weight-stigma can lead to poorer sleep quality\n- Pathophysiologic mechanisms include heightened arousal and learned associations\n\nEvaluation & Treatment:\n- Consult with Sleep Medicine may be required\n- Thorough Sleep history, actigraphy and/or polysomnography\n- First-line treatment: Cognitive Behavioral Therapy for Insomnia (CBT-i)\n- Medication may be needed for certain cases, especially with neurodevelopmental disorders",
+  "section": "Insomnia",
+  "topics": [
+    "insomnia",
+    "sleep disorders",
+    "obesity relationship",
+    "treatment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "sleep history",
+            "duration assessment"
+          ],
+          "knowledge": [
+            "insomnia types",
+            "sleep disorders impact on weight"
+          ],
+          "skills": [
+            "sleep history taking",
+            "disorder classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "sleep disorder evaluation in obesity medicine"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "diagnosis",
+            "classification",
+            "referral consideration"
+          ],
+          "knowledge": [
+            "insomnia diagnostic criteria",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "comorbidity assessment"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "CBT-i implementation",
+            "behavioral modification"
+          ],
+          "knowledge": [
+            "behavioral therapy principles",
+            "sleep hygiene"
+          ],
+          "skills": [
+            "therapy selection",
+            "treatment planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "management scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral intervention for sleep disorders"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication consideration"
+          ],
+          "knowledge": [
+            "sleep medication indications"
+          ],
+          "skills": [
+            "prescription management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pharmacological management"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "sleep specialist referral"
+          ],
+          "knowledge": [
+            "interdisciplinary care"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.2 -> A.12",
+      "A.12 -> B.4",
+      "B.4 -> B.5",
+      "B.4 -> C.1"
+    ],
+    "prerequisites": [
+      "basic sleep medicine knowledge",
+      "behavioral therapy principles",
+      "diagnostic criteria understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "sleep history",
+            "duration assessment"
+          ],
+          "knowledge": [
+            "insomnia types",
+            "sleep disorders impact on weight"
+          ],
+          "skills": [
+            "sleep history taking",
+            "disorder classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "diagnosis",
+            "classification",
+            "referral consideration"
+          ],
+          "knowledge": [
+            "insomnia diagnostic criteria",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "case-based MCQ",
+          "management scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "CBT-i implementation",
+            "behavioral modification"
+          ],
+          "knowledge": [
+            "behavioral therapy principles",
+            "sleep hygiene"
+          ],
+          "skills": [
+            "therapy selection",
+            "treatment planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "medication consideration"
+          ],
+          "knowledge": [
+            "sleep medication indications"
+          ],
+          "skills": [
+            "prescription management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "sleep specialist referral"
+          ],
+          "knowledge": [
+            "interdisciplinary care"
+          ],
+          "skills": [
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

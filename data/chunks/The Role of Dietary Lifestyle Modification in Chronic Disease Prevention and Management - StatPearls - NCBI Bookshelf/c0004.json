@@ -1,0 +1,229 @@
+{
+  "doc_id": "The Role of Dietary Lifestyle Modification in Chronic Disease Prevention and Management - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Issues of Concern\nRecent data on hypertension, obesity, and chronic kidney disease (CKD) in the United States indicate concerning trends. Between August 2021 and August 2023, approximately 47.7% of adults were diagnosed with hypertension, with a higher prevalence among men (50.8%) than women (44.6%). In 2023, approximately 40.3% of adults were classified as obese, with the highest prevalence rates (46.4%) observed among individuals aged 40 to 59. CKD currently affects approximately 14% of the adult population in the United States, increasing to 34% among individuals aged 65 and older, thereby rendering it a significant contributor to morbidity and mortality. Diabetes remains the leading risk factor for kidney failure, and is responsible for nearly half of all new cases. Effective management of these conditions necessitates comprehensive lifestyle interventions, including dietary modifications and increased physical activity.",
+  "section": "Issues of Concern",
+  "topics": [
+    "disease prevalence",
+    "epidemiology",
+    "chronic conditions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "assess comorbidities",
+            "evaluate disease severity"
+          ],
+          "knowledge": [
+            "hypertension prevalence",
+            "CKD complications",
+            "obesity epidemiology"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care, specialty clinics"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "assess risk factors"
+          ],
+          "knowledge": [
+            "relationship between obesity and hypertension",
+            "CKD risk factors",
+            "diabetes complications"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "chronic disease management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "dietary intervention planning"
+          ],
+          "knowledge": [
+            "lifestyle modifications",
+            "dietary impact on comorbidities"
+          ],
+          "skills": [
+            "nutrition counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifestyle intervention"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical activity planning"
+          ],
+          "knowledge": [
+            "exercise benefits",
+            "activity recommendations"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifestyle modification"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.2",
+      "A.12 -> B.3",
+      "B.2 -> B.3"
+    ],
+    "prerequisites": [
+      "understanding of chronic disease epidemiology",
+      "basic clinical assessment skills",
+      "knowledge of cardiovascular and renal pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assess comorbidities",
+            "evaluate disease severity"
+          ],
+          "knowledge": [
+            "hypertension prevalence",
+            "CKD complications",
+            "obesity epidemiology"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "assess risk factors"
+          ],
+          "knowledge": [
+            "relationship between obesity and hypertension",
+            "CKD risk factors",
+            "diabetes complications"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary intervention planning"
+          ],
+          "knowledge": [
+            "lifestyle modifications",
+            "dietary impact on comorbidities"
+          ],
+          "skills": [
+            "nutrition counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical activity planning"
+          ],
+          "knowledge": [
+            "exercise benefits",
+            "activity recommendations"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 170
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "doc_id": "Metabolic Consequences of Weight Reduction - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function\nMetabolism is a group of processes through which food is converted into energy to help maintain bodily function. The energy generated through biochemical pathways is usually in the form of adenosine triphosphate (ATP). A continuous supply of ATP to meet the body's energy demands during activity and rest is fundamental to the metabolic processes that sustain life. During the resting stage, the body requires energy to support activities such as breathing, maintaining blood circulation, brain function, cellular growth and repair, basic hormonal and neurological changes, etc.\n\nThe calories needed for maintaining basal (resting phase) metabolism are called basal metabolic rate (BMR). BMR increases with a decrease in body weight to about 0.02 kcal/min, corresponding to each 1% decrease in body weight. Healthy body weight is calculated by the measurement of body mass index (BMI). It assesses the body weight of an individual relative to their height and hence provides a more distinctive account of body fat content than just the weight.",
+  "section": "Function",
+  "topics": [
+    "metabolism basics",
+    "BMR",
+    "BMI introduction"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "weight assessment"
+          ],
+          "knowledge": [
+            "BMI interpretation",
+            "relationship between height and weight",
+            "body fat assessment methods"
+          ],
+          "skills": [
+            "anthropometric measurements",
+            "BMI calculation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "general assessment settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "body fat content evaluation",
+            "relationship to metabolic function"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "metabolic assessment"
+      },
+      {
+        "task_id": "A.11",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "basic metabolism concepts",
+            "BMR understanding",
+            "energy requirements"
+          ],
+          "skills": [
+            "interpreting metabolic factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "metabolic evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.5",
+      "A.5 -> A.11",
+      "A.4 -> B.2"
+    ],
+    "prerequisites": [
+      "basic physiology knowledge",
+      "understanding of energy metabolism",
+      "anthropometric measurement skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ",
+          "calculation questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "weight assessment"
+          ],
+          "knowledge": [
+            "BMI interpretation",
+            "relationship between height and weight",
+            "body fat assessment methods"
+          ],
+          "skills": [
+            "anthropometric measurements",
+            "BMI calculation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "body composition assessment"
+          ],
+          "knowledge": [
+            "body fat content evaluation",
+            "relationship to metabolic function"
+          ],
+          "skills": [
+            "body composition interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "basic metabolism concepts",
+            "BMR understanding",
+            "energy requirements"
+          ],
+          "skills": [
+            "interpreting metabolic factors"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

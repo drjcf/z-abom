@@ -1,0 +1,276 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part04",
+  "chunk_index": 3,
+  "content": "Circadian Rhythm Disorders\n\nDefinition:\n- Misalignment between internal circadian rhythm and social/occupational activities\n- Can be misdiagnosed as Insomnia\n- Delayed Sleep Phase Syndrome (DSP) is significant in adolescents\n- Physiologic delay occurs at puberty onset\n\nRelevance to Obesity Medicine:\n- Poor sleep epidemic mirrors obesity epidemic\n- Circadian misalignment affects energy metabolism\n- Night eating during circadian night may induce weight gain\n- Autism connection with both disordered eating and sleep\n\nEvaluation & Treatment:\n- Expert Sleep Medicine consult usually required\n- Diagnosis via history, Sleep Diary, and/or Actigraphy\n- Treatment includes melatonin and bright light therapy\n- May require aligning activities with intrinsic rhythm",
+  "section": "Circadian Rhythm Disorders",
+  "topics": [
+    "circadian rhythm",
+    "sleep disorders",
+    "obesity relationship",
+    "treatment"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying contributing factors",
+            "evaluating sleep disorders"
+          ],
+          "knowledge": [
+            "circadian rhythm disorders",
+            "sleep-obesity relationship"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pattern recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "sleep medicine interface"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diagnosis of complicating conditions",
+            "sleep disorder assessment"
+          ],
+          "knowledge": [
+            "sleep disorders impact on obesity",
+            "autism connection"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty referral decision-making"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.2",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "sleep history taking",
+            "lifestyle pattern assessment"
+          ],
+          "knowledge": [
+            "circadian rhythm basics",
+            "sleep-wake patterns"
+          ],
+          "skills": [
+            "focused history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "short answer"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "initial evaluation"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "lifestyle modification counseling"
+          ],
+          "knowledge": [
+            "sleep hygiene",
+            "circadian alignment strategies"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifestyle intervention"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "sleep specialist referral",
+            "interdisciplinary care"
+          ],
+          "knowledge": [
+            "referral criteria",
+            "collaborative care"
+          ],
+          "skills": [
+            "professional communication"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "situational judgment"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialist coordination"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adolescent",
+      "adult",
+      "autism spectrum patients"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.2 -> A.11",
+      "B.4 -> A.12",
+      "C.1 -> A.12"
+    ],
+    "prerequisites": [
+      "basic sleep medicine knowledge",
+      "circadian rhythm physiology",
+      "behavioral medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying contributing factors",
+            "evaluating sleep disorders"
+          ],
+          "knowledge": [
+            "circadian rhythm disorders",
+            "sleep-obesity relationship"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pattern recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diagnosis of complicating conditions",
+            "sleep disorder assessment"
+          ],
+          "knowledge": [
+            "sleep disorders impact on obesity",
+            "autism connection"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "vignette",
+          "short answer"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "sleep history taking",
+            "lifestyle pattern assessment"
+          ],
+          "knowledge": [
+            "circadian rhythm basics",
+            "sleep-wake patterns"
+          ],
+          "skills": [
+            "focused history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "lifestyle modification counseling"
+          ],
+          "knowledge": [
+            "sleep hygiene",
+            "circadian alignment strategies"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "situational judgment"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "sleep specialist referral",
+            "interdisciplinary care"
+          ],
+          "knowledge": [
+            "referral criteria",
+            "collaborative care"
+          ],
+          "skills": [
+            "professional communication"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

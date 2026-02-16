@@ -1,0 +1,184 @@
+{
+  "doc_id": "Bupropion - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Mechanism of Action\n\nDepression:\nBupropion is an aminoketone antidepressant with a mechanism not fully understood. It inhibits dopamine and norepinephrine transporters (DAT and NET), reducing the reuptake of these neurotransmitters. The drug reduces noradrenergic neuron activity in the locus coeruleus and increases dopaminergic activity in the nucleus accumbens. Bupropion has minimal effects on serotonin activity.\n\nSmoking Cessation:\nNicotine activates cholinergic receptors in the brain and body, releasing neurotransmitters such as acetylcholine, dopamine, norepinephrine, and serotonin. The addictive properties of nicotine are primarily the result of dopamine release in reward-related brain areas. Bupropion supports smoking cessation by targeting these circuits, providing anti-craving and anti-withdrawal benefits.\n\nPharmacokinetics:\n- Absorption: Rapidly absorbed from GI tract, peak concentrations vary by formulation\n- Distribution: Volume 20-47 L/kg, 85% protein binding\n- Metabolism: Hepatic CYP2B6 to hydroxybupropion\n- Elimination: 87% urine, 10% feces, half-life ~21 hours",
+  "section": "Mechanism and Pharmacokinetics",
+  "topics": [
+    "mechanism of action",
+    "pharmacokinetics",
+    "drug metabolism"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pharmacology",
+            "mechanism of action",
+            "pharmacokinetics"
+          ],
+          "knowledge": [
+            "bupropion mechanism",
+            "neurotransmitter effects",
+            "drug metabolism",
+            "pharmacokinetic properties"
+          ],
+          "skills": [
+            "medication selection",
+            "pharmacotherapy monitoring",
+            "drug safety assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignettes"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply",
+            "Analyze"
+          ]
+        },
+        "clinical_context": "medication management in obesity treatment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "depression mechanisms",
+            "smoking and weight interactions"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "medication impact evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "comorbidity management in obesity"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.4,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "medication side effects"
+          ],
+          "knowledge": [
+            "drug metabolism pathways",
+            "potential complications"
+          ],
+          "skills": [
+            "adverse effect management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": [
+            "Apply"
+          ]
+        },
+        "clinical_context": "managing medication-related complications"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8",
+      "B.5 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic pharmacology knowledge",
+      "understanding of neurotransmitter systems",
+      "clinical pharmacology principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case-based vignettes"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply",
+          "Analyze"
+        ],
+        "focus": {
+          "steps": [
+            "pharmacology",
+            "mechanism of action",
+            "pharmacokinetics"
+          ],
+          "knowledge": [
+            "bupropion mechanism",
+            "neurotransmitter effects",
+            "drug metabolism",
+            "pharmacokinetic properties"
+          ],
+          "skills": [
+            "medication selection",
+            "pharmacotherapy monitoring",
+            "drug safety assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "identify comorbid conditions"
+          ],
+          "knowledge": [
+            "depression mechanisms",
+            "smoking and weight interactions"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "medication impact evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 400
+  }
+}

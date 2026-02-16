@@ -1,0 +1,189 @@
+{
+  "doc_id": "Bariatric Surgery Complications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Function\nBariatric surgery can be either purely restrictive, such as the adjustable gastric band, or both restrictive and malabsorptive, as seen in procedures like the Roux-en-Y gastric bypass (RYGB) and laparoscopic sleeve gastrectomy (LSG). Other procedures, like the duodenal switch and biliopancreatic diversion, are exclusively malabsorptive. These surgeries play a crucial role in addressing the metabolic syndrome commonly associated with morbid obesity, which includes systemic conditions like diabetes, hypertension, and dyslipidemia that contribute to end-organ damage and significantly elevate morbidity and mortality.\n\nLSG involves removing 60% to 70% of the stomach along the greater curvature, leaving a sleeve-shaped stomach with a reduced capacity of about 4 oz, which limits food intake. This procedure also accelerates gastric emptying. The excision of the greater curvature reduces plasma ghrelin levels, a hormone influencing hunger, leading to decreased appetite for most patients.\n\nInsulin resistance improves with bariatric procedures through alterations in nutrient absorption and delayed gut hormone release, which directly impact pancreatic beta-cell function. While LSG and RYGB modify nutrient absorption, they lead to distinct changes in hormonal secretion and nutrient dynamics, particularly affecting peptide production. Bariatric surgery can also cause chronic conditions or issues requiring ongoing management. During extensive preoperative screening and education, the known adverse events are discussed with patients, covering crucial practices such as dietary changes, smoking cessation, and strategies for preventing gastroesophageal reflux and ulcers.",
+  "section": "Function",
+  "topics": [
+    "surgical types",
+    "metabolic effects",
+    "procedure descriptions",
+    "hormonal changes"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "surgical options",
+            "mechanism of action",
+            "preoperative screening"
+          ],
+          "knowledge": [
+            "types of bariatric procedures",
+            "metabolic effects",
+            "anatomical changes",
+            "hormonal impacts"
+          ],
+          "skills": [
+            "patient education",
+            "surgical referral decision-making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "surgical referral and follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "metabolic complications"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "diabetes",
+            "hypertension",
+            "dyslipidemia"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comorbidity management"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "adverse events",
+            "GERD management",
+            "ulcer prevention"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "A.12 -> B.7",
+      "B.7 -> B.2"
+    ],
+    "prerequisites": [
+      "basic surgical anatomy",
+      "endocrine physiology",
+      "metabolic disease knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "surgical options",
+            "mechanism of action",
+            "preoperative screening"
+          ],
+          "knowledge": [
+            "types of bariatric procedures",
+            "metabolic effects",
+            "anatomical changes",
+            "hormonal impacts"
+          ],
+          "skills": [
+            "patient education",
+            "surgical referral decision-making"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "metabolic complications"
+          ],
+          "knowledge": [
+            "metabolic syndrome",
+            "diabetes",
+            "hypertension",
+            "dyslipidemia"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "post-surgical complications"
+          ],
+          "knowledge": [
+            "adverse events",
+            "GERD management",
+            "ulcer prevention"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "doc_id": "Enterohormonal and Microbiota Pathophysiology of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Development and Organ Systems\nNewborns develop microbial colonization during the first month of life. Infants delivered by cesarean section have lower gut bacterial counts than a natural birth, suggesting that the birth canal contributes to healthy microbiota. Breast milk contains oligosaccharides and bacteria, including Bifidobacterium and Lactobacillus, which may also be critical to developing the immune system. A progression of bacterial microflora occurs as the diet becomes more diverse and includes solid food, which is likely very important for immune system development and the prevention of certain autoimmune conditions. The geographic region where a child resides also impacts the microbiota during development.\n\nOrgan Systems Involved:\nIn addition to the gastrointestinal tract in which gut microbiota reside, they interact with the liver and pancreas via complex signaling pathways. Gut microbiota and enteroendocrine cells also interact with the central nervous system by affecting eating behavior, appetite, and satiety.\n\nFunction:\nGut microbiota plays an essential role in maintaining overall health. Commensal bacteria in the gut communicate with the host via signaling pathways involving enteroendocrine cells. Normal gut flora exists symbiotically with the host and aid in digestion, metabolism, and energy regulation.",
+  "section": "Development and Function",
+  "topics": [
+    "microbial development",
+    "organ systems",
+    "gut microbiota function"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "microbiota definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "developmental factors in obesity",
+            "microbiome influence on metabolism",
+            "physiological basis of weight regulation"
+          ],
+          "skills": [
+            "interpreting developmental factors",
+            "understanding microbiota impact"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "understanding obesity etiology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "developmental stages",
+            "early life influences on obesity",
+            "microbiome development"
+          ],
+          "skills": [
+            "evaluating developmental factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric development and obesity risk"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "gut-brain axis",
+            "microbiome-related conditions",
+            "organ system interactions"
+          ],
+          "skills": [
+            "recognizing microbiome-related complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comorbidity assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "newborn"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.13",
+      "A.12 -> A.11",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "basic understanding of human development",
+      "knowledge of gastrointestinal physiology",
+      "understanding of microbiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "developmental factors in obesity",
+            "microbiome influence on metabolism",
+            "physiological basis of weight regulation"
+          ],
+          "skills": [
+            "interpreting developmental factors",
+            "understanding microbiota impact"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "developmental stages",
+            "early life influences on obesity",
+            "microbiome development"
+          ],
+          "skills": [
+            "evaluating developmental factors"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "gut-brain axis",
+            "microbiome-related conditions",
+            "organ system interactions"
+          ],
+          "skills": [
+            "recognizing microbiome-related complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

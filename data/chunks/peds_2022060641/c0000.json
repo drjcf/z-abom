@@ -1,0 +1,191 @@
+{
+  "doc_id": "peds_2022060641",
+  "chunk_index": 0,
+  "content": "CLINICAL PRACTICE GUIDELINE\nGuidance for the Clinician in Rendering Pediatric Care\nExecutive Summary: Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity\n\nINTRODUCTION AND APPROACH\nObesity is a common, complex, and often persistent chronic disease associated with serious health and social consequences if not treated. Yet, despite the disease's complexity, treatment of obesity can be successful. The current and long-term health of 14.4 million children and adolescents is affected by obesity, making it one of the most common pediatric chronic diseases in the United States.\n\nObesity has long been stigmatized as a reversible consequence of personal choices but has, in reality, complex genetic, physiologic, socioeconomic, and environmental contributors. An increased understanding of the impact of social determinants of health (SDoHs) on the chronic disease of obesity\u2014along with heightened appreciation of the impact of the chronicity and severity of obesity-related comorbidities\u2014has enabled broader and deeper understanding of the complexity of both obesity risk and treatment.\n\nThis clinical practice guideline (CPG) aims to inform pediatricians and other pediatric health care providers (PHCPs) about the standard of care for evaluating and treating children with overweight and obesity and related comorbidities. The CPG promotes an approach that considers the child's health status, family system, community context, and resources for treatment to create the best evidence-based treatment plan.",
+  "section": "Introduction",
+  "topics": [
+    "guideline purpose",
+    "obesity overview",
+    "disease complexity"
+  ],
+  "boundary_type": "document_start",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "complex etiology of obesity",
+            "genetic factors",
+            "physiologic factors",
+            "socioeconomic determinants",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric obesity care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "social determinants of health",
+            "chronic disease complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pediatric chronic disease management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.1",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "treatment planning",
+            "family system consideration",
+            "community context",
+            "resource assessment"
+          ],
+          "skills": [
+            "shared decision making"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity treatment planning"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "multidisciplinary approach",
+            "pediatric health care provider roles"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pediatric healthcare team coordination"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.1",
+      "B.1 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of chronic disease management",
+      "knowledge of social determinants of health",
+      "pediatric growth and development"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "complex etiology of obesity",
+            "genetic factors",
+            "physiologic factors",
+            "socioeconomic determinants",
+            "environmental contributors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "obesity-related comorbidities",
+            "social determinants of health",
+            "chronic disease complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.1",
+        "question_types": [
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "treatment planning",
+            "family system consideration",
+            "community context",
+            "resource assessment"
+          ],
+          "skills": [
+            "shared decision making"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "multidisciplinary approach",
+            "pediatric health care provider roles"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

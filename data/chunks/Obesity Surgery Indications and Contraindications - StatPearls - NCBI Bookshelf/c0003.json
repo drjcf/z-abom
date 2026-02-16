@@ -1,0 +1,157 @@
+{
+  "doc_id": "Obesity Surgery Indications and Contraindications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Equipment and Personnel\nThe equipment needed for both LSG and LRYGB includes surgical instruments and tools. These procedures are almost always performed using laparoscopy necessitating the usual laparoscopic instrumentation such as CO2 insufflation, trocars, cameras, and television monitors to see inside the abdomen. Many laparoscopic instruments are used including needle drivers, non-traumatic bowel graspers, cautery devices, a liver retractor, a single-use specimen pouch that is designed to retrieve intra-abdominal specimens, suturing devices, shears, and various other tools designed for dissecting within the abdomen.\n\nIn addition, either the anesthesiologist or an assistant will stand at the patient's head and introduce a bougie or an endoscope to define the borders for where to ligate stomach and bowel. This ensures that the lumen is not too narrow for food and liquid to pass through. Endoscopy also enables visualization of the GI tract from inside.\n\nThe personnel required includes the usual operating room team of a nurse/circulator, a scrub tech responsible for preparing the surgical instruments, an anesthesiologist, a surgeon, and at least 1 or 2 surgical assistants such as residents, PAs, or students. Generally, one person controls the camera while the surgeon and an assistant perform the surgery. Nursing is also required for both pre-operative care in the holding area and postoperative in the recovery area. These patients are generally admitted to the hospital following surgery for 1 to 2 days depending on the procedure they have and their post-operative condition.",
+  "section": "Equipment and Personnel",
+  "topics": [
+    "surgical equipment",
+    "team members",
+    "hospital stay"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical setup",
+            "procedural requirements"
+          ],
+          "knowledge": [
+            "laparoscopic equipment needs",
+            "surgical team composition",
+            "perioperative care requirements"
+          ],
+          "skills": [
+            "understanding surgical workflow",
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "bariatric surgery setting"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "perioperative team composition"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "surgical care team setting"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.3,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "perioperative care"
+          ],
+          "knowledge": [
+            "post-surgical monitoring requirements"
+          ],
+          "skills": [
+            "post-operative care management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical care"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> C.1"
+    ],
+    "prerequisites": [
+      "basic surgical knowledge",
+      "understanding of bariatric procedures",
+      "knowledge of hospital operations"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "surgical setup",
+            "procedural requirements"
+          ],
+          "knowledge": [
+            "laparoscopic equipment needs",
+            "surgical team composition",
+            "perioperative care requirements"
+          ],
+          "skills": [
+            "understanding surgical workflow",
+            "team coordination"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team coordination"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "perioperative team composition"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

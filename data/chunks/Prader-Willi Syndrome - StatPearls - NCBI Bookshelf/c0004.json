@@ -1,0 +1,242 @@
+{
+  "doc_id": "Prader-Willi Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Clinical Presentation and Physical Examination:\nThe clinical manifestations vary across different age groups. Hypotonia is a common feature in nearly all infants with PWS and may be noted before birth. Prenatally, there may be reduced fetal movement, and the onset of 'quickening' occurs later. At birth, affected infants often present with growth parameters 15% to 20% smaller than unaffected siblings. Abnormal fetal positions may contribute to increased rates of assisted and cesarean deliveries. Hypotonia is often accompanied by a poor sucking reflex, resulting in feeding difficulties, diminished muscle mass and strength, poor weight gain in early life, and a need for specialized feeding devices or prolonged enteral nutrition.\n\nPWS is characterized by dysmorphic facial features, including a narrow frontal diameter, almond-shaped palpebral fissures, strabismus, a slender nasal bridge, a thin upper vermillion border with downturned mouth corners, and enamel hypoplasia. Small hands and feet are frequently noted. Developmental delays and behavioral issues are common, with motor developmental delay typical, with early milestones occurring at about half the usual pace. The median age of independent walking is 27 months. Language impairment and intellectual disabilities typically manifest by school age.",
+  "section": "Clinical Features",
+  "topics": [
+    "physical symptoms",
+    "developmental delays",
+    "facial features"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "pathophysiology background"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying genetic causes",
+            "recognizing syndromic obesity"
+          ],
+          "knowledge": [
+            "PWS clinical features",
+            "developmental patterns",
+            "dysmorphic features"
+          ],
+          "skills": [
+            "syndrome recognition",
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric specialty care"
+      },
+      {
+        "task_id": "A.3",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "physical examination findings",
+            "dysmorphic feature assessment"
+          ],
+          "knowledge": [
+            "facial features",
+            "hand/foot characteristics",
+            "hypotonia"
+          ],
+          "skills": [
+            "physical examination",
+            "syndrome recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image-based questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric evaluation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "developmental assessment",
+            "age-specific manifestations"
+          ],
+          "knowledge": [
+            "developmental milestones",
+            "age-related presentations"
+          ],
+          "skills": [
+            "developmental screening",
+            "life course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "developmental milestone questions",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric longitudinal care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "feeding difficulties",
+            "developmental delays",
+            "behavioral issues"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "pediatric specialty care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "infant",
+      "prenatal"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.3",
+      "A.11 -> A.13",
+      "A.3 -> A.12"
+    ],
+    "prerequisites": [
+      "pediatric physical examination skills",
+      "genetic syndrome knowledge",
+      "developmental milestone assessment",
+      "syndromic obesity recognition"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying genetic causes",
+            "recognizing syndromic obesity"
+          ],
+          "knowledge": [
+            "PWS clinical features",
+            "developmental patterns",
+            "dysmorphic features"
+          ],
+          "skills": [
+            "syndrome recognition",
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "MCQ",
+          "image-based questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical examination findings",
+            "dysmorphic feature assessment"
+          ],
+          "knowledge": [
+            "facial features",
+            "hand/foot characteristics",
+            "hypotonia"
+          ],
+          "skills": [
+            "physical examination",
+            "syndrome recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "developmental milestone questions",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "developmental assessment",
+            "age-specific manifestations"
+          ],
+          "knowledge": [
+            "developmental milestones",
+            "age-related presentations"
+          ],
+          "skills": [
+            "developmental screening",
+            "life course management"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "identifying comorbidities"
+          ],
+          "knowledge": [
+            "feeding difficulties",
+            "developmental delays",
+            "behavioral issues"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

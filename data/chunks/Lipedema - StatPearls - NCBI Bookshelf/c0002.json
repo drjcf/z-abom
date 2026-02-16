@@ -1,0 +1,188 @@
+{
+  "doc_id": "Lipedema - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Pathophysiology\nIn 1940, Allen and Hives proposed edema in lipedema probably results from the poor resistance of the fat against the hydrostatic passage of fluid from the capillaries into the interstitium. Presumably, hormonal influence may contribute to its pubertal onset or post-pregnancy lipedema development in females when estrogen levels are high. Lipedema in men is uncommon, but few cases have been reported in liver disease or low testosterone, both of which have high estrogen states. Lipedema is also found in cases with polycystic ovarian disease where testosterone levels are high. The role of estrogen as a causative factor in lipedema is not well established.\n\nSeveral theories have been postulated to describe lipedema. One theory mentions the loss of elastic tissue and abnormal vasculature. Structures in loose connective tissue include blood vessels, lymph nodes, and connective tissue fascia, containing elastin that helps to hold its shape. Lymphatic vessels do not have any elastic fibers, but they support the closure and opening of lymph vessels in response to the pressure in tissue. Similarly, capillaries do not have any elastic tissue, but loose connective tissue surrounding capillaries contains elastic tissue. Therefore, with the growth of adipose tissue in lipedema, loss of elasticity results in a lack of ability of lymph vessels to open with increased pressure in the extracellular matrix and capillary leakage in the tissue. Subsequently, the development of hypoxia followed by stimulation of vascular endothelial growth factor (VEGF) proliferates stem cells in adipose tissue.",
+  "section": "Pathophysiology",
+  "topics": [
+    "hormonal influences",
+    "tissue mechanics",
+    "vascular changes"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "hormonal factors"
+          ],
+          "knowledge": [
+            "lipedema pathophysiology",
+            "hormonal influences",
+            "vascular changes",
+            "tissue changes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "specialty evaluation of differential causes of weight/fat distribution disorders"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship to hormonal conditions",
+            "vascular complications",
+            "tissue changes"
+          ],
+          "skills": [
+            "recognition of contributing conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "evaluation of complex obesity cases"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understand mechanism of complications"
+          ],
+          "knowledge": [
+            "vascular changes",
+            "tissue elasticity changes",
+            "lymphatic dysfunction"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "management of obesity complications"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "female predominant",
+      "hormonal disorder patients"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.8",
+      "A.11 -> B.8"
+    ],
+    "prerequisites": [
+      "basic endocrinology knowledge",
+      "vascular physiology understanding",
+      "tissue biology knowledge"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "pathophysiologic mechanisms",
+            "hormonal factors"
+          ],
+          "knowledge": [
+            "lipedema pathophysiology",
+            "hormonal influences",
+            "vascular changes",
+            "tissue changes"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "pathophysiology interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship to hormonal conditions",
+            "vascular complications",
+            "tissue changes"
+          ],
+          "skills": [
+            "recognition of contributing conditions"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "understand mechanism of complications"
+          ],
+          "knowledge": [
+            "vascular changes",
+            "tissue elasticity changes",
+            "lymphatic dysfunction"
+          ],
+          "skills": [
+            "complication assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

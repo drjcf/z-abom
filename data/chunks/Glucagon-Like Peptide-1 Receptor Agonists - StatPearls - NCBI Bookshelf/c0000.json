@@ -1,0 +1,184 @@
+{
+  "doc_id": "Glucagon-Like Peptide-1 Receptor Agonists - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nGlucagon-Like Peptide-1 Receptor Agonists\n\nGlucagon-like peptide-1 (GLP-1) agonists are a class of medications utilized to treat type 2 diabetes mellitus (T2DM) and obesity. As a class of medications, they are among several pharmacological options for these endocrine diseases. The function of GLP-1 agonists is to lower serum glucose levels and thereby manage metabolism in affected patients. This activity will highlight the indications, mechanism of action, administration, adverse effect profile, and contraindications for these drugs. An interprofessional team of nurses, primary care clinicians, pharmacists, and endocrinologists remains pertinent to care for patients prescribed this class of medications.",
+  "section": "Introduction",
+  "topics": [
+    "GLP-1 agonists",
+    "basic definition",
+    "overview"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "mechanism understanding"
+          ],
+          "knowledge": [
+            "GLP-1 agonist class",
+            "mechanism of action",
+            "indications",
+            "contraindications",
+            "adverse effects"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": [
+            "Understand",
+            "Apply"
+          ]
+        },
+        "clinical_context": "endocrine clinic, primary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "type 2 diabetes as comorbidity"
+          ],
+          "skills": [
+            "disease state recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "endocrine evaluation"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional team roles"
+          ],
+          "skills": [
+            "collaborative care"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.8",
+      "B.5 -> B.9",
+      "A.12 -> B.5"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "endocrine system pathophysiology",
+      "medication management principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": [
+          "Understand",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "medication selection",
+            "mechanism understanding"
+          ],
+          "knowledge": [
+            "GLP-1 agonist class",
+            "mechanism of action",
+            "indications",
+            "contraindications",
+            "adverse effects"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "identify comorbidities"
+          ],
+          "knowledge": [
+            "type 2 diabetes as comorbidity"
+          ],
+          "skills": [
+            "disease state recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team collaboration"
+          ],
+          "knowledge": [
+            "interprofessional team roles"
+          ],
+          "skills": [
+            "collaborative care"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

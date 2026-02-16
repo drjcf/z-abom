@@ -1,0 +1,190 @@
+{
+  "doc_id": "Tirzepatide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nTirzepatide\nAuthors\nKhashayar Farzam ; Preeti Patel.\nAffiliations\n McMaster University\nLast Update: February 20, 2024.\n\nContinuing Education Activity\nTirzepatide is a novel medication approved by the US Food and Drug Administration (FDA) for treating type 2 diabetes mellitus (T2DM). This medication also demonstrates efficacy in weight loss, leading to its off-label use for obesity treatment. Tirzepatide is a dual agonist for the glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) receptors. The drug leads to significantly improved glycemic control and weight reduction in patients with T2DM, maximizing benefits similar to GLP-1 medications such as semaglutide.\n\nObjectives:\nIdentify appropriate candidates for tirzepatide therapy based on their clinical profile and treatment goals.\nAssess patient response to tirzepatide therapy by regularly monitoring glycemic control and weight changes.\nSelect optimal combination therapies or alternative treatment options for patients with complex medical histories or treatment-resistant diabetes.\nCollaborate with interdisciplinary healthcare teams to coordinate care transitions and follow-up appointments to facilitate continuity of tirzepatide therapy and monitor long-term outcomes.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "tirzepatide overview",
+    "educational objectives"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "mechanism of action",
+            "indications",
+            "monitoring"
+          ],
+          "knowledge": [
+            "tirzepatide pharmacology",
+            "GLP-1/GIP mechanisms",
+            "diabetes and weight management",
+            "FDA approval status"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient selection",
+            "treatment monitoring"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient obesity/diabetes care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring response",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "glycemic control monitoring",
+            "weight change assessment"
+          ],
+          "skills": [
+            "treatment response evaluation",
+            "follow-up planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care management"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "interdisciplinary collaboration"
+          ],
+          "knowledge": [
+            "care coordination principles"
+          ],
+          "skills": [
+            "team communication",
+            "care transition management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "integrated care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "type 2 diabetes patients"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> B.10 (medication monitoring)",
+      "B.5 -> B.9 (managing obesity with diabetes)",
+      "B.10 -> C.1 (coordinated care)"
+    ],
+    "prerequisites": [
+      "pharmacology knowledge",
+      "diabetes management principles",
+      "obesity medicine fundamentals"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "mechanism of action",
+            "indications",
+            "monitoring"
+          ],
+          "knowledge": [
+            "tirzepatide pharmacology",
+            "GLP-1/GIP mechanisms",
+            "diabetes and weight management",
+            "FDA approval status"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient selection",
+            "treatment monitoring"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring response",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "glycemic control monitoring",
+            "weight change assessment"
+          ],
+          "skills": [
+            "treatment response evaluation",
+            "follow-up planning"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "scenario-based MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interdisciplinary collaboration"
+          ],
+          "knowledge": [
+            "care coordination principles"
+          ],
+          "skills": [
+            "team communication",
+            "care transition management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

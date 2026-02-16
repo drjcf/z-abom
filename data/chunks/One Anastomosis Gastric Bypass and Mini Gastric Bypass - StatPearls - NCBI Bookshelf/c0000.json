@@ -1,0 +1,194 @@
+{
+  "doc_id": "One Anastomosis Gastric Bypass and Mini Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nOne Anastomosis Gastric Bypass and Mini Gastric Bypass\nAuthors\nJohnny Arakkakunnel ; Karan Grover.\nAffiliations\n Toowoomba Base Hospital/University of Southern Queensland\n New Jersey Medical School, Rutgers Biomedical Health Sciences\n\nContinuing Education Activity\nThe one anastomosis gastric bypass (OAGB), or mini gastric bypass (MGB), is a bariatric procedure that promotes weight loss through restriction and malabsorption. The surgery involves creating a narrow gastric pouch, which is anastomosed to a loop of the jejunum, bypassing the proximal small intestine. This alteration reduces the capacity for food intake and changes the hormonal response to nutrients, resulting in improved satiety and metabolic effects such as enhanced insulin sensitivity. The procedure also leads to rapid gastric emptying into the midjejunum, which contributes to postgastrectomy syndrome, helping patients avoid high-calorie, fatty, and sugary foods. OAGB/MGB is effective in achieving substantial and sustained weight loss, and it is also associated with the resolution of obesity-related comorbidities, including type 2 diabetes.",
+  "section": "Introduction",
+  "topics": [
+    "OAGB overview",
+    "procedure definition",
+    "mechanism of action"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical technique description",
+            "mechanism of action",
+            "expected outcomes"
+          ],
+          "knowledge": [
+            "OAGB/MGB procedure details",
+            "metabolic effects",
+            "weight loss mechanisms",
+            "comorbidity resolution"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "procedure selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical technique vignettes",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery practice"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "postgastrectomy syndrome",
+            "dumping prevention"
+          ],
+          "knowledge": [
+            "post-surgical complications",
+            "dietary modifications"
+          ],
+          "skills": [
+            "complication management",
+            "patient education"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "complication management vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "diabetes assessment",
+            "metabolic condition evaluation"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "metabolic effects of surgery"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pre-surgical evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.8",
+      "B.7 -> A.12",
+      "B.7 -> B.2"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "basic bariatric principles",
+      "metabolic disease understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical technique vignettes",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "surgical technique description",
+            "mechanism of action",
+            "expected outcomes"
+          ],
+          "knowledge": [
+            "OAGB/MGB procedure details",
+            "metabolic effects",
+            "weight loss mechanisms",
+            "comorbidity resolution"
+          ],
+          "skills": [
+            "surgical referral decision-making",
+            "procedure selection"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "complication management vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "postgastrectomy syndrome",
+            "dumping prevention"
+          ],
+          "knowledge": [
+            "post-surgical complications",
+            "dietary modifications"
+          ],
+          "skills": [
+            "complication management",
+            "patient education"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "clinical scenario vignettes"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "diabetes assessment",
+            "metabolic condition evaluation"
+          ],
+          "knowledge": [
+            "obesity-related comorbidities",
+            "metabolic effects of surgery"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

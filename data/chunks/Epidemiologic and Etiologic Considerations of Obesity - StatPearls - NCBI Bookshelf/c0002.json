@@ -1,0 +1,176 @@
+{
+  "doc_id": "Epidemiologic and Etiologic Considerations of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Genome-wide databases have identified more than 500 specific gene loci related to the development of obesity. Those genes can have profound lifelong implications (eg, Prader-Willi syndrome and Bardet-Biedl syndrome). Researchers have discovered racial disparities in the development of obesity. Various prenatal and childhood factors and normal aging are associated with the development of adult obesity. In addition, those with sedentary lifestyles tend to make poor choices in food selection and adopt a daily caloric intake that does not match their energy expenditure. Health professionals should be aware of various medications known to cause obesity. In addition, various comorbid conditions affecting the hypothalamic-pituitary axis (HPA) can contribute to obesity onset. Recently, investigators have become interested in the role of the gut microbiome in the development of obesity, particularly in the proportion of 2 bacterial strains, Bacteroides and Firmicutes, in the gut microbiome and the role of endocrine-disrupting chemicals. The microbiome can contribute to obesity by modifying metabolic pathways, including the endocannabinoid system, which impacts energy use and can change the sensation of satiety.",
+  "section": "Etiology",
+  "topics": [
+    "genetic factors",
+    "racial disparities",
+    "microbiome",
+    "lifestyle factors"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic obesity definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "genetic factors in obesity",
+            "environmental factors",
+            "medication-induced obesity",
+            "hormonal causes",
+            "microbiome factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "identifying secondary causes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "diagnostic workup"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "genetic syndromes",
+            "HPA axis disorders",
+            "medication effects"
+          ],
+          "skills": [
+            "identifying comorbidities",
+            "recognizing syndrome patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "age-related factors",
+            "racial disparities",
+            "prenatal influences"
+          ],
+          "skills": [
+            "life course assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "preventive care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "prenatal",
+      "pediatric",
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.13 -> B.11",
+      "A.11 -> B.5"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "endocrinology fundamentals",
+      "pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "knowledge": [
+            "genetic factors in obesity",
+            "environmental factors",
+            "medication-induced obesity",
+            "hormonal causes",
+            "microbiome factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "identifying secondary causes"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "genetic syndromes",
+            "HPA axis disorders",
+            "medication effects"
+          ],
+          "skills": [
+            "identifying comorbidities",
+            "recognizing syndrome patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "age-related factors",
+            "racial disparities",
+            "prenatal influences"
+          ],
+          "skills": [
+            "life course assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "doc_id": "Management of Weight Loss Plateau - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Objectives:\n- Identify the physiologic mechanisms and metabolic adaptations contributing to weight loss plateaus in individuals attempting to lose weight.\n- Implement individualized, evidence-based strategies, incorporating dietary modifications, exercise adjustments, behavioral interventions, and consideration of pharmacotherapy and bariatric surgery when initial interventions fail to help individuals overcome weight loss plateaus.\n- Apply validated counseling techniques to educate and support people in maintaining motivation and adherence during weight loss plateaus.\n- Develop approaches for the interprofessional healthcare team to collaborate in adjusting treatment plans to assist people in overcoming weight loss plateaus.\n\nIntroduction\nDiet and exercise strategies to lose weight abound. People attempting to lose weight must achieve a net caloric deficit to succeed. After an often steady and relatively rapid initial weight reduction, new dieters frequently encounter a weight loss plateau as their bodies adjust to dietary and physical activity changes. Biological adaptations, a decreased resting metabolic rate, and hormonal changes impede continued weight loss. Physiologically, these can reduce energy levels and endurance, cause decreased fat oxidation, and increase the sensation of hunger. Psychologically, the abrupt halt in progress can lead to discouragement.",
+  "section": "Objectives and Basic Concepts",
+  "topics": [
+    "learning objectives",
+    "weight loss basics",
+    "plateau introduction"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "physiologic adaptations",
+            "metabolic changes"
+          ],
+          "knowledge": [
+            "weight loss plateau mechanisms",
+            "metabolic adaptations",
+            "hormonal changes"
+          ],
+          "skills": [
+            "identifying contributing factors"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "weight management clinic"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "dietary modifications",
+            "caloric deficit planning"
+          ],
+          "knowledge": [
+            "nutritional strategies",
+            "metabolic adaptation response"
+          ],
+          "skills": [
+            "dietary counseling",
+            "plateau management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "outpatient counseling"
+      },
+      {
+        "task_id": "B.3",
+        "relevance": 0.85,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "exercise adjustments",
+            "physical activity planning"
+          ],
+          "knowledge": [
+            "exercise physiology",
+            "energy expenditure"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "exercise prescription"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "behavioral interventions",
+            "motivation maintenance"
+          ],
+          "knowledge": [
+            "counseling techniques",
+            "adherence strategies"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "motivation enhancement"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "vignette",
+            "scenario-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral therapy"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "team collaboration",
+            "treatment plan adjustment"
+          ],
+          "knowledge": [
+            "interprofessional communication"
+          ],
+          "skills": [
+            "team coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "team scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.3 -> B.4",
+      "A.11 -> B.2",
+      "B.4 -> C.1"
+    ],
+    "prerequisites": [
+      "understanding of basic metabolism",
+      "counseling skills",
+      "exercise physiology knowledge",
+      "behavioral therapy principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "physiologic adaptations",
+            "metabolic changes"
+          ],
+          "knowledge": [
+            "weight loss plateau mechanisms",
+            "metabolic adaptations",
+            "hormonal changes"
+          ],
+          "skills": [
+            "identifying contributing factors"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "vignette",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "dietary modifications",
+            "caloric deficit planning"
+          ],
+          "knowledge": [
+            "nutritional strategies",
+            "metabolic adaptation response"
+          ],
+          "skills": [
+            "dietary counseling",
+            "plateau management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.3",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "exercise adjustments",
+            "physical activity planning"
+          ],
+          "knowledge": [
+            "exercise physiology",
+            "energy expenditure"
+          ],
+          "skills": [
+            "exercise counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "vignette",
+          "scenario-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "behavioral interventions",
+            "motivation maintenance"
+          ],
+          "knowledge": [
+            "counseling techniques",
+            "adherence strategies"
+          ],
+          "skills": [
+            "behavioral counseling",
+            "motivation enhancement"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ",
+          "team scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "team collaboration",
+            "treatment plan adjustment"
+          ],
+          "knowledge": [
+            "interprofessional communication"
+          ],
+          "skills": [
+            "team coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

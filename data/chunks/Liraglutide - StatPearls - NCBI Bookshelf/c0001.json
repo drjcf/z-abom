@@ -1,0 +1,190 @@
+{
+  "doc_id": "Liraglutide - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Indications\nLiraglutide is a synthetic glucagon-like peptide-1 receptor agonist (GLP-1 RA). This drug belongs to a class of antidiabetic agents called incretin mimetics. Incretins are endogenous compounds that improve glycemic control when absorbed into the bloodstream. The FDA first approved liraglutide in 2010 as an adjunct treatment for type 2 diabetes (T2D) to improve glycemic control, in 2014 for chronic weight management in adults, and again in 2020 for pediatric patients aged 12 and older with obesity. As a monotherapy, liraglutide has been shown to reduce HbA1c levels up to 1.14%. Liraglutide acts on the pancreatic \u03b2-cells to release endogenous insulin while also acting on appetite regulation centers in the brain to decrease appetite. One study reported patients receiving liraglutide therapy lost an average of 18.5 lbs (8.4 kg).\n\nFDA-Approved Indications\nLiraglutide administration is indicated for patients with T2D aged 10 or older. This drug also improves glycemic control while reducing major cardiovascular events in adults with T2D or established cardiovascular disease.\n\nAdministration of liraglutide for weight loss is indicated for the following:\n- Adults with a body mass index (BMI) \u226530 kg/m2\n- Adults with a BMI \u226527 kg/m2 with at least one comorbid condition (eg, hypertension, T2D, dyslipidemia)\n- Children aged 12 or older with an initial BMI >30 kg/m2 and weighing at least 60 kg\n\nOff-Label Uses\nLiraglutide has also been shown to reduce the risk of non-fatal cardiovascular (CV) events and CV mortality in adults with T2D and CV disease. Per the American Association of Clinical Endocrinology Clinical Practice Guideline for nonalcoholic fatty liver disease, liraglutide may be used as an alternative to semaglutide in patients with histologic evidence of nonalcoholic steatohepatitis and a BMI >27 kg/m2 or comorbid T2D.",
+  "section": "Indications",
+  "topics": [
+    "approved indications",
+    "off-label uses",
+    "clinical efficacy"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "dosing criteria",
+            "indications",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "GLP-1 RA mechanism",
+            "efficacy data",
+            "BMI thresholds",
+            "cardiovascular benefits"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient selection"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette",
+            "medication selection scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "outpatient medical weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "identify comorbidities",
+            "assess cardiovascular risk"
+          ],
+          "knowledge": [
+            "T2D management",
+            "cardiovascular disease",
+            "NAFLD"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "integrated case scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "complex obesity care"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for treatment"
+          ],
+          "skills": [
+            "anthropometric evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric (\u226512 years)",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> A.12 (comorbidity management)",
+      "B.5 -> A.4 (BMI criteria)",
+      "B.5 -> B.8 (complications management)"
+    ],
+    "prerequisites": [
+      "understanding of obesity pathophysiology",
+      "knowledge of incretin biology",
+      "familiarity with weight loss medications",
+      "BMI calculation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "case vignette",
+          "medication selection scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "dosing criteria",
+            "indications",
+            "FDA approval status"
+          ],
+          "knowledge": [
+            "GLP-1 RA mechanism",
+            "efficacy data",
+            "BMI thresholds",
+            "cardiovascular benefits"
+          ],
+          "skills": [
+            "medication prescribing",
+            "patient selection"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "integrated case scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identify comorbidities",
+            "assess cardiovascular risk"
+          ],
+          "knowledge": [
+            "T2D management",
+            "cardiovascular disease",
+            "NAFLD"
+          ],
+          "skills": [
+            "comorbidity assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI assessment"
+          ],
+          "knowledge": [
+            "BMI thresholds for treatment"
+          ],
+          "skills": [
+            "anthropometric evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

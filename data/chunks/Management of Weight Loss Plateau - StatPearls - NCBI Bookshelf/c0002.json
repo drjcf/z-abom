@@ -1,0 +1,230 @@
+{
+  "doc_id": "Management of Weight Loss Plateau - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Function\nIntroduction\nMore than 35% of men and 40% of women in the United States have obesity. The United States Preventive Services Task Force (USPSTF) guidelines, most recently updated in 2018, recommend universal obesity screening in primary care and intensive lifestyle interventions for individuals with obesity. The American Association of Clinical Endocrinologists guidelines also promote a structured lifestyle approach that includes healthy eating, exercise, and behavior modification for all individuals with overweight or obesity. In addition to recommending a comprehensive weight management program based on dietary changes, physical activity, and behavioral interventions, the National Institute for Health and Care (NICE) outlines the role of pharmacotherapy and bariatric surgery for those with inadequate weight loss after lifestyle modifications.\n\nWeight loss plateaus, characterized by weight loss slowing or stopping despite an individual continuing a diet and exercise regimen, affect approximately 85% of dieters. From an evolutionary perspective, stored fat is a protective reserve against periods of food scarcity, and the body resists attempts at significant weight reduction. Weight loss plateaus are complex and determined by physiologic, genetic, environmental, and psychological factors. The body adapts to reduced caloric intake with metabolic adaptations. External influences like the food environment and behavioral fatigue resulting in increased food intake and decreased physical activity contribute to the tendency for weight loss to halt and for people to regain lost pounds slowly over time.",
+  "section": "Function and Epidemiology",
+  "topics": [
+    "obesity prevalence",
+    "guidelines",
+    "plateau definition",
+    "evolutionary aspects"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity prevalence statistics",
+            "weight loss plateau mechanisms",
+            "physiologic adaptations"
+          ],
+          "skills": [
+            "assessment of obesity severity"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "primary care screening"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "physiologic factors",
+            "genetic factors",
+            "environmental factors",
+            "psychological factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "weight loss plateau evaluation"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "dietary interventions",
+            "caloric restriction",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "lifestyle intervention"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "behavioral fatigue",
+            "lifestyle modifications",
+            "behavioral interventions"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comprehensive weight management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.2",
+      "A.11 -> B.4",
+      "B.2 -> B.4"
+    ],
+    "prerequisites": [
+      "understanding of basic metabolism",
+      "knowledge of obesity guidelines",
+      "familiarity with lifestyle interventions"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "obesity prevalence statistics",
+            "weight loss plateau mechanisms",
+            "physiologic adaptations"
+          ],
+          "skills": [
+            "assessment of obesity severity"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "physiologic factors",
+            "genetic factors",
+            "environmental factors",
+            "psychological factors"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "dietary interventions",
+            "caloric restriction",
+            "metabolic adaptation"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "behavioral fatigue",
+            "lifestyle modifications",
+            "behavioral interventions"
+          ],
+          "skills": [
+            "behavioral counseling"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

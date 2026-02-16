@@ -1,0 +1,234 @@
+{
+  "doc_id": "Prader-Willi Syndrome - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Pathophysiology:\nThe genetic abnormalities of PWS result in the absence of expression of several key genes necessary for normal hypothalamic function. This dysfunction underlies the major clinical features of PWS, which include neonatal hypotonia, poor feeding in infancy, followed by hyperphagia, impaired satiety, and severe obesity in later childhood and adulthood. Disruption of hypothalamic neuropeptide signaling impairs energy expenditure and multiple endocrine axes, leading to growth hormone deficiency, hypogonadism, hypothyroidism, and, rarely, central adrenal insufficiency. Abnormalities in the oxytocin and ghrelin systems further contribute to hyperphagia. Cognitive impairment has been linked to brain structure and function alterations, particularly in the limbic and frontal pathways. Brain imaging studies have demonstrated significantly reduced thalamus, amygdala, and brainstem volumes, correlating with hyperphagia, behavioral symptoms, and poorer cognitive function.",
+  "section": "Pathophysiology",
+  "topics": [
+    "disease mechanism",
+    "neurological features",
+    "endocrine dysfunction"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "genetic basis"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "hypothalamic dysfunction"
+          ],
+          "knowledge": [
+            "genetic basis of PWS",
+            "hypothalamic pathophysiology",
+            "endocrine abnormalities"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "genetic disorder recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "genetic obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "endocrine evaluation",
+            "neurological assessment"
+          ],
+          "knowledge": [
+            "endocrine complications",
+            "neurodevelopmental features",
+            "brain structural changes"
+          ],
+          "skills": [
+            "complication assessment",
+            "endocrine evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "specialty endocrine care"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.75,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "developmental progression"
+          ],
+          "knowledge": [
+            "age-related manifestations",
+            "transition from infancy to childhood"
+          ],
+          "skills": [
+            "lifecycle management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "developmental care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "hormonal testing"
+          ],
+          "knowledge": [
+            "growth hormone deficiency",
+            "thyroid function",
+            "adrenal function"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "endocrine workup"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.6 -> A.12",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "genetics knowledge",
+      "endocrinology basics",
+      "neuroanatomy understanding"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "hypothalamic dysfunction"
+          ],
+          "knowledge": [
+            "genetic basis of PWS",
+            "hypothalamic pathophysiology",
+            "endocrine abnormalities"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "genetic disorder recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "endocrine evaluation",
+            "neurological assessment"
+          ],
+          "knowledge": [
+            "endocrine complications",
+            "neurodevelopmental features",
+            "brain structural changes"
+          ],
+          "skills": [
+            "complication assessment",
+            "endocrine evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "hormonal testing"
+          ],
+          "knowledge": [
+            "growth hormone deficiency",
+            "thyroid function",
+            "adrenal function"
+          ],
+          "skills": [
+            "laboratory interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "developmental progression"
+          ],
+          "knowledge": [
+            "age-related manifestations",
+            "transition from infancy to childhood"
+          ],
+          "skills": [
+            "lifecycle management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 130
+  }
+}

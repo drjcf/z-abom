@@ -1,0 +1,32 @@
+{
+  "doc_id": "Epidemiologic and Etiologic Considerations of Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "The gastric phase begins when masticated food enters the stomach. A feedback loop activates when stretch receptors in the stomach stimulate a vasovagal reflex, triggering the vagus nerve to increase gastric secretory activity. The gastric lumen is an intricate set of epithelial cells with specific secretory activity. These cells protect the stomach lining and assist in secreting enzymes to aid digestion. The intestinal phase arrives when partially digested foods mixed with gastric juices enter the small intestine, where the systemic absorption of macronutrients begins. The outlined digestion process breaks down carbohydrates, starting in the mouth and moving to their absorbable form, monosaccharides, in the small intestine. Fats become reduced to fatty acid chains and monoglycerides by bile salts secreted from the liver and lipase from the pancreas. Finally, protein is broken down into amino acids by pepsin released from the stomach and other protein-degrading enzymes released from the pancreas.",
+  "section": "Physiology",
+  "topics": [
+    "gastric phase",
+    "intestinal phase",
+    "nutrient breakdown"
+  ],
+  "boundary_type": "process_steps",
+  "context_needed": [
+    "cephalic phase"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [],
+    "cross_task_relationships": [],
+    "prerequisites": [],
+    "test_item_seeds": []
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  },
+  "tags": [],
+  "confidence_scores": {}
+}

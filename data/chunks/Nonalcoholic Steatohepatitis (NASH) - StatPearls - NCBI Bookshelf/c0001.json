@@ -1,0 +1,179 @@
+{
+  "doc_id": "Nonalcoholic Steatohepatitis (NASH) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Etiology and Epidemiology\nCertain conditions have been associated with NAFLD and NASH. Obesity has a strong association with NAFLD. Metabolic syndrome (obesity, type 2 diabetes mellitus, hypertension, and dyslipidemia) is strongly associated with NAFLD. About three-quarter of patients with insulin resistance and type 2 diabetes mellitus have fatty liver disease with a higher prevalence of cirrhosis.\n\nOther associated conditions include:\n- Polycystic ovary disease\n- Lipodystrophies\n- Mitochondrial diseases\n- Weber-Christian disease\n- Wilson disease\n- Nutritional overload states (total parenteral nutrition)\n- Malnutrition (Kwashiorkor and celiac disease)\n\nEthnic variations exist: African Americans have lower rates of NAFLD compared to Hispanic Americans despite higher obesity and diabetes rates, explained by genetic variations in PNPLA3 (adiponutrin) protein expression.\n\nNAFLD is the most common cause of abnormal liver enzymes in developed countries, with prevalence of 30% to 40% for NAFLD and 3% to 12% for NASH in US adults. Prevalence increases with age and varies by ethnicity, with Hispanics having the highest prevalence, followed by Caucasians then African-Americans.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "risk factors",
+    "ethnic variations",
+    "prevalence",
+    "associated conditions"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "NAFLD definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "NAFLD/NASH as obesity complications",
+            "prevalence rates",
+            "ethnic variations",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "recognizing obesity complications",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "specialty care, hepatology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "associated conditions",
+            "comorbidities",
+            "ethnic variations in risk",
+            "genetic factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "specialty care, primary care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.8",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "NAFLD epidemiology",
+            "risk factors",
+            "ethnic variations"
+          ],
+          "skills": [
+            "complication management",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "specialty care, hepatology"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric",
+      "ethnic minorities"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> B.8",
+      "A.12 -> A.10",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic understanding of liver disease",
+      "knowledge of metabolic syndrome",
+      "understanding of obesity pathophysiology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "knowledge": [
+            "NAFLD/NASH as obesity complications",
+            "prevalence rates",
+            "ethnic variations",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "recognizing obesity complications",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "knowledge": [
+            "associated conditions",
+            "comorbidities",
+            "ethnic variations in risk",
+            "genetic factors"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor identification"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "NAFLD epidemiology",
+            "risk factors",
+            "ethnic variations"
+          ],
+          "skills": [
+            "complication management",
+            "risk stratification"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 280
+  }
+}

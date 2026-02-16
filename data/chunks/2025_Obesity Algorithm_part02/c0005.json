@@ -1,0 +1,207 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part02",
+  "chunk_index": 5,
+  "content": "Cardiovascular Effects of Obesity\n\nCardiovascular Hemodynamics:\n- Increased heart rate among those with physical inactivity\n- Increased risk for atrial fibrillation\n- Increased blood volume\n- Increased cardiac output (stroke volume x heart rate)\n- Increased systemic vascular resistance among those with hypertension and insulin resistance\n- Increased arterial pressure\n- Increased left ventricular (LV) wall stress\n- Increased pulmonary artery pressure\n- Alternations in ventricular pressure among those with sleep apnea\n\nAtherosclerosis and Myocardial Infarction:\n- Increased atherosclerosis indirectly through promotion of major atherosclerotic CVD risk factors\n- Increased atherosclerosis directly through adiposopathic endocrinopathies and immunopathies of epicardial adipose tissue\n- Increased risk of thrombosis\n\nHeart, Heart Cells, and Structure:\n- Myocardial steatosis, apoptosis, fibrosis\n- LV remodeling and hypertrophy\n- Left atrial enlargement\n- RV hypertrophy\n- Increased pericardial and perivascular adipose tissue",
+  "section": "Clinical Effects",
+  "topics": [
+    "cardiovascular effects",
+    "hemodynamics",
+    "cardiac structure"
+  ],
+  "boundary_type": "system_effects",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "cardiovascular complications of obesity",
+            "hemodynamic effects",
+            "structural cardiac changes"
+          ],
+          "skills": [
+            "assessment of obesity severity through cardiovascular manifestations",
+            "recognition of cardiovascular complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "cardiology assessment in obesity medicine"
+      },
+      {
+        "task_id": "A.7",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "knowledge": [
+            "cardiovascular changes in obesity",
+            "cardiac structural modifications",
+            "hemodynamic alterations"
+          ],
+          "skills": [
+            "interpretation of cardiovascular studies",
+            "assessment of cardiac structure and function"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "image interpretation"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "cardiovascular diagnostic workup"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "obesity-related cardiovascular conditions",
+            "atherosclerosis pathophysiology",
+            "cardiac remodeling"
+          ],
+          "skills": [
+            "diagnosis of cardiovascular complications",
+            "recognition of comorbid conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "comorbidity assessment"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.75,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "cardiovascular complications management",
+            "obesity-related cardiac conditions"
+          ],
+          "skills": [
+            "management of cardiovascular complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "clinical scenario MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complications management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.7 -> A.10",
+      "A.10 -> A.12",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic cardiovascular physiology knowledge",
+      "understanding of obesity pathophysiology",
+      "cardiovascular examination skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "cardiovascular complications of obesity",
+            "hemodynamic effects",
+            "structural cardiac changes"
+          ],
+          "skills": [
+            "assessment of obesity severity through cardiovascular manifestations",
+            "recognition of cardiovascular complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.7",
+        "question_types": [
+          "MCQ",
+          "image interpretation"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "cardiovascular changes in obesity",
+            "cardiac structural modifications",
+            "hemodynamic alterations"
+          ],
+          "skills": [
+            "interpretation of cardiovascular studies",
+            "assessment of cardiac structure and function"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case-based MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "knowledge": [
+            "obesity-related cardiovascular conditions",
+            "atherosclerosis pathophysiology",
+            "cardiac remodeling"
+          ],
+          "skills": [
+            "diagnosis of cardiovascular complications",
+            "recognition of comorbid conditions"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "clinical scenario MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "cardiovascular complications management",
+            "obesity-related cardiac conditions"
+          ],
+          "skills": [
+            "management of cardiovascular complications"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

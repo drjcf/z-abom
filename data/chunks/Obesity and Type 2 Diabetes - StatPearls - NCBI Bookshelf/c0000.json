@@ -1,0 +1,175 @@
+{
+  "doc_id": "Obesity and Type 2 Diabetes - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nObesity and Type 2 Diabetes\nAuthors\nChhavi Garg ; Sharon F. Daley.\nAffiliations\n SBKS Medical Institute & Research Centre\n Cape Cod Hospital, Hyannis, MA\nLast Update: June 12, 2025.\n\nContinuing Education Activity\nObesity is a major global health concern and a leading contributor to the development and progression of type 2 diabetes (T2D). Since 1990, adult obesity has more than doubled, and childhood obesity has quadrupled. As of 2022, one in eight people worldwide were living with obesity. Excess body weight significantly increases the lifetime risk of T2D, from 7% to 70% in men and from 12% to 74% in women, as BMI increases. Effective management of obesity is crucial for the prevention and treatment of T2D.",
+  "section": "Front Matter and Introduction",
+  "topics": [
+    "document metadata",
+    "obesity prevalence",
+    "diabetes risk"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "assessing comorbidities"
+          ],
+          "knowledge": [
+            "relationship between obesity and T2D",
+            "population risk statistics"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "statistical interpretation"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "chronic disease management"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying T2D as complication"
+          ],
+          "knowledge": [
+            "obesity-diabetes relationship",
+            "risk statistics"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "metabolic disease management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "childhood vs adult obesity trends"
+          ],
+          "skills": [
+            "age-specific risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "trend analysis",
+            "epidemiology MCQs"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "lifecycle management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "understanding of metabolic disease",
+      "epidemiology basics",
+      "statistical interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "statistical interpretation"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "assessing comorbidities"
+          ],
+          "knowledge": [
+            "relationship between obesity and T2D",
+            "population risk statistics"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "epidemiology questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identifying T2D as complication"
+          ],
+          "knowledge": [
+            "obesity-diabetes relationship",
+            "risk statistics"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "trend analysis",
+          "epidemiology MCQs"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "lifecycle considerations"
+          ],
+          "knowledge": [
+            "childhood vs adult obesity trends"
+          ],
+          "skills": [
+            "age-specific risk assessment"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

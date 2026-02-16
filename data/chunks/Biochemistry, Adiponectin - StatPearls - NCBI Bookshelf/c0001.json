@@ -1,0 +1,179 @@
+{
+  "doc_id": "Biochemistry, Adiponectin - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Fundamentals and Structure\nAdiponectin forms multiple molecular species including low molecular weight (LMW) trimers, medium molecular weight (MMW) hexamers, and high-molecular-weight (HMW) multimers. The HMW is considered the most biologically active form. Adiponectin contains two distinct domains: the N-terminal collagen-like sequence and the C-terminal globular domain homologous to complement factor C1q. The C-terminal globular domain is highly similar to tumor necrosis factor-\u03b1 (TNF-alpha).\n\nAdiponectin was originally thought to be secreted only from adipose tissue, but recent studies show it's also produced by skeletal muscle cells and endothelial cells, though predominantly by adipocytes. It acts through interaction with cell surface receptors AdipoR1 and AdipoR2. T-cadherin serves as a non-signaling receptor. AdipoRs are expressed in most tissues, including immune cells, with AdipoR1 mainly in skeletal muscle and AdipoR2 mostly in the liver.",
+  "section": "Fundamentals",
+  "topics": [
+    "molecular structure",
+    "receptor distribution"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic adiponectin definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.9,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "adiponectin structure",
+            "molecular forms of adiponectin",
+            "receptor types and distribution",
+            "tissue sources of adiponectin"
+          ],
+          "skills": [
+            "interpreting adipokine levels"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "laboratory medicine, endocrinology"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "pathophysiologic assessment"
+          ],
+          "knowledge": [
+            "adipose tissue function",
+            "adipokine biology",
+            "tissue-specific hormone actions"
+          ],
+          "skills": [
+            "interpreting pathophysiologic mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "obesity pathophysiology assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "adipose tissue biology",
+            "metabolic regulation"
+          ],
+          "skills": [
+            "relating molecular mechanisms to clinical conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "metabolic disease assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.11",
+      "A.11 -> A.12",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "basic molecular biology knowledge",
+      "endocrine physiology understanding",
+      "laboratory medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "laboratory interpretation"
+          ],
+          "knowledge": [
+            "adiponectin structure",
+            "molecular forms of adiponectin",
+            "receptor types and distribution",
+            "tissue sources of adiponectin"
+          ],
+          "skills": [
+            "interpreting adipokine levels"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "pathophysiologic assessment"
+          ],
+          "knowledge": [
+            "adipose tissue function",
+            "adipokine biology",
+            "tissue-specific hormone actions"
+          ],
+          "skills": [
+            "interpreting pathophysiologic mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "metabolic assessment"
+          ],
+          "knowledge": [
+            "adipose tissue biology",
+            "metabolic regulation"
+          ],
+          "skills": [
+            "relating molecular mechanisms to clinical conditions"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 160
+  }
+}

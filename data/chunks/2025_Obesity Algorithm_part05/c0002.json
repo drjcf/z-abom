@@ -1,0 +1,187 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part05",
+  "chunk_index": 2,
+  "content": "Development of Anti-Obesity Pharmacotherapy is Following Path of Drug Development for Other Metabolic Diseases\n\nBias Against the Use of Pharmacotherapy to Treat Metabolic Diseases:\nEarly Days:\n- Skepticism existed against medications to treat diabetes mellitus, hypertension, and dyslipidemia\n- Often thought to be diseases of unhealthful lifestyle\n\nToday:\n- Medications to treat metabolic diseases are accepted and recommended adjuncts to healthful nutrition and appropriate physical activity\n- Use of medications have proven outcomes benefits, represent standards of care, and are metrics to assess quality of medical care\n\nIllustrative Targets of Anti-Obesity Therapy:\n[Detailed list of factors acting on CNS including leptin, insulin, neurotransmitters, hormones, and their effects on hypothalamic factors]",
+  "section": "Treatment Evolution",
+  "topics": [
+    "treatment acceptance",
+    "therapeutic targets"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.5",
+        "relevance": 0.9,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "historical context of obesity medications",
+            "evolution of acceptance of metabolic disease medications",
+            "pharmacological targets in obesity treatment",
+            "CNS pathways in obesity"
+          ],
+          "skills": [
+            "understanding medication development context",
+            "identifying therapeutic targets"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "knowledge application"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "medical management setting"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "metabolic pathways in obesity",
+            "CNS factors in obesity pathophysiology"
+          ],
+          "skills": [
+            "understanding disease mechanisms"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge/Understand"
+        },
+        "clinical_context": "diagnostic setting"
+      },
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evolution of medical evidence",
+            "therapeutic acceptance patterns",
+            "standards of care development"
+          ],
+          "skills": [
+            "evaluating historical context",
+            "applying evidence-based principles"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "critical thinking"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.5 -> A.11",
+      "B.5 -> C.5",
+      "A.11 -> B.5"
+    ],
+    "prerequisites": [
+      "basic pharmacology knowledge",
+      "understanding of metabolic disease pathways",
+      "knowledge of evidence-based medicine principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "knowledge application"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "historical context of obesity medications",
+            "evolution of acceptance of metabolic disease medications",
+            "pharmacological targets in obesity treatment",
+            "CNS pathways in obesity"
+          ],
+          "skills": [
+            "understanding medication development context",
+            "identifying therapeutic targets"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Knowledge/Understand",
+        "focus": {
+          "steps": [
+            "c"
+          ],
+          "knowledge": [
+            "metabolic pathways in obesity",
+            "CNS factors in obesity pathophysiology"
+          ],
+          "skills": [
+            "understanding disease mechanisms"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ",
+          "critical thinking"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "evolution of medical evidence",
+            "therapeutic acceptance patterns",
+            "standards of care development"
+          ],
+          "skills": [
+            "evaluating historical context",
+            "applying evidence-based principles"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 175
+  }
+}

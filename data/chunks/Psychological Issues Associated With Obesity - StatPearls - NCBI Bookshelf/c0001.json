@@ -1,0 +1,217 @@
+{
+  "doc_id": "Psychological Issues Associated With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nObesity is a medical condition characterized by the accumulation of excess body fat. It is typically the result of an imbalance between calorie intake and energy expenditure. The current recommendation to identify obesity is regarding body mass index (BMI). A person with a BMI of 30 kg/m2 or more is defined as an obese individual. Obesity is a significant health concern worldwide because it is a risk factor for many diseases like diabetes, hypertension, cardiovascular disease, and cancers. Obesity typically results from genetic changes, environmental influences, biological factors, and behavioral influences.\n\nIn 2022, obesity had reached pandemic proportions, with 1 in 8 people worldwide living with the condition. The prevalence of obesity has increased significantly since 1990, more than doubling among adults and quadrupling among children and adolescents. In 2022, an estimated 2.5 billion adults aged 18 and over were overweight, with 890 million of them living with obesity. This translates to 43% of adults being overweight and 16% living with obesity. The childhood obesity crisis is also alarming. In 2022, 37 million children under 5 were overweight. The situation is even more dire for older children and adolescents aged 5-19, with over 390 million being overweight, including 160 million living with obesity.",
+  "section": "Introduction",
+  "topics": [
+    "obesity definition",
+    "global prevalence",
+    "epidemiology"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.4",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "BMI calculation",
+            "BMI classification thresholds"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "general practice, primary care"
+      },
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "all clinical settings"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "etiology factors",
+            "contributory causes"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic assessment"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "epidemiology across age groups"
+          ],
+          "skills": [
+            "lifecycle management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.4 -> A.10",
+      "A.10 -> A.11",
+      "A.11 -> A.13"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "epidemiology concepts",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "a",
+            "b"
+          ],
+          "knowledge": [
+            "BMI calculation",
+            "BMI classification thresholds"
+          ],
+          "skills": [
+            "anthropometric assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "obesity-related complications",
+            "disease associations"
+          ],
+          "skills": [
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "etiology factors",
+            "contributory causes"
+          ],
+          "skills": [
+            "differential diagnosis"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember",
+        "focus": {
+          "steps": [
+            "a"
+          ],
+          "knowledge": [
+            "epidemiology across age groups"
+          ],
+          "skills": [
+            "lifecycle management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

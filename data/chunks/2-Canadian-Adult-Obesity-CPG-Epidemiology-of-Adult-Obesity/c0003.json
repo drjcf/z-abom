@@ -1,0 +1,176 @@
+{
+  "doc_id": "2-Canadian-Adult-Obesity-CPG-Epidemiology-of-Adult-Obesity",
+  "chunk_index": 3,
+  "content": "Introduction\n\nObesity rose dramatically in Canada and in many other countries over the last 30 years and is a global public health priority. Obesity is estimated to affect 13% of the adult population worldwide, affecting over 650 million individuals. Globally, obesity is one of the largest contributors to poor health, with annual costs estimated to be USD $2 trillion dollars, equivalent to 2.8% of the world's GDP and equal to the costs of smoking. In Canada, annual direct medical care costs for hospital admissions, medication use, physician fees and emergency room visits were estimated to be CAD $3.9 billion in 2010. When indirect costs are included, such as short- and long-term disability, absenteeism, presenteeism and premature death, this increases to $7.1 billion.\n\nObesity impacts the health and psychosocial wellbeing of individuals living with obesity. Health-related quality of life is significantly lower for individuals living with obesity when compared to the general population due to impaired mental health, increased depression and anxiety, problems with pain and discomfort and reduced mobility. People living with obesity experience pervasive weight bias, stigma and discrimination that further impacts their wellbeing and leads to health and social inequalities.",
+  "section": "Introduction",
+  "topics": [
+    "global obesity impact",
+    "economic burden",
+    "quality of life impact"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.8,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "global prevalence of obesity",
+            "economic impact",
+            "healthcare utilization",
+            "quality of life impact",
+            "psychosocial complications"
+          ],
+          "skills": [
+            "recognizing obesity complications",
+            "assessing severity impact"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember, Understand"
+        },
+        "clinical_context": "population health, clinical assessment"
+      },
+      {
+        "task_id": "C.2",
+        "relevance": 0.9,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "knowledge": [
+            "public health impact",
+            "economic burden",
+            "healthcare costs",
+            "social determinants",
+            "weight stigma"
+          ],
+          "skills": [
+            "advocacy skills",
+            "understanding societal impact"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Essay"
+          ],
+          "cognitive_level": "Analyze, Evaluate"
+        },
+        "clinical_context": "public health, advocacy"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "mental health complications",
+            "depression and anxiety",
+            "mobility issues",
+            "pain conditions"
+          ],
+          "skills": [
+            "identifying comorbid conditions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "Case-based"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "comprehensive patient assessment"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.4",
+      "C.2 -> C.4"
+    ],
+    "prerequisites": [
+      "epidemiology knowledge",
+      "public health principles",
+      "clinical assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember, Understand",
+        "focus": {
+          "knowledge": [
+            "global prevalence of obesity",
+            "economic impact",
+            "healthcare utilization",
+            "quality of life impact",
+            "psychosocial complications"
+          ],
+          "skills": [
+            "recognizing obesity complications",
+            "assessing severity impact"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "Case-based"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "mental health complications",
+            "depression and anxiety",
+            "mobility issues",
+            "pain conditions"
+          ],
+          "skills": [
+            "identifying comorbid conditions"
+          ]
+        }
+      },
+      {
+        "task_id": "C.2",
+        "question_types": [
+          "MCQ",
+          "Essay"
+        ],
+        "cognitive_level": "Analyze, Evaluate",
+        "focus": {
+          "knowledge": [
+            "public health impact",
+            "economic burden",
+            "healthcare costs",
+            "social determinants",
+            "weight stigma"
+          ],
+          "skills": [
+            "advocacy skills",
+            "understanding societal impact"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

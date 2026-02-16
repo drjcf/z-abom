@@ -1,0 +1,191 @@
+{
+  "doc_id": "Psychological Issues Associated With Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 0,
+  "content": "NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.\nStatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.\nPsychological Issues Associated With Obesity\n\nContinuing Education Activity\nObesity is a complex health condition that not only impacts physical health but also has significant psychological consequences. Carrying excess weight can lead to a range of mental health issues, from low self-esteem and body image problems to depression and anxiety. The stigma and discrimination often faced by those with obesity can further exacerbate these psychological challenges. Additionally, the health problems associated with obesity, such as heart disease and diabetes, can also take a toll on mental well-being. Understanding the psychological effects of obesity is crucial for developing comprehensive treatment approaches that address both the physical and mental aspects of this condition.\n\nObjectives:\n- Identify the psychological effects of obesity.\n- Determine the etiology and underlying mechanisms contributing to psychological issues in individuals with obesity.\n- Evaluate the impact of obesity on mental health outcomes, including mood disorders, body image dissatisfaction, and impaired quality of life.\n- Communicate and coordinate strategies for addressing psychological issues associated with obesity through collaborative interdisciplinary approaches and patient-centered interventions.",
+  "section": "Introduction and Objectives",
+  "topics": [
+    "course overview",
+    "learning objectives",
+    "psychological impact of obesity"
+  ],
+  "boundary_type": "document_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.12",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying psychological comorbidities",
+            "recognizing mental health impact"
+          ],
+          "knowledge": [
+            "depression",
+            "anxiety",
+            "body image issues",
+            "psychological complications"
+          ],
+          "skills": [
+            "assessment of mental health status",
+            "recognition of psychological complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "outpatient mental health assessment"
+      },
+      {
+        "task_id": "B.4",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "psychological assessment",
+            "behavioral intervention planning"
+          ],
+          "knowledge": [
+            "psychological effects",
+            "self-esteem issues",
+            "stigma impact"
+          ],
+          "skills": [
+            "counseling approach",
+            "behavioral intervention"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "scenario-based MCQ",
+            "clinical vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "behavioral health counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.1",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "interdisciplinary coordination"
+          ],
+          "knowledge": [
+            "collaborative care approaches",
+            "mental health referral"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "multidisciplinary care settings"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "adolescent"
+    ],
+    "cross_task_relationships": [
+      "A.12 -> B.4",
+      "B.4 -> C.1",
+      "A.12 -> A.10"
+    ],
+    "prerequisites": [
+      "basic mental health assessment skills",
+      "understanding of psychological principles",
+      "knowledge of behavioral medicine"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "identifying psychological comorbidities",
+            "recognizing mental health impact"
+          ],
+          "knowledge": [
+            "depression",
+            "anxiety",
+            "body image issues",
+            "psychological complications"
+          ],
+          "skills": [
+            "assessment of mental health status",
+            "recognition of psychological complications"
+          ]
+        }
+      },
+      {
+        "task_id": "B.4",
+        "question_types": [
+          "scenario-based MCQ",
+          "clinical vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "psychological assessment",
+            "behavioral intervention planning"
+          ],
+          "knowledge": [
+            "psychological effects",
+            "self-esteem issues",
+            "stigma impact"
+          ],
+          "skills": [
+            "counseling approach",
+            "behavioral intervention"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "interdisciplinary coordination"
+          ],
+          "knowledge": [
+            "collaborative care approaches",
+            "mental health referral"
+          ],
+          "skills": [
+            "team communication",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

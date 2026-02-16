@@ -1,0 +1,169 @@
+{
+  "doc_id": "Ketogenic Diet - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Function and History:\nA ketogenic diet primarily consists of high fat intake, moderate protein consumption, and low carbohydrate intake. The macronutrient distribution typically ranges from approximately 55% to 60% fat, 30% to 35% protein, and 5% to 10% carbohydrates. For instance, in a 2000 kcal per day diet, the carbohydrate allowance would amount to approximately 20 to 50 grams daily.\n\nRussell Wilder first used the ketogenic diet to treat epilepsy in 1921. He also coined the term 'ketogenic diet.' Through his observations, Wilder noticed the diet reduced the frequency and intensity of seizures in a subset of his patients who followed this dietary approach. For almost a decade, the ketogenic diet was viewed as a therapeutic option for pediatric epilepsy, but its prominence diminished with the advent of antiepileptic drugs. The diet was popularized in the 1970s and has since been widely studied as a potential treatment for various conditions. In recent years, the ketogenic diet has experienced a resurgence, particularly as a weight loss intervention, proving its efficacy in the short term.",
+  "section": "Function and History",
+  "topics": [
+    "diet composition",
+    "historical development",
+    "medical applications"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [
+    "basic diet definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "macronutrient distribution",
+            "caloric planning"
+          ],
+          "knowledge": [
+            "ketogenic diet composition",
+            "macronutrient ratios",
+            "caloric calculations"
+          ],
+          "skills": [
+            "diet planning",
+            "macronutrient calculation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "calculation questions",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "medical nutrition therapy, weight management"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "historical evidence review"
+          ],
+          "knowledge": [
+            "historical development of ketogenic diet",
+            "evidence evolution",
+            "therapeutic applications"
+          ],
+          "skills": [
+            "evaluating historical evidence",
+            "understanding treatment evolution"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember/Understand"
+        },
+        "clinical_context": "evidence-based practice"
+      }
+    ],
+    "supplementary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "therapeutic applications"
+          ],
+          "knowledge": [
+            "ketogenic diet as treatment modality",
+            "historical medical applications"
+          ],
+          "skills": [
+            "identifying appropriate therapeutic interventions"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based vignettes"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "therapeutic diet selection"
+      }
+    ],
+    "special_populations": [
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.4",
+      "B.2 -> B.10",
+      "A.11 -> B.2"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "understanding of macronutrients",
+      "caloric calculation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "calculation questions",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "macronutrient distribution",
+            "caloric planning"
+          ],
+          "knowledge": [
+            "ketogenic diet composition",
+            "macronutrient ratios",
+            "caloric calculations"
+          ],
+          "skills": [
+            "diet planning",
+            "macronutrient calculation"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Remember/Understand",
+        "focus": {
+          "steps": [
+            "historical evidence review"
+          ],
+          "knowledge": [
+            "historical development of ketogenic diet",
+            "evidence evolution",
+            "therapeutic applications"
+          ],
+          "skills": [
+            "evaluating historical evidence",
+            "understanding treatment evolution"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 200
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "doc_id": "Paradoxical Adipose Hyperplasia - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Etiology and Epidemiology\nThe exact etiology of PAH is unknown, but identifying potential risk factors is crucial for setting patient expectations and fully understanding the risks. Unfortunately, the risk factors for PAH are also poorly understood; however, some reports suggest a correlation with certain factors, such as Hispanic background, male gender, use of a single large applicator, and treatment of the abdominal region. However, many individuals affected by PAH have no known risk factors.\n\nA set of twins has been identified that developed PAH following cryolipolysis at separate practices, indicating a potential genetic predisposition to the condition. Kelly et al also proposed that increased levels of testosterone may increase the risk of PAH. Interestingly, a study by Nikolis et al found that newer cryolipolysis models and applicators demonstrated a 75% decrease in PAH occurrence, indicating that mechanical defects in older models may have contributed to the higher incidence of PAH.\n\nThe incidence of PAH is likely underreported and may be significantly higher than initially predicted. Originally estimated at approximately 0.0051% or 1 in 20,000 treatments when first described in 2014, the reported incidence has increased as awareness of this complication has grown. The most recent manufacturer-reported incidence in 2021 estimated PAH at 0.033% or 1 in 3000 treatments. However, a 2020 systematic review by Hedayati et al found the incidence to be approximately 0.91% or 1 in 110 treatments, over 27 times higher than the manufacturer's estimate.",
+  "section": "Etiology and Epidemiology",
+  "topics": [
+    "risk factors",
+    "incidence rates",
+    "genetic factors"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "basic PAH definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.6",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "risk assessment",
+            "complication awareness"
+          ],
+          "knowledge": [
+            "PAH incidence rates",
+            "risk factors for device complications",
+            "device evolution and safety improvements"
+          ],
+          "skills": [
+            "patient counseling",
+            "risk-benefit analysis"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "aesthetic medicine, device therapy consultation"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "complication recognition",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "PAH epidemiology",
+            "demographic risk factors",
+            "genetic predisposition"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "clinical scenario"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-procedure follow-up"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "C.5",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "incidence rate updates",
+            "systematic review findings",
+            "manufacturer data interpretation"
+          ],
+          "skills": [
+            "critical literature review"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Evaluate"
+        },
+        "clinical_context": "clinical decision making"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.6 -> B.8",
+      "B.8 -> C.5",
+      "B.6 -> B.1 (shared decision making)"
+    ],
+    "prerequisites": [
+      "basic knowledge of body contouring procedures",
+      "understanding of medical complications",
+      "statistical interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.6",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "risk assessment",
+            "complication awareness"
+          ],
+          "knowledge": [
+            "PAH incidence rates",
+            "risk factors for device complications",
+            "device evolution and safety improvements"
+          ],
+          "skills": [
+            "patient counseling",
+            "risk-benefit analysis"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "MCQ",
+          "clinical scenario"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "complication recognition",
+            "risk factor identification"
+          ],
+          "knowledge": [
+            "PAH epidemiology",
+            "demographic risk factors",
+            "genetic predisposition"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      },
+      {
+        "task_id": "C.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Evaluate",
+        "focus": {
+          "steps": [
+            "evidence evaluation"
+          ],
+          "knowledge": [
+            "incidence rate updates",
+            "systematic review findings",
+            "manufacturer data interpretation"
+          ],
+          "skills": [
+            "critical literature review"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  }
+}

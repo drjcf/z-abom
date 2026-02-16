@@ -1,0 +1,276 @@
+{
+  "doc_id": "2025 Pediatric Obesity Algorithm_part01",
+  "chunk_index": 4,
+  "content": "Table of Contents Part 2:\nGenetics\nSpecial Populations\n- Turner Syndrome\n- Down Syndrome\n- Achondroplasia\nIntellectual Disabilities\nChild with Obesity\nFoundational Therapies for Treatment of Pediatric Obesity\n- Overview\n- Intensive Lifestyle Therapy (ILT)\n- Adiposity-Promoting Medications\nNutritional Management\nActivity Management\nPharmacotherapy\nBariatric Technologies\nMetabolic & Bariatric Surgery\nCo-Morbidities\n[Additional co-morbidities listed]",
+  "section": "Contents",
+  "topics": [
+    "table of contents",
+    "document structure"
+  ],
+  "boundary_type": "section_list",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "genetic evaluation",
+            "syndromic assessment"
+          ],
+          "knowledge": [
+            "Turner Syndrome",
+            "Down Syndrome",
+            "Achondroplasia"
+          ],
+          "skills": [
+            "genetic diagnosis",
+            "syndromic recognition"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric specialty care"
+      },
+      {
+        "task_id": "A.13",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "pediatric assessment",
+            "special population management"
+          ],
+          "knowledge": [
+            "developmental considerations",
+            "pediatric obesity"
+          ],
+          "skills": [
+            "age-appropriate evaluation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "developmental cases"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric primary care"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutritional management"
+          ],
+          "knowledge": [
+            "pediatric nutrition guidelines"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "management scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric weight management"
+      },
+      {
+        "task_id": "B.5",
+        "relevance": 0.85,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "medication selection",
+            "monitoring"
+          ],
+          "knowledge": [
+            "adiposity-promoting medications",
+            "pharmacotherapy"
+          ],
+          "skills": [
+            "prescription management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "medication cases"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "pediatric obesity treatment"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "surgical evaluation",
+            "procedure selection"
+          ],
+          "knowledge": [
+            "metabolic & bariatric surgery",
+            "bariatric technologies"
+          ],
+          "skills": [
+            "surgical referral"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "surgical scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "pediatric bariatric care"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "genetic syndromes",
+      "intellectual disabilities"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.13",
+      "B.2 -> B.5 -> B.7",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "pediatric growth and development",
+      "genetic disorder knowledge",
+      "nutrition science basics"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "genetic evaluation",
+            "syndromic assessment"
+          ],
+          "knowledge": [
+            "Turner Syndrome",
+            "Down Syndrome",
+            "Achondroplasia"
+          ],
+          "skills": [
+            "genetic diagnosis",
+            "syndromic recognition"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "developmental cases"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "pediatric assessment",
+            "special population management"
+          ],
+          "knowledge": [
+            "developmental considerations",
+            "pediatric obesity"
+          ],
+          "skills": [
+            "age-appropriate evaluation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "management scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutritional management"
+          ],
+          "knowledge": [
+            "pediatric nutrition guidelines"
+          ],
+          "skills": [
+            "dietary counseling"
+          ]
+        }
+      },
+      {
+        "task_id": "B.5",
+        "question_types": [
+          "MCQ",
+          "medication cases"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "medication selection",
+            "monitoring"
+          ],
+          "knowledge": [
+            "adiposity-promoting medications",
+            "pharmacotherapy"
+          ],
+          "skills": [
+            "prescription management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "surgical scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "surgical evaluation",
+            "procedure selection"
+          ],
+          "knowledge": [
+            "metabolic & bariatric surgery",
+            "bariatric technologies"
+          ],
+          "skills": [
+            "surgical referral"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}

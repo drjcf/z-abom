@@ -1,0 +1,161 @@
+{
+  "doc_id": "One Anastomosis Gastric Bypass and Mini Gastric Bypass - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "The stomach wall has 5 layers:\nThe mucosa is the innermost layer where nearly all stomach cancers originate, comprised of 3 parts.\nAn epithelial layer that contains glands and multiple cell types, including: \n- Surface mucous cells: These cells secrete mucus to protect the gastric epithelium from acidic and enzymatic damage\n- Mucous neck cells: These cells produce mucus that lubricates and protects the gastric lining\n- Parietal cells: These cells secrete hydrochloric acid (HCl) and intrinsic factor, essential for the absorption of vitamin B12\n- Chief cells: These cells produce pepsinogen, the inactive form of the enzyme pepsin, which aids in protein digestion\n- Enteroendocrine cells: These cells release hormones such as gastrin, somatostatin, and histamine, which regulate gastric acid secretion and other digestive functions.\nThe lamina propria is a layer of connective tissue.\nThe muscularis mucosa is a thin layer of muscle.\nThe submucosa is a supporting layer beneath the mucosa.\nThe muscularis propria is a thick muscle layer that moves and mixes the stomach contents through peristalsis.\nThe subserosa is a layer of connective tissue containing blood vessels, lymphatics, and nerves. \nThe serosa is the outermost wrapping layer of the stomach.\nIn its relaxed state, the stomach's mucosa and submucosa form folds known as rugae.",
+  "section": "Anatomy and Physiology",
+  "topics": [
+    "stomach wall layers",
+    "cellular anatomy",
+    "digestive functions"
+  ],
+  "boundary_type": "conceptual_transition",
+  "context_needed": [
+    "previous stomach anatomy"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [],
+    "secondary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding normal anatomy"
+          ],
+          "knowledge": [
+            "stomach anatomy",
+            "gastric cell types",
+            "digestive functions"
+          ],
+          "skills": [
+            "interpreting anatomical relationships"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Knowledge, Comprehension"
+        },
+        "clinical_context": "understanding physiologic vs pathologic weight changes"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "basic anatomy knowledge"
+          ],
+          "knowledge": [
+            "GI tract structure",
+            "digestive hormones",
+            "gastric function"
+          ],
+          "skills": [
+            "relating anatomy to pathophysiology"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "evaluating GI complications"
+      },
+      {
+        "task_id": "B.2",
+        "relevance": 0.5,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "understanding digestive physiology"
+          ],
+          "knowledge": [
+            "gastric acid production",
+            "protein digestion",
+            "B12 absorption"
+          ],
+          "skills": [
+            "relating anatomy to nutrition counseling"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutrition counseling and dietary recommendations"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.2"
+    ],
+    "prerequisites": [
+      "basic anatomy and physiology knowledge",
+      "understanding of GI system",
+      "knowledge of cellular biology"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Knowledge, Comprehension",
+        "focus": {
+          "steps": [
+            "understanding normal anatomy"
+          ],
+          "knowledge": [
+            "stomach anatomy",
+            "gastric cell types",
+            "digestive functions"
+          ],
+          "skills": [
+            "interpreting anatomical relationships"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "short case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "basic anatomy knowledge"
+          ],
+          "knowledge": [
+            "GI tract structure",
+            "digestive hormones",
+            "gastric function"
+          ],
+          "skills": [
+            "relating anatomy to pathophysiology"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 250
+  },
+  "tags": [],
+  "confidence_scores": {}
+}

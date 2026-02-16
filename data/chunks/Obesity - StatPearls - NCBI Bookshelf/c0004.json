@@ -1,0 +1,337 @@
+{
+  "doc_id": "Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "History, Physical, and Evaluation\nAll children six years and older, adolescents, and all adults should be screened for obesity according to the United States Preventative Services Task Force (USPSTF) recommendations. Physicians should carefully screen for underlying causes contributing to obesity.\n\nA complete history should include:\n- Childhood weight history\n- Prior weight loss efforts and results\n- Complete nutrition history\n- Sleep patterns\n- Physical activity\n- Associated past medical histories like cardiovascular, diabetes, thyroid, and depression\n- Surgical history\n- Medications that can promote weight gain\n- Social histories of tobacco and alcohol use\n- Family history\n\nA complete physical examination Should be done and should include body mass index (BMI) measurement, weight circumference, body habitus, and vitals. Obesity focus findings like acne, hirsutism, skin tags, acanthosis nigricans, striae, Mallampati scoring, buffalo hump, fat pad distribution, irregular rhythms, gynecomastia, abdominal pannus, hepatosplenomegaly, hernias, hypoventilation, pedal edema, varicoceles, stasis dermatitis, and gait abnormalities can be present.\n\nEvaluation includes BMI classification:\nUnderweight: less than 18.5 kg/m2\nNormal range: 18.5 kg/m2 to 24.9 kg/m2\nOverweight: 25 kg/m2 to 29.9 kg/m2\nObese, Class I: 30 kg/m2 to 34.9 kg/m2\nObese, Class II: 35 kg/m2 to 39.9 kg/m2\nObese, Class III: more than 40 kg/m2\n\nFurther evaluation studies like skinfold thickness, bioelectric impedance analysis, CT, MRI, DEXA, water displacement, and air densitometry studies can be done. Laboratory studies include a complete blood picture, basic metabolic panel, renal function, liver function study, lipid profile, HbA1C, TSH, vitamin D levels, urinalysis, CRP, and other studies like ECG and sleep studies can be done for evaluating associated medical conditions.",
+  "section": "Clinical Assessment",
+  "topics": [
+    "patient history",
+    "physical examination",
+    "diagnostic criteria",
+    "laboratory testing"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [
+    "definition of obesity"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.1",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "childhood weight history",
+            "prior weight loss efforts"
+          ],
+          "knowledge": [
+            "weight history components",
+            "weight loss patterns"
+          ],
+          "skills": [
+            "history taking",
+            "documentation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial evaluation setting"
+      },
+      {
+        "task_id": "A.2",
+        "relevance": 0.95,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "nutrition history",
+            "sleep patterns",
+            "physical activity",
+            "medications",
+            "social history"
+          ],
+          "knowledge": [
+            "weight-relevant medical conditions",
+            "medication effects on weight"
+          ],
+          "skills": [
+            "comprehensive history taking"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "comprehensive assessment"
+      },
+      {
+        "task_id": "A.3",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "physical examination findings",
+            "obesity-related signs"
+          ],
+          "knowledge": [
+            "obesity-related physical findings",
+            "examination techniques"
+          ],
+          "skills": [
+            "physical examination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "visual items",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "clinical examination setting"
+      },
+      {
+        "task_id": "A.4",
+        "relevance": 1.0,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "BMI calculation",
+            "weight circumference measurement"
+          ],
+          "knowledge": [
+            "BMI classification",
+            "anthropometric measurements"
+          ],
+          "skills": [
+            "measurement techniques",
+            "classification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "calculation items",
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "initial and follow-up assessment"
+      },
+      {
+        "task_id": "A.5",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "body composition assessment methods"
+          ],
+          "knowledge": [
+            "measurement techniques",
+            "technology applications"
+          ],
+          "skills": [
+            "interpretation of results"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "specialized assessment"
+      },
+      {
+        "task_id": "A.6",
+        "relevance": 0.85,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "laboratory test ordering",
+            "result interpretation"
+          ],
+          "knowledge": [
+            "relevant laboratory studies",
+            "normal ranges"
+          ],
+          "skills": [
+            "test selection",
+            "interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "laboratory interpretation",
+            "MCQ"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic workup"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric (\u22656 years)",
+      "adolescent",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.1 -> A.2 -> A.3 (sequential evaluation)",
+      "A.4 -> A.5 (body composition assessment)",
+      "A.3 -> A.10 (complications assessment)",
+      "A.6 -> A.12 (diagnosis of conditions)"
+    ],
+    "prerequisites": [
+      "basic medical knowledge",
+      "physical examination skills",
+      "laboratory interpretation skills",
+      "anthropometric measurement techniques"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.1",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "childhood weight history",
+            "prior weight loss efforts"
+          ],
+          "knowledge": [
+            "weight history components",
+            "weight loss patterns"
+          ],
+          "skills": [
+            "history taking",
+            "documentation"
+          ]
+        }
+      },
+      {
+        "task_id": "A.2",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "nutrition history",
+            "sleep patterns",
+            "physical activity",
+            "medications",
+            "social history"
+          ],
+          "knowledge": [
+            "weight-relevant medical conditions",
+            "medication effects on weight"
+          ],
+          "skills": [
+            "comprehensive history taking"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "visual items",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical examination findings",
+            "obesity-related signs"
+          ],
+          "knowledge": [
+            "obesity-related physical findings",
+            "examination techniques"
+          ],
+          "skills": [
+            "physical examination"
+          ]
+        }
+      },
+      {
+        "task_id": "A.4",
+        "question_types": [
+          "calculation items",
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "BMI calculation",
+            "weight circumference measurement"
+          ],
+          "knowledge": [
+            "BMI classification",
+            "anthropometric measurements"
+          ],
+          "skills": [
+            "measurement techniques",
+            "classification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.5",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "body composition assessment methods"
+          ],
+          "knowledge": [
+            "measurement techniques",
+            "technology applications"
+          ],
+          "skills": [
+            "interpretation of results"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "laboratory interpretation",
+          "MCQ"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "steps": [
+            "laboratory test ordering",
+            "result interpretation"
+          ],
+          "knowledge": [
+            "relevant laboratory studies",
+            "normal ranges"
+          ],
+          "skills": [
+            "test selection",
+            "interpretation"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 700
+  }
+}

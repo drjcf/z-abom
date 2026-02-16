@@ -1,0 +1,173 @@
+{
+  "doc_id": "Environmental Factors and Obesity - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Genetic and Gastrointestinal Factors\nAlthough isolated genetic factors are unlikely to explain the increasing prevalence of obesity over the last few years, certain genetic elements and the influence of environmental conditions likely enhance the risk of obesity. An example is that physical activity levels and diet composition influence obesity risk alleles such as the FTO gene ('fat mass and obesity-associated protein'). Several non-coding genes affect obesity risk by influencing brain development or function or development of adipose tissue.\n\nVarious mechanisms have been studied to understand the effects of the gastrointestinal tract on the development of obesity. The intestinal microbiota can do this in many ways by causing low-grade inflammation, affecting fatty acid production, and increasing the energy production of food. Gut microbiome diversity has a protective effect against long-term weight gain.\n\nPrevious studies have shown a correlation between the amount of Bacteroides bacteria in stool samples and weight loss. These bacteria allow for improved metabolism of carbohydrates and lipids by facilitating increased digestion of indigestible carbohydrates into fatty acids. Microbiota also causes inflammatory cytokine secretion. Probiotics show a decrease in interleukins and C-reactive protein levels, which are known biomarkers of obesity. Studies have shown a significant association between antibiotic exposure and obesity due to alterations in the diversity of gut microbiota.\n\nDevelopmental Factors\nOther factors include perinatal and intrauterine exposure to high-energy diets, toxins, etc. Maternal undernutrition increases obesity risk in the first trimester. Despite this, exposure to maternal obesity with or without gestational diabetes mellitus is also associated with a heightened risk of adult obesity at later stages.",
+  "section": "Biological Factors",
+  "topics": [
+    "genetics",
+    "gut microbiome",
+    "developmental factors",
+    "maternal influences"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "genetic factors in obesity",
+            "gut microbiome role",
+            "developmental factors",
+            "maternal influences"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "diagnostic workup, risk assessment"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "knowledge": [
+            "inflammatory markers",
+            "microbiome disruption",
+            "developmental complications"
+          ],
+          "skills": [
+            "identifying contributing conditions",
+            "recognizing complications"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "complication assessment"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "developmental influences",
+            "life course risk factors"
+          ],
+          "skills": [
+            "life course management planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "developmental case scenarios"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "life course management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "prenatal",
+      "pediatric",
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.12 -> B.8",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "basic genetics knowledge",
+      "understanding of GI physiology",
+      "developmental biology concepts"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "extended matching",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "genetic factors in obesity",
+            "gut microbiome role",
+            "developmental factors",
+            "maternal influences"
+          ],
+          "skills": [
+            "differential diagnosis",
+            "risk factor assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "inflammatory markers",
+            "microbiome disruption",
+            "developmental complications"
+          ],
+          "skills": [
+            "identifying contributing conditions",
+            "recognizing complications"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ",
+          "developmental case scenarios"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "developmental influences",
+            "life course risk factors"
+          ],
+          "skills": [
+            "life course management planning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 310
+  }
+}

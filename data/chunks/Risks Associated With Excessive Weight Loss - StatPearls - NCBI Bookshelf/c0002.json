@@ -1,0 +1,190 @@
+{
+  "doc_id": "Risks Associated With Excessive Weight Loss - StatPearls - NCBI Bookshelf",
+  "chunk_index": 2,
+  "content": "Ketogenic Diet and Atkins Diet Risks\nThe ketogenic diet, popularized in the 1920s, involves restricting carbohydrate intake to <50 g daily (the recommended daily value of carbohydrates is 130 g). This diet is often used by individuals wishing to lose weight rapidly in the short term, with some reports of people losing up to 9.9 pounds (4.5 kg) in 2 weeks and up to 57.3 pounds (26 kg) if maintained over 2 years.\n\nRisks include vitamin and mineral deficiencies. For individuals undergoing a 12-week ketogenic diet, magnesium, calcium, iron, phosphorus, and potassium levels were found to be less than the recommended values. Although this was not evident in serum levels at the end of the study, it could indicate deficiencies if the ketogenic diet were extended beyond those 12 weeks. Hypercalciuria and renal stones have also been reported as long-term adverse effects of the diet. Short-term risks include gastrointestinal effects such as nausea, vomiting, and decreased energy. These symptoms usually last from a few days to up to 2 weeks and are sometimes referred to as the \"ketogenic flu.\"\n\nThe Atkins diet, created in the 1960s, is similar to the ketogenic diet, restricting carbohydrates and promoting increased fats and proteins. However, it differs in that it slowly increases carbohydrates through different program phases. The first 2 weeks of the diet constitute an induction phase, with <20 g of carbohydrates consumed daily (even less than the ketogenic diet). In the second phase, carbohydrates are increased to 40 to 90 g daily, ideally for life.\n\nA study comparing females who lost similar amounts of weight through different diets over 8 weeks determined that those on the Atkins diet were found to be at risk for deficiencies in thiamine, folic acid, vitamin C, and zinc. These deficiencies can lead to symptoms including ataxia, peripheral neuropathy, cognitive impairment, dementia, depression, poor wound healing, and gingival problems.",
+  "section": "Specific Diet Risks - Keto and Atkins",
+  "topics": [
+    "ketogenic diet",
+    "Atkins diet",
+    "nutritional deficiencies"
+  ],
+  "boundary_type": "diet_specific_section",
+  "context_needed": [
+    "previous diet categories"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "ketogenic diet protocol",
+            "Atkins diet protocol"
+          ],
+          "knowledge": [
+            "carbohydrate restriction levels",
+            "weight loss outcomes",
+            "nutritional risks",
+            "dietary phases"
+          ],
+          "skills": [
+            "diet counseling",
+            "risk assessment"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "outpatient dietary counseling"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "nutrient deficiency monitoring"
+          ],
+          "knowledge": [
+            "mineral deficiencies",
+            "vitamin deficiencies",
+            "serum level monitoring"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "lab interpretation vignette"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "nutritional monitoring"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "identifying diet-related complications"
+          ],
+          "knowledge": [
+            "ketogenic flu",
+            "GI symptoms",
+            "renal stones",
+            "hypercalciuria"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case-based scenarios"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "complication management"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> A.6",
+      "B.2 -> B.8",
+      "A.6 -> B.8"
+    ],
+    "prerequisites": [
+      "basic nutrition knowledge",
+      "laboratory interpretation skills",
+      "dietary counseling principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "ketogenic diet protocol",
+            "Atkins diet protocol"
+          ],
+          "knowledge": [
+            "carbohydrate restriction levels",
+            "weight loss outcomes",
+            "nutritional risks",
+            "dietary phases"
+          ],
+          "skills": [
+            "diet counseling",
+            "risk assessment"
+          ]
+        }
+      },
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "lab interpretation vignette"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "nutrient deficiency monitoring"
+          ],
+          "knowledge": [
+            "mineral deficiencies",
+            "vitamin deficiencies",
+            "serum level monitoring"
+          ],
+          "skills": [
+            "lab interpretation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "case-based scenarios"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "identifying diet-related complications"
+          ],
+          "knowledge": [
+            "ketogenic flu",
+            "GI symptoms",
+            "renal stones",
+            "hypercalciuria"
+          ],
+          "skills": [
+            "complication management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

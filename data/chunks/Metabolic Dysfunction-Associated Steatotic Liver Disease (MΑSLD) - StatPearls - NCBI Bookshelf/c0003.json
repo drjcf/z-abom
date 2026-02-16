@@ -1,0 +1,205 @@
+{
+  "doc_id": "Metabolic Dysfunction-Associated Steatotic Liver Disease (M\u0391SLD) - StatPearls - NCBI Bookshelf",
+  "chunk_index": 3,
+  "content": "Epidemiology and Global Impact:\n\nMASLD incidence is rapidly increasing worldwide. The prevalence varies geographically:\n- Highest in Latin America (44.4%)\n- Lowest in Western Europe (25.1%)\n- Global prevalence projected to reach 55.4% by 2040\n\nPrevalence in specific populations:\n- 80-90% in obese adults\n- 30-50% in diabetes patients\n- 90%+ in hyperlipidemia patients\n- 40-70% in obese children\n- 7-14% in general pediatric population\n\nRisk factors and associations:\n- Strong connection to metabolic syndrome\n- 50-70% of diabetics have MASLD\n- Rising obesity levels\n- Increasing childhood obesity\n- Sedentary lifestyles\n- Unhealthy dietary habits\n- Longer life expectancy",
+  "section": "Epidemiology",
+  "topics": [
+    "prevalence",
+    "risk factors",
+    "population statistics"
+  ],
+  "boundary_type": "epidemiological_data",
+  "context_needed": [
+    "MASLD definition"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.10",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "MASLD prevalence",
+            "obesity complications",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "primary care, hepatology"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "knowledge": [
+            "comorbid conditions",
+            "diabetes association",
+            "hyperlipidemia connection"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "risk stratification"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "epidemiology-based"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "specialty care"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.13",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "age-specific prevalence",
+            "pediatric vs adult considerations"
+          ],
+          "skills": [
+            "life-course management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "longitudinal care"
+      },
+      {
+        "task_id": "B.8",
+        "relevance": 0.6,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "knowledge": [
+            "global disease burden",
+            "complication rates"
+          ],
+          "skills": [
+            "risk management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "epidemiology scenarios"
+          ],
+          "cognitive_level": "Analyze"
+        },
+        "clinical_context": "population health"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "pediatric",
+      "adult",
+      "geriatric"
+    ],
+    "cross_task_relationships": [
+      "A.10 -> A.12",
+      "A.12 -> B.8",
+      "A.13 -> B.11"
+    ],
+    "prerequisites": [
+      "epidemiology fundamentals",
+      "metabolic disease knowledge",
+      "risk factor assessment skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.10",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "MASLD prevalence",
+            "obesity complications",
+            "metabolic syndrome associations"
+          ],
+          "skills": [
+            "risk assessment",
+            "complication identification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "epidemiology-based"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "knowledge": [
+            "comorbid conditions",
+            "diabetes association",
+            "hyperlipidemia connection"
+          ],
+          "skills": [
+            "comorbidity assessment",
+            "risk stratification"
+          ]
+        }
+      },
+      {
+        "task_id": "A.13",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "knowledge": [
+            "age-specific prevalence",
+            "pediatric vs adult considerations"
+          ],
+          "skills": [
+            "life-course management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.8",
+        "question_types": [
+          "epidemiology scenarios"
+        ],
+        "cognitive_level": "Analyze",
+        "focus": {
+          "knowledge": [
+            "global disease burden",
+            "complication rates"
+          ],
+          "skills": [
+            "risk management"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 130
+  }
+}

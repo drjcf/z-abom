@@ -1,0 +1,191 @@
+{
+  "doc_id": "Lipedema - StatPearls - NCBI Bookshelf",
+  "chunk_index": 1,
+  "content": "Introduction\nDr. Allen and Dr. Hines pioneered and first described lipedema in the 1940s, a common subcutaneous adipose tissue disorder characterized by enlargement of both lower extremities. Lipedema is not edema; it is a genetically determined disturbance in adipose tissue mass and adipose tissue distribution. In 1951 a second seminal paper provided more description of lipedema. Fat distribution involves the lower extremities, upper arms, hips, buttocks, thighs, sparing trunks, and feet. Lower extremities are characterized by pain, easy bruisability, firm subcutaneous nodules of adipose tissue, and resistance of fat to traditional diet and exercise.\n\nEtiology\nLipedema is considered as genetic inheritance, either X-linked dominant or autosomal dominant. Child et al. studied 330 family members of patients with lipedema and described autosomal inheritance as a major mode of inheritance, with a few instances with X-linked dominant inheritance were found. Few cases have been reported with POU1F1/PIT-1 gene mutation in short mothers, but no phenotypic features were noted in the son who carried the gene. Lipedema is also found in cases of Williams syndrome, caused by a microdeletion of around 1.6 million base pairs of chromosomes 7q11.23, which includes ELN (elastin gene).\n\nEpidemiology\nIt is proposed that the prevalence of lipedema is nearly 1 in 72000 population. Lipedema is often misdiagnosed or underdiagnosed, so these prevalence numbers are likely to be underestimated numbers. Lipedema occurs predominantly in females but has been reported rarely in males. Few reports mentioned the prevalence of lipedema around 11% in adults and around 6.5% in the US, ranging from 15% to 18% in European countries.",
+  "section": "Introduction, Etiology, and Epidemiology",
+  "topics": [
+    "historical background",
+    "genetic factors",
+    "prevalence statistics"
+  ],
+  "boundary_type": "multiple_sections",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.11",
+        "relevance": 0.9,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "differential diagnosis",
+            "genetic factors"
+          ],
+          "knowledge": [
+            "lipedema pathophysiology",
+            "genetic inheritance patterns",
+            "distinguishing features from other adipose disorders"
+          ],
+          "skills": [
+            "recognizing characteristic fat distribution",
+            "identifying genetic patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": "Analyze/Evaluate"
+        },
+        "clinical_context": "specialty care, genetic counseling"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship to Williams syndrome",
+            "genetic mutations",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "diagnostic differentiation",
+            "recognition of genetic syndromes"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "extended matching"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "medical genetics, specialty clinics"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "A.3",
+        "relevance": 0.7,
+        "coverage_type": "Supplementary",
+        "elements_covered": {
+          "steps": [
+            "physical examination findings"
+          ],
+          "knowledge": [
+            "characteristic fat distribution patterns",
+            "physical examination findings",
+            "distinguishing features"
+          ],
+          "skills": [
+            "physical examination",
+            "recognition of characteristic patterns"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "physical exam scenarios",
+            "image-based questions"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "primary care, specialty evaluation"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "female predominant"
+    ],
+    "cross_task_relationships": [
+      "A.11 -> A.12",
+      "A.3 -> A.11",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "genetics knowledge",
+      "physical examination skills",
+      "understanding of adipose tissue disorders"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.11",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": "Analyze/Evaluate",
+        "focus": {
+          "steps": [
+            "differential diagnosis",
+            "genetic factors"
+          ],
+          "knowledge": [
+            "lipedema pathophysiology",
+            "genetic inheritance patterns",
+            "distinguishing features from other adipose disorders"
+          ],
+          "skills": [
+            "recognizing characteristic fat distribution",
+            "identifying genetic patterns"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "MCQ",
+          "extended matching"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "identify complicating conditions"
+          ],
+          "knowledge": [
+            "relationship to Williams syndrome",
+            "genetic mutations",
+            "comorbid conditions"
+          ],
+          "skills": [
+            "diagnostic differentiation",
+            "recognition of genetic syndromes"
+          ]
+        }
+      },
+      {
+        "task_id": "A.3",
+        "question_types": [
+          "physical exam scenarios",
+          "image-based questions"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "physical examination findings"
+          ],
+          "knowledge": [
+            "characteristic fat distribution patterns",
+            "physical examination findings",
+            "distinguishing features"
+          ],
+          "skills": [
+            "physical examination",
+            "recognition of characteristic patterns"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 300
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "doc_id": "Obesity Surgery Indications and Contraindications - StatPearls - NCBI Bookshelf",
+  "chunk_index": 4,
+  "content": "Preparation and Technique\nA great deal of planning is necessary to ensure a successful outcome for patients undergoing obesity surgery. A number of qualified medical professionals such as psychiatrists/psychologists, nutritionists, general practitioners, and social workers are integral to patient optimization. Patients often attend group classes designed to educate them on the lifestyle changes they will need to undergo, and what to expect before during and after surgery. The nutritional and psychological aspects of the surgery are equally as important as the technical details and physical changes the surgery entails. A 6-month process involving this interprofessional team of professionals is what patients considering obesity surgery should expect.\n\nWhile techniques for performing LRYGB and LSG have a fair amount of variation depending on surgeon preference and training, the objectives of these surgeries are relatively uniform. Both surgeries begin by insufflating the abdomen to 12 to 15 mm Hg of CO2 to blow up the intra-abdominal space like a balloon. This can be done by either inserting a Veress needle or by direct trocar entry. This allows better visualization of the stomach and organs that need to be dissected. Next, the trocars are introduced through the patient's abdominal wall by making 5 to 12 mm incisions with a scalpel and inserting ports, which serve as doorways to pass instruments into the abdomen through. A liver retraction device is placed through one of these holes usually sub-sternal, to expose the stomach and surrounding area. The arteries supplying the stomach are then divided using an instrument that seals and cuts tissues.",
+  "section": "Preparation and Surgical Technique",
+  "topics": [
+    "preoperative preparation",
+    "surgical steps",
+    "team approach"
+  ],
+  "boundary_type": "section_header",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.9,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "surgical planning",
+            "technical procedure"
+          ],
+          "knowledge": [
+            "pre-surgical preparation",
+            "surgical techniques",
+            "LRYGB and LSG procedures",
+            "surgical team requirements"
+          ],
+          "skills": [
+            "surgical planning",
+            "patient optimization"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Understand/Apply"
+        },
+        "clinical_context": "bariatric surgery setting"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.8,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "team coordination",
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "coordination of care",
+            "team-based approach"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "care coordination"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "bariatric program management"
+      }
+    ],
+    "secondary_tasks": [],
+    "supplementary_tasks": [
+      {
+        "task_id": "B.4",
+        "relevance": 0.4,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "pre-surgical counseling"
+          ],
+          "knowledge": [
+            "lifestyle modification requirements",
+            "patient education"
+          ],
+          "skills": [
+            "patient education"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Remember"
+        },
+        "clinical_context": "pre-surgical preparation"
+      }
+    ],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.7 -> B.4",
+      "B.7 -> C.1",
+      "B.7 -> B.2"
+    ],
+    "prerequisites": [
+      "surgical anatomy knowledge",
+      "understanding of bariatric procedures",
+      "team-based care principles"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Understand/Apply",
+        "focus": {
+          "steps": [
+            "surgical planning",
+            "technical procedure"
+          ],
+          "knowledge": [
+            "pre-surgical preparation",
+            "surgical techniques",
+            "LRYGB and LSG procedures",
+            "surgical team requirements"
+          ],
+          "skills": [
+            "surgical planning",
+            "patient optimization"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "team coordination",
+            "interprofessional collaboration"
+          ],
+          "knowledge": [
+            "multidisciplinary team roles",
+            "coordination of care",
+            "team-based approach"
+          ],
+          "skills": [
+            "interprofessional communication",
+            "care coordination"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 350
+  }
+}

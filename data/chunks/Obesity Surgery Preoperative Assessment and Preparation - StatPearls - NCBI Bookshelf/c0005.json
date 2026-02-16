@@ -1,0 +1,234 @@
+{
+  "doc_id": "Obesity Surgery Preoperative Assessment and Preparation - StatPearls - NCBI Bookshelf",
+  "chunk_index": 5,
+  "content": "Nutritional Evaluation\nNutritional assessment and patient education will help guide the patient towards dietary modifications that are necessary after surgery. Education regarding patient expectations should also be included to ensure clear objectives regarding weight loss. As a general rule, a patient undergoing sleeve gastrectomy should expect to lose about 60 to 65 percent of excess body weight in 2 years, and a patient undergoing gastric bypass should expect a weight loss of 70 to 75 percent of excess body weight in the same period. Weight maintenance strategies should be a topic of discussion with the patient. Glycemic control in the diabetic patient undergoing bariatric surgery is of extreme importance and should be encouraged and monitored. A licensed dietician typically performs the nutritional evaluation.\n\nWeight Loss Plan\nA guided weight loss plan is necessary. A documented weight loss program can improve outcomes after surgery and does not preclude the patient from undergoing weight loss surgery in most cases. The weight loss plan should include nutritional assessment and a guided exercise plan. Weight loss goals should be delineated and monitored during every visit of the patient during the preoperative period.",
+  "section": "Preparation",
+  "topics": [
+    "nutritional evaluation",
+    "weight loss planning"
+  ],
+  "boundary_type": "subsection_header",
+  "context_needed": [
+    "previous preparation requirements"
+  ],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "B.2",
+        "relevance": 0.9,
+        "coverage_type": "complete",
+        "elements_covered": {
+          "steps": [
+            "nutritional assessment",
+            "dietary modification planning",
+            "patient education"
+          ],
+          "knowledge": [
+            "nutritional evaluation principles",
+            "dietary requirements post-surgery"
+          ],
+          "skills": [
+            "nutritional counseling",
+            "dietary planning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case-based"
+          ],
+          "cognitive_level": "Apply/Analyze"
+        },
+        "clinical_context": "bariatric surgery preparation"
+      },
+      {
+        "task_id": "B.7",
+        "relevance": 0.85,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "pre-surgical planning",
+            "outcome expectations"
+          ],
+          "knowledge": [
+            "expected weight loss outcomes",
+            "surgery types"
+          ],
+          "skills": [
+            "patient education",
+            "surgical referral management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "vignette"
+          ],
+          "cognitive_level": "Remember/Apply"
+        },
+        "clinical_context": "bariatric surgery preparation"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.10",
+        "relevance": 0.7,
+        "coverage_type": "partial",
+        "elements_covered": {
+          "steps": [
+            "monitoring progress",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "weight loss monitoring",
+            "glycemic control"
+          ],
+          "skills": [
+            "progress assessment",
+            "goal setting"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "short answer"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-surgical monitoring"
+      },
+      {
+        "task_id": "C.1",
+        "relevance": 0.6,
+        "coverage_type": "supplementary",
+        "elements_covered": {
+          "steps": [
+            "multidisciplinary coordination"
+          ],
+          "knowledge": [
+            "role of dietician",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Understand"
+        },
+        "clinical_context": "team-based obesity care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult"
+    ],
+    "cross_task_relationships": [
+      "B.2 -> B.7",
+      "B.7 -> B.10",
+      "B.2 -> C.1"
+    ],
+    "prerequisites": [
+      "basic nutritional knowledge",
+      "understanding of bariatric surgery procedures",
+      "patient education skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "B.2",
+        "question_types": [
+          "MCQ",
+          "case-based"
+        ],
+        "cognitive_level": "Apply/Analyze",
+        "focus": {
+          "steps": [
+            "nutritional assessment",
+            "dietary modification planning",
+            "patient education"
+          ],
+          "knowledge": [
+            "nutritional evaluation principles",
+            "dietary requirements post-surgery"
+          ],
+          "skills": [
+            "nutritional counseling",
+            "dietary planning"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ",
+          "vignette"
+        ],
+        "cognitive_level": "Remember/Apply",
+        "focus": {
+          "steps": [
+            "pre-surgical planning",
+            "outcome expectations"
+          ],
+          "knowledge": [
+            "expected weight loss outcomes",
+            "surgery types"
+          ],
+          "skills": [
+            "patient education",
+            "surgical referral management"
+          ]
+        }
+      },
+      {
+        "task_id": "B.10",
+        "question_types": [
+          "MCQ",
+          "short answer"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "monitoring progress",
+            "follow-up planning"
+          ],
+          "knowledge": [
+            "weight loss monitoring",
+            "glycemic control"
+          ],
+          "skills": [
+            "progress assessment",
+            "goal setting"
+          ]
+        }
+      },
+      {
+        "task_id": "C.1",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Understand",
+        "focus": {
+          "steps": [
+            "multidisciplinary coordination"
+          ],
+          "knowledge": [
+            "role of dietician",
+            "team-based care"
+          ],
+          "skills": [
+            "interprofessional collaboration"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 180
+  }
+}

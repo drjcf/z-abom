@@ -1,0 +1,206 @@
+{
+  "doc_id": "2025_Obesity Algorithm_part03",
+  "chunk_index": 4,
+  "content": "Laboratory: Individualized Blood Testing\n\u2022 Urinalysis and/or urine for microalbumin/creatinine in those with at risk for kidney disease\n\u2022 Glucose tolerance testing\n\u2022 Fasting insulin testing or other indices of insulin resistance\n\u2022 Fasting proinsulin, C-peptide, and insulin if hyperinsulinemia is suspected\n\u2022 One milligram overnight dexamethasone suppression test, 24-hour urine collection for cortisol, or salivary cortisol\n\u2022 Prolactin, estradiol, FSH, LH, and pregnancy test in women with oligomenorrhea or amenorrhea\n\u2022 Testosterone testing for men with erectile dysfunction or hypogonadism\n\u2022 Post-bariatric surgery vitamin, mineral, and PTH levels\n\u2022 Apolipoprotein B and/or lipoprotein particle number\n\u2022 Uric acid in those with gout history",
+  "section": "Laboratory and Diagnostic Testing",
+  "topics": [
+    "specialized testing",
+    "endocrine evaluation",
+    "metabolic assessment"
+  ],
+  "boundary_type": "topic_transition",
+  "context_needed": [],
+  "abom_mapping": {
+    "primary_tasks": [
+      {
+        "task_id": "A.6",
+        "relevance": 0.95,
+        "coverage_type": "Complete",
+        "elements_covered": {
+          "steps": [
+            "ordering appropriate tests",
+            "interpreting results",
+            "monitoring disease states"
+          ],
+          "knowledge": [
+            "endocrine testing",
+            "metabolic testing",
+            "post-surgical monitoring",
+            "cardiovascular risk markers"
+          ],
+          "skills": [
+            "test selection",
+            "results interpretation",
+            "clinical correlation"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ",
+            "case vignette"
+          ],
+          "cognitive_level": [
+            "Analyze",
+            "Apply"
+          ]
+        },
+        "clinical_context": "comprehensive obesity evaluation"
+      },
+      {
+        "task_id": "A.12",
+        "relevance": 0.8,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "diagnostic workup",
+            "complication screening"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "metabolic complications",
+            "reproductive disorders"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "case vignette",
+            "MCQ"
+          ],
+          "cognitive_level": [
+            "Analyze",
+            "Evaluate"
+          ]
+        },
+        "clinical_context": "complex obesity cases"
+      }
+    ],
+    "secondary_tasks": [
+      {
+        "task_id": "B.7",
+        "relevance": 0.7,
+        "coverage_type": "Partial",
+        "elements_covered": {
+          "steps": [
+            "post-surgical monitoring"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "metabolic complications"
+          ],
+          "skills": [
+            "lab interpretation",
+            "supplement management"
+          ]
+        },
+        "test_potential": {
+          "question_types": [
+            "MCQ"
+          ],
+          "cognitive_level": "Apply"
+        },
+        "clinical_context": "post-bariatric surgery care"
+      }
+    ],
+    "supplementary_tasks": [],
+    "special_populations": [
+      "adult",
+      "post-bariatric surgery patients",
+      "patients with endocrine disorders"
+    ],
+    "cross_task_relationships": [
+      "A.6 -> A.12",
+      "A.6 -> B.7",
+      "A.12 -> B.8"
+    ],
+    "prerequisites": [
+      "basic laboratory medicine knowledge",
+      "endocrine physiology understanding",
+      "clinical laboratory interpretation skills"
+    ],
+    "test_item_seeds": [
+      {
+        "task_id": "A.6",
+        "question_types": [
+          "MCQ",
+          "case vignette"
+        ],
+        "cognitive_level": [
+          "Analyze",
+          "Apply"
+        ],
+        "focus": {
+          "steps": [
+            "ordering appropriate tests",
+            "interpreting results",
+            "monitoring disease states"
+          ],
+          "knowledge": [
+            "endocrine testing",
+            "metabolic testing",
+            "post-surgical monitoring",
+            "cardiovascular risk markers"
+          ],
+          "skills": [
+            "test selection",
+            "results interpretation",
+            "clinical correlation"
+          ]
+        }
+      },
+      {
+        "task_id": "B.7",
+        "question_types": [
+          "MCQ"
+        ],
+        "cognitive_level": "Apply",
+        "focus": {
+          "steps": [
+            "post-surgical monitoring"
+          ],
+          "knowledge": [
+            "nutritional deficiencies",
+            "metabolic complications"
+          ],
+          "skills": [
+            "lab interpretation",
+            "supplement management"
+          ]
+        }
+      },
+      {
+        "task_id": "A.12",
+        "question_types": [
+          "case vignette",
+          "MCQ"
+        ],
+        "cognitive_level": [
+          "Analyze",
+          "Evaluate"
+        ],
+        "focus": {
+          "steps": [
+            "diagnostic workup",
+            "complication screening"
+          ],
+          "knowledge": [
+            "endocrine disorders",
+            "metabolic complications",
+            "reproductive disorders"
+          ],
+          "skills": [
+            "diagnostic reasoning"
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "semantic_chunking": true,
+    "model": "claude-3-5-sonnet-20241022",
+    "chunk_method": "semantic",
+    "estimated_tokens": 150
+  }
+}
